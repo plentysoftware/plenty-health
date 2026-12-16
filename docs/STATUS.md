@@ -14,6 +14,7 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - **Build green (17 Dec): run 49824581065 on `rust` 9c8f861, with the three debug APKs** (artifact `plenty-health-debug`). The app half's first Builds needed only small fixes: clippy in `crates/logic` (6a057ae), the food search and barcode lookups keeping their own copy of what was asked, and `content-width` for the chip row (ffba704), the phone's zone through plenty-sync's `Zone` (4a4a823), Edit Today's draft type (9c8f861). Every feature as written; no cuts. The food list step was also checked on the laptop: the pinned file's SHA-256 matches, 1,588 foods.
 - Pass 5: Plenty Connect, `health-connect`, draft PR plentysoftware/plenty-connect#6: `health` and `cycle` private-only, Health in the apps list, black-box `test/health.test.mjs`. **Done** (checks on GitHub).
 - Part B (the Pixel) after pass 4.
+- **Plenty Software row (17 Dec):** Settings › Help's Plenty Software row opens plentysoftware.org (it only logged "not here yet"); `rust` 9bc8c56, Build 49861722111 green. Core's `housekeeping-core` makes it work without the case (`Tapped::Open`); add `Tapped::Open(url) => phone.open_link(&url)` when this app takes that Core.
 
 ## Rules for whoever carries on
 
