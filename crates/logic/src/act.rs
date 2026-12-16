@@ -376,7 +376,7 @@ pub(crate) mod tests {
         assert_eq!(phone.written.borrow()[0].client, id);
         undo(&mut k, &phone, &id);
         assert!(k.record(&id).is_none());
-        assert_eq!(phone.deleted.borrow().as_slice(), [id.clone()]);
+        assert_eq!(phone.deleted.borrow().as_slice(), std::slice::from_ref(&id));
         assert!(k.bin().is_empty(), "never sent: gone without a trace");
     }
 
