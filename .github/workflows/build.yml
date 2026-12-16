@@ -1,0 +1,28 @@
+name: Build
+# Plenty Health in Rust: the engine's tests on the computer (crates/health) and the licences of everything in it.
+# The app logic, the app's own tests and the three debug APKs join as each part lands (docs/STATUS.md).
+on:
+  push:
+    branches: [rust, main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: Swatinem/rust-cache@v2
+      - name: The engine's tests (crates/health), as Plenty Core asks
+        run: |
+          rustup toolchain install stable --profile minimal --component clippy,rustfmt
+          cargo fmt --all --check
+          cargo clippy --workspace --all-targets -- -D warnings
+          cargo test --workspace
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-deny
+      - name: Licences of every crate (deny.toml)
+        run: cargo deny --manifest-path Cargo.toml check licenses

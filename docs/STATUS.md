@@ -5,8 +5,8 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 ## Where it's at (17 December 2026)
 
 - Part A (laptop), pass 1: the outline, the handover and the pictures. **Done.**
-- Pass 2: the engine with tests. Next.
-- Pass 3: Plenty Core's `hconnect` shell part and `plenty-nutrition` (`health-core`).
+- Pass 2: the engine (`crates/health`) with tests: records (with the new `reading` kind), days, units, food maths and search order, steps by priority, move minutes, streaks, MET energy, water, sleep and naps, fasting, cycle estimates, settings, the Health file and CSV, imports (weights CSV, openScale, Apple Health streamed). 69 tests. **Done.**
+- Pass 3 (next): Plenty Core's `hconnect` shell part and `plenty-nutrition` (`health-core`).
 - Pass 4: the app, `android/`, build.yml and release.yml.
 - Pass 5: Plenty Connect's `health` and `cycle` collections (`health-connect`, draft PR).
 - Part B (the Pixel) after that.
@@ -20,7 +20,8 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 
 ## Held
 
-- None yet.
+- The MET table (`crates/health/src/energy.rs`) is to be checked against the 2024 Compendium's published values before 1.0.0. Suggest: the next helper with the paper open checks each row.
+- Samsung Health CSV and OpenNutriTracker imports: part B (the formats need real sample files). Suggest: build them from sample exports on the Pixel.
 
 ## Open questions (new; the build carries on with the suggestion)
 
