@@ -1,19 +1,17 @@
-# screens-rust-dark: cancelled
+# screens-rust-dark: success
 
-- commit: bfc6a49e304e2b08d7fcbd1137d164eebe1552b3
+- commit: 5d59b4ffa56fb0df42eadc435004e8a7e27bedf0
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/49921713175
-- time: 2026-12-16T22:35:30Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/49922359609
+- time: 2026-12-16T22:49:13Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-   Compiling health-logic v0.1.0 (/home/runner/work/plenty-health/plenty-health/crates/logic)
-   Compiling plenty-shell v0.28.0 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
    Compiling plenty-codes v0.28.0 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-codes)
-    Finished `release` profile [optimized] target(s) in 1m 10s
+    Finished `release` profile [optimized] target(s) in 1m 09s
      Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
@@ -28,10 +26,10 @@ Daemon will be stopped at the end of the build
 > Task :app:processDebugNavigationResources
 > Task :shell:generateDebugResources
 > Task :shell:packageDebugResources
-> Task :app:javaPreCompileDebug
+> Task :shell:javaPreCompileDebug
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
-> Task :shell:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
 > Task :shell:mergeDebugAssets
 > Task :shell:parseDebugLocalResources
 > Task :app:mergeDebugAssets
@@ -53,21 +51,24 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:compileDebugJavaWithJavac
 > Task :app:compressDebugJavaRes NO-SOURCE
 > Task :app:desugarDebugFileDependencies
-> Task :app:mergeDebugJavaResource
 > Task :shell:writeDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
+> Task :app:mergeDebugJavaResource
 > Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:mapDebugSourceSetPaths
 > Task :app:checkDebugAarMetadata
 > Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :shell:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :shell:mapDebugSourceSetPaths
+> Task :shell:compileDebugLibraryResources
 
 > Task :shell:processDebugManifest
 /home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:81:9-82:96 Warning:
 	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:81 to replace other declarations but no other declaration present
 
-> Task :app:mergeDebugResources
+> Task :app:mergeDebugJniLibFolders
 
 > Task :app:processDebugMainManifest
 /home/runner/work/plenty-health/plenty-health/android/app/src/main/AndroidManifest.xml:51:37-70 Warning:
@@ -77,12 +78,9 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
 > Task :app:processDebugManifest
-> Task :shell:mapDebugSourceSetPaths
-> Task :app:processDebugManifestForPackage
-> Task :shell:compileDebugLibraryResources
-> Task :app:mergeDebugJniLibFolders
 > Task :shell:mergeDebugJniLibFolders
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :app:processDebugManifestForPackage
 > Task :shell:copyDebugJniLibsProjectOnly
 > Task :app:mergeDebugNativeLibs
 
@@ -91,21 +89,21 @@ Unable to strip the following libraries, packaging them as they are: libplenty_h
 
 > Task :app:processDebugResources
 > Task :app:validateSigningDebug
-> Task :app:mergeExtDexDebug
-> Task :app:mergeLibDexDebug
 > Task :app:dexBuilderDebug
 > Task :app:writeDebugAppMetadata
+> Task :app:mergeExtDexDebug
 > Task :app:mergeProjectDexDebug
 > Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeLibDexDebug
 > Task :shell:checkDebugAarMetadata
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:extractDebugAnnotations
 > Task :shell:extractDeepLinksForAarDebug
 > Task :shell:mergeDebugGeneratedProguardFiles
 > Task :shell:mergeDebugConsumerProguardFiles
 > Task :shell:prepareDebugArtProfile
 > Task :shell:prepareLintJarForPublish
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
 > Task :shell:bundleDebugAar
@@ -117,7 +115,7 @@ There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797460451803.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797460694776.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
 
@@ -130,4 +128,6 @@ For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/comman
 BUILD SUCCESSFUL in 26s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+made-up person seeded and screenshots allowed (files/rust: 2 files)
+24 screenshots, 0 problems: out/report.md
 ```
