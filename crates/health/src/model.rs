@@ -19,64 +19,8 @@ use serde_json::{Map, Value};
 /// Unknown fields, kept as they came.
 pub type Extra = Map<String, Value>;
 
-/// Nutrients, each optional (missing shows "–", never 0). Mass in mg, vitamin D and B12 in µg, energy in kJ.
-#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
-pub struct Nutrients {
-    /// Energy (kJ).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub energy_kj: Option<i64>,
-    /// Protein (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub protein_mg: Option<i64>,
-    /// Fat, total (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub fat_mg: Option<i64>,
-    /// Saturated fat (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub satfat_mg: Option<i64>,
-    /// Carbohydrate (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub carb_mg: Option<i64>,
-    /// Sugars (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub sugars_mg: Option<i64>,
-    /// Dietary fibre (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub fibre_mg: Option<i64>,
-    /// Sodium (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub sodium_mg: Option<i64>,
-    /// Calcium (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub calcium_mg: Option<i64>,
-    /// Iron (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub iron_mg: Option<i64>,
-    /// Potassium (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub potassium_mg: Option<i64>,
-    /// Magnesium (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub magnesium_mg: Option<i64>,
-    /// Vitamin D (µg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub vitd_ug: Option<i64>,
-    /// Vitamin B12 (µg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub b12_ug: Option<i64>,
-    /// Caffeine (mg).
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub caffeine_mg: Option<i64>,
-}
-
-/// A named serving: "1 biscuit" is 15 g.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-pub struct Serving {
-    /// "biscuit", "cup".
-    pub name: String,
-    /// Grams (or mL) in one.
-    pub amount: i64,
-}
+/// Nutrients and servings are Plenty Core's (`plenty-nutrition`), shared with Recipes later: the same fields.
+pub use plenty_nutrition::{Nutrients, Serving};
 
 /// About you (§7.2): one per person, id `<personId>.you`.
 #[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]

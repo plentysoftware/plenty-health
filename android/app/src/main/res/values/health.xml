@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plenty Health</string>
+    <string name="app_home_name">Health</string>
+    <string name="hl_widget_today">Today: your rings and numbers</string>
+    <string name="hl_widget_water">Water, with a tap to add</string>
+    <string name="hl_widget_steps">Steps today</string>
+    <string name="hl_tile_add_water">Add water</string>
+</resources>
