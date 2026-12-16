@@ -16,6 +16,13 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - Part B (the Pixel) after pass 4.
 - **Plenty Software row (17 Dec):** Settings › Help's Plenty Software row opens plentysoftware.org (it only logged "not here yet"); `rust` 9bc8c56, Build 49861722111 green. Core's `housekeeping-core` makes it work without the case (`Tapped::Open`); add `Tapped::Open(url) => phone.open_link(&url)` when this app takes that Core.
 
+- **Held leftovers built (17 Dec, laptop helper):** `rust` 5d59b4f, **Build 49922359503 green**; Plenty Core `health-core` ac2d0c6, **Check 49921671589 green**.
+  - **Cycle report (PDF):** Settings › Cycle and Cycle's ⋮ open a form (the last 3, 6 or 12 cycles; Include sex only when Log sex is on; Include notes) and **Make PDF**: cycles with start, length and period length, averages from the complete ones, how you felt and mood by days, the "estimates" note; sex and notes only when ticked. Made on the phone with Plenty Core's `plenty_pdf::document`, handed to the share sheet (`crates/logic/src/report.rs`, tested).
+  - **The phone's own steps (Android 8 to 13):** Plenty Core's new `plenty-shell::steps` (`PlentySteps.java`, name checked against main and every open branch: none uses it) reads `TYPE_STEP_COUNTER` on its own thread; `crates/logic/src/counter.rs` keeps the steps since the last reading in this phone's `reading` record (source `phone`), shared out over the hours by time, so steps across the day's start count once, split between the days; a restart (new start time or a lower count) starts again. Read at open and every 30 minutes (job `steps`), only while Count steps on this phone is on, Android 8 to 13 with a step counter; Physical activity asked on Android 10 to 13. The phone's count ranks after every Health Connect source, so it fills only hours with none.
+  - **MET table vs the 2024 Compendium (pacompendium.com):** changed walk 3.5→3.8 (17190), 5.0→4.8 (17200); run 7.0→7.5 (12020), 9.8→9.3 (12050); cycle moderate 6.8→8.0 (01030); swim 4.8→5.8 (18240), 5.8→8.0 (18290); strength 3.0→3.5 (02054), 3.5→5.0 (02052); yoga 2.5→2.3 (02175), 3.0→2.7 (02185); Pilates 2.8→1.8 (02103), 3.0→2.8 (02105), hard 3.8 kept (02022, no harder Pilates row). "Other" keeps 3.0/4.5/6.5 (no one row). Each value names its code in `energy.rs`; credited in About and the README (Herrmann SD, Willis EA, Ainsworth BE and others, J Sport Health Sci 13, 2024).
+  - **Format's Energy row (Plenty Core):** `plenty_format_energy` ("" as the region: kJ in Australia and New Zealand, Cal elsewhere; `kj`; `cal`), so kJ or Cal is chosen family-wide; Health follows it (`Region::kilojoules`).
+  - **OpenNutriTracker import:** its export format is public (`docs/export-format.md` in simonoppowa/OpenNutriTracker); Your data › Bring in from OpenNutriTracker takes its export .zip (JSON or CSV bundle): what was eaten (nutrients for the amount, old Open Food Facts rows' minerals scaled) and workouts (kind from the Compendium code). Brought in once (same time and food, or same start and kind, is skipped). Weight history isn't read: its file's shape isn't documented.
+
 ## Rules for whoever carries on
 
 - **Don't compile the app, Core or the server on the laptop at all** (not even `cargo check`; a server check heated the drive 11°C, 17 Dec). Push and read GitHub's results. Locally only `cargo test -p health` when it has few dependencies (it now pulls `plenty-nutrition`'s SQLite, so leave that to GitHub too).
@@ -30,7 +37,7 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - 17 Dec: Published to the Plenty Apps F-Droid repo (`plenty-fdroid`), like the family's other apps.
 
 - 17 Dec: Cycle reminders' title is only "Health reminder" with no cycle words at all (Plenty Core's notifications have no separate lock-screen version yet; handover §8.12 wants cycle words hidden on the lock screen). Suggest a `public` text in Core's `notify`/`remind` later; then the words can show when unlocked.
-- 17 Dec: The energy unit is read from the shared setting `plenty_format_energy` ("cal" for Cal); Plenty Core's Format page has no Energy row yet (outline §6.4), so everyone sees kJ until Core adds it.
+- 17 Dec: The energy unit is Plenty Core's Format › Energy (`plenty_format_energy`, added on `health-core`); nothing chosen follows the region (kJ in Australia and New Zealand). Widgets use the chosen one, else kJ.
 - 17 Dec: Health Connect is read again from the day before the last read (whole days, records replaced) instead of with a changes token: Core's `hconnect` has no changes token yet. Same result, a little more reading.
 - 17 Dec: Goals travel to the person's other phones in their Goals record; other Health settings stay per phone for 0.1.0.
 - 17 Dec: "Where sleep comes from" and the other source priorities: each tap moves the next source to the top (no drag list yet).
@@ -39,11 +46,10 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 
 ## Held
 
-- The MET table (`crates/health/src/energy.rs`) is to be checked against the 2024 Compendium's published values before 1.0.0. Suggest: the next helper with the paper open checks each row.
-- Make a cycle report (PDF): says "comes in the next version" for now. Suggest building it in part B with plenty-pdf.
 - Rings are drawn as filled arcs (Slint paths); check sizes on the Pixel.
-- Step counter on the phone (Android 8 to 13, `move.phone_steps`): the switch is there, the counting isn't (outline §6.5 held to part B).
-- Samsung Health CSV and OpenNutriTracker imports: part B (the formats need real sample files). Suggest: build them from sample exports on the Pixel.
+- **Samsung Health CSV import: still held.** Samsung doesn't publish what its "Download personal data" files and columns mean (only forum questions, no data dictionary), so it waits for real sample exports on the Pixel.
+- **Health Connect changes token: noted for the Core chat, not built.** Deletions come back as Health Connect's record ids only, so the app would need a phone-only id-to-day table to know which days to read again; Health keeps reading whole days from the day before the last read (same result). Written in Plenty Core's STATUS (`health-core`).
+- On the Pixel (part B): the cycle report through the share sheet; the step counter on an Android 8 to 13 phone (the Pixel 9a is Android 16, where Health Connect counts, so the counter stays off there); OpenNutriTracker from a real export.
 
 ## Open questions (new; the build carries on with the suggestion)
 
