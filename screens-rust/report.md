@@ -30,6 +30,7 @@ None.
   - From a file: opened another app or Android's own screen
   - Scan another device's code: did nothing on screen
   - Bring in an Apple Health export: opened another app or Android's own screen
+  - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
   - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
@@ -37,7 +38,7 @@ None.
 - `011.png` normal: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 4 minutes ago: opened another app or Android's own screen
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
 - `012.png` normal: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
