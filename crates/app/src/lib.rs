@@ -1978,10 +1978,12 @@ fn words(win: &HealthWindow) {
     win.set_w_later(w("hl_plus_5").into());
     win.set_w_hour_back(w("hl_minus_hour").into());
     win.set_w_hour_on(w("hl_plus_hour").into());
-    win.set_bin_explain(w("plenty_bin_explain").into());
-    win.set_bin_nothing(w("plenty_bin_nothing").into());
-    win.set_bin_empty_label(w("plenty_bin_empty").into());
-    win.set_bin_restore(w("plenty_bin_restore").into());
+    // Plenty Core's own words for the bin, with its days filled in
+    let bin = plenty_ui::bin::words();
+    win.set_bin_explain(bin.explain.into());
+    win.set_bin_nothing(bin.nothing.into());
+    win.set_bin_empty_label(bin.empty.into());
+    win.set_bin_restore(bin.restore.into());
 }
 
 /// Starts the app on `win`.
