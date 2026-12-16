@@ -1,17 +1,19 @@
-# screens-rust-sideways: success
+# screens-rust-sideways: cancelled
 
-- commit: b9a5968e5b597554d6ed2d8ed0388851b442abbd
+- commit: bfc6a49e304e2b08d7fcbd1137d164eebe1552b3
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/49917091855
-- time: 2026-12-16T22:24:58Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/49921713175
+- time: 2026-12-16T22:35:30Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+   Compiling health-logic v0.1.0 (/home/runner/work/plenty-health/plenty-health/crates/logic)
    Compiling plenty-shell v0.28.0 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
-    Finished `release` profile [optimized] target(s) in 4m 22s
+   Compiling plenty-codes v0.28.0 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-codes)
+    Finished `release` profile [optimized] target(s) in 1m 10s
      Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
@@ -30,31 +32,31 @@ Daemon will be stopped at the end of the build
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
 > Task :shell:javaPreCompileDebug
-> Task :shell:parseDebugLocalResources
 > Task :shell:mergeDebugAssets
-> Task :app:parseDebugLocalResources
+> Task :shell:parseDebugLocalResources
 > Task :app:mergeDebugAssets
+> Task :app:parseDebugLocalResources
 > Task :app:compressDebugAssets
-> Task :app:generateDebugRFile
 > Task :shell:generateDebugRFile
+> Task :app:generateDebugRFile
+> Task :app:generateDebugGlobalSynthetics
 > Task :shell:compileDebugKotlin NO-SOURCE
 
 > Task :shell:compileDebugJavaWithJavac
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 
+> Task :shell:compressDebugJavaRes NO-SOURCE
 > Task :shell:bundleLibCompileToJarDebug
-> Task :app:generateDebugGlobalSynthetics
 > Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:checkDebugDuplicateClasses
 > Task :app:compileDebugJavaWithJavac
 > Task :app:compressDebugJavaRes NO-SOURCE
-> Task :shell:compressDebugJavaRes NO-SOURCE
-> Task :app:mergeDebugJavaResource
 > Task :app:desugarDebugFileDependencies
-> Task :app:checkDebugDuplicateClasses
-> Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugJavaResource
 > Task :shell:writeDebugAarMetadata
 > Task :app:mapDebugSourceSetPaths
+> Task :shell:bundleLibRuntimeToDirDebug
 > Task :app:checkDebugAarMetadata
 > Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
@@ -88,34 +90,34 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 Unable to strip the following libraries, packaging them as they are: libplenty_health.so. Run with --info option to learn more.
 
 > Task :app:processDebugResources
-> Task :app:mergeExtDexDebug
 > Task :app:validateSigningDebug
+> Task :app:mergeExtDexDebug
 > Task :app:mergeLibDexDebug
 > Task :app:dexBuilderDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:mergeProjectDexDebug
 > Task :app:writeDebugSigningConfigVersions
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:checkDebugAarMetadata
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:extractDebugAnnotations
 > Task :shell:extractDeepLinksForAarDebug
 > Task :shell:mergeDebugGeneratedProguardFiles
 > Task :shell:mergeDebugConsumerProguardFiles
 > Task :shell:prepareDebugArtProfile
 > Task :shell:prepareLintJarForPublish
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
 
 > Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
 There are no .so files available to package in the APK for armeabi-v7a.
+There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797459246470.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797460451803.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
 
@@ -125,9 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 27s
+BUILD SUCCESSFUL in 26s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-made-up person seeded and screenshots allowed (files/rust: 2 files)
-24 screenshots, 0 problems: out/report.md
 ```
