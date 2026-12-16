@@ -6,10 +6,14 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 
 - Part A (laptop), pass 1: the outline, the handover and the pictures. **Done.**
 - Pass 2: the engine (`crates/health`) with tests: records (with the new `reading` kind), days, units, food maths and search order, steps by priority, move minutes, streaks, MET energy, water, sleep and naps, fasting, cycle estimates, settings, the Health file and CSV, imports (weights CSV, openScale, Apple Health streamed). 69 tests. **Done.**
-- Pass 3 (next): Plenty Core's `hconnect` shell part and `plenty-nutrition` (`health-core`).
-- Pass 4: the app, `android/`, build.yml and release.yml.
-- Pass 5: Plenty Connect's `health` and `cycle` collections (`health-connect`, draft PR).
-- Part B (the Pixel) after that.
+- Pass 3: Plenty Core on `health-core` (854ccef, worktree `~/plenty/plenty-core-health`): `plenty-shell::hconnect` with `PlentyHealthConnect` (Jetpack client 1.1.0) and `PlentyHealthRationale`, a tile that acts (`widget::TILE`), and the new crate `plenty-nutrition` (Australian food list reader, Open Food Facts with its cache). The engine now uses its `Nutrients`; the submodule follows `health-core`. **Done** (Check on GitHub).
+- Pass 4 (started): `android/` (manifest with Health Connect's permissions, rationale activity and alias, three widgets, the Add water tile; `proguard-rules.pro`), `gradle.properties` (0.1.0, code 10), `release.yml` (signed APKs, tells `plenty-fdroid`). **Next:** `crates/logic` and `crates/app` (shape: Little Joey's `crates/logic` and `crates/app`), the widgets' layouts, then build.yml gains the app's jobs (copy Little Joey's), green Build.
+- Pass 5: Plenty Connect, `health-connect`, draft PR plentysoftware/plenty-connect#6: `health` and `cycle` private-only, Health in the apps list, black-box `test/health.test.mjs`. **Done** (checks on GitHub).
+- Part B (the Pixel) after pass 4.
+
+## Rules for whoever carries on
+
+- **Don't compile the app, Core or the server on the laptop at all** (not even `cargo check`; a server check heated the drive 11°C, 17 Dec). Push and read GitHub's results. Locally only `cargo test -p health` when it has few dependencies (it now pulls `plenty-nutrition`'s SQLite, so leave that to GitHub too).
 
 ## Decisions made for Declan
 

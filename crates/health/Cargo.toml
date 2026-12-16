@@ -12,6 +12,7 @@ serde_json = { version = "1", features = ["preserve_order"] }
 csv = "1"
 zip = { version = "2", default-features = false, features = ["deflate"] }
 quick-xml = "0.37"
+plenty-nutrition = { path = "../../plenty-core/crates/plenty-nutrition" }
 
 [lints]
 workspace = true
