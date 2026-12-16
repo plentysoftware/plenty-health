@@ -649,7 +649,7 @@ pub fn workout_name(wk: &Workout) -> String {
 }
 
 /// How many days in a row up to `d` reached a goal (today counts once reached).
-pub fn run_of(cx: &Ctx<'_>, d: Date, f: &dyn Fn(Date) -> (i64, i64)) -> i64 {
+pub fn run_of(_cx: &Ctx<'_>, d: Date, f: &dyn Fn(Date) -> (i64, i64)) -> i64 {
     let days: Vec<(i64, i64)> = (0..60)
         .rev()
         .map(|i| f(health::day::add_days(d, -i)))
