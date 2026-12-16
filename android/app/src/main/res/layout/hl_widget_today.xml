@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Today widget (handover §5.20): the rings' three lines, each with its bar. Drawn from Rust (plenty-shell's PlentyWidget, health-logic's widgets); every widget has every view, and
+     what a widget doesn't use is hidden -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hl_w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/hl_widget_bg" android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/hl_w_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFF3F6F4" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" />
+    <TextView android:id="@+id/hl_w_line1" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFF3F6F4" android:textSize="13sp" android:maxLines="1" />
+    <ProgressBar android:id="@+id/hl_w_bar1" style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent" android:layout_height="6dp" android:max="1000" android:progress="0"
+        android:progressTint="#FFFF8A65" android:progressBackgroundTint="#55F3F6F4" />
+    <TextView android:id="@+id/hl_w_line2" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFF3F6F4" android:textSize="13sp" android:maxLines="1" android:visibility="gone" />
+    <ProgressBar android:id="@+id/hl_w_bar2" style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent" android:layout_height="6dp" android:max="1000" android:progress="0"
+        android:progressTint="#FFFF8A65" android:progressBackgroundTint="#55F3F6F4" android:visibility="gone" />
+    <TextView android:id="@+id/hl_w_line3" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFF3F6F4" android:textSize="13sp" android:maxLines="1" android:visibility="gone" />
+    <ProgressBar android:id="@+id/hl_w_bar3" style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent" android:layout_height="6dp" android:max="1000" android:progress="0"
+        android:progressTint="#FFFF8A65" android:progressBackgroundTint="#55F3F6F4" android:visibility="gone" />
+    <TextView android:id="@+id/hl_w_add" android:layout_width="wrap_content" android:layout_height="40dp"
+        android:layout_marginTop="6dp" android:paddingStart="14dp" android:paddingEnd="14dp" android:gravity="center"
+        android:textColor="#FF2A1408" android:textStyle="bold" android:background="@drawable/hl_widget_button"
+        android:visibility="gone" />
+</LinearLayout>

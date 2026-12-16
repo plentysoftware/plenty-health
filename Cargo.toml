@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/health"]
+members = ["crates/health", "crates/logic"]
 # the app builds for Android with Slint's screen-reader branch: its own workspace, as every family app
 exclude = ["crates/app", "plenty-core"]
 
