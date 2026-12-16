@@ -1,0 +1,18 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+*.keystore
+*.jks
+
+# Rust
+/target
+/crates/app/jniLibs
+/crates/app/target
+
+# the text reader's models, fetched by the build (plenty-core/tools/ocr-models.sh), pinned by SHA-256
+/android/app/src/main/assets/
+/tools/ocr-compare/target
