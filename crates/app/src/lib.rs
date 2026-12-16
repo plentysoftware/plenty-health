@@ -287,6 +287,9 @@ pub struct Detail {
     pub meal: usize,
 }
 
+/// Edit Today's draft: the rings, and the cards as (card, large, on).
+type Draft = (Vec<String>, Vec<(String, bool, bool)>);
+
 /// Everything the screens keep while the app is open.
 pub struct Ui {
     k: Kept,
@@ -306,7 +309,7 @@ pub struct Ui {
     add: AddFood,
     detail: Detail,
     /// Edit Today's draft: rings and cards.
-    draft: Option<(Vec<String>, Vec<(String, bool, bool)>)>,
+    draft: Option<Draft>,
     /// The menu showing: (id, words).
     menu: Vec<(String, String)>,
     /// What the question is for.
