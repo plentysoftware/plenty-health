@@ -2,14 +2,15 @@
 //! **MET × weight kg × hours × 4.184 kJ**, MET by type and how hard. Needs a weight; without one it stays blank.
 //! Always marked "estimate". Never added to the food energy goal.
 //!
-//! The MET values follow the Adult Compendium of Physical Activities (credited in About). They are held for a check
-//! against the 2024 Compendium's published table before 1.0.0 (docs/STATUS.md).
+//! The MET values are the 2024 Adult Compendium of Physical Activities' (Herrmann SD, Willis EA, Ainsworth BE and
+//! others, Journal of Sport and Health Science 2024; pacompendium.com; credited in About), checked row by row on
+//! 17 December 2026. Each value names its Compendium code below.
 //!
 //! ```
 //! use health::energy::estimate_kj;
 //! use health::model::Effort;
-//! // a 32-minute moderate walk at 82.4 kg: 3.5 MET
-//! assert_eq!(estimate_kj("walk", Effort::Moderate, 32 * 60, Some(82_400)), Some(644));
+//! // a 32-minute moderate walk at 82.4 kg: 3.8 MET
+//! assert_eq!(estimate_kj("walk", Effort::Moderate, 32 * 60, Some(82_400)), Some(699));
 //! assert_eq!(estimate_kj("walk", Effort::Moderate, 32 * 60, None), None);
 //! ```
 
@@ -18,13 +19,22 @@ use crate::model::Effort;
 /// MET in tenths, by type and effort.
 pub fn met_tenths(kind: &str, effort: Effort) -> i64 {
     let (easy, moderate, hard) = match kind {
-        "walk" => (28, 35, 50),
-        "run" => (70, 98, 118),
-        "cycle" => (40, 68, 100),
-        "swim" => (48, 58, 98),
-        "strength" => (30, 35, 60),
-        "yoga" => (25, 30, 40),
-        "pilates" => (28, 30, 38),
+        // 17152 walking 2.0–2.4 mph, slow · 17190 2.8–3.4 mph, moderate pace · 17200 3.5–3.9 mph, brisk
+        "walk" => (28, 38, 48),
+        // 12020 jogging, general · 12050 running 6–6.3 mph · 12080 running 7.5 mph
+        "run" => (75, 93, 118),
+        // 01010 bicycling <10 mph, leisure · 01030 12–13.9 mph, moderate effort · 01040 14–15.9 mph, vigorous
+        "cycle" => (40, 80, 100),
+        // 18240 laps, freestyle, slow · 18290 crawl, medium speed · 18230 laps, freestyle, fast, vigorous
+        "swim" => (58, 80, 98),
+        // 02054 resistance training, multiple exercises · 02052 squats, deadlift · 02050 vigorous effort
+        "strength" => (35, 50, 60),
+        // 02175 yoga, general · 02185 Vinyasa · 02160 Power
+        "yoga" => (23, 27, 40),
+        // 02103 Pilates, traditional, mat · 02105 Pilates, general · 02022 calisthenics, moderate (the Compendium
+        // has no harder Pilates row)
+        "pilates" => (18, 28, 38),
+        // no one row: the Compendium's light (under 3), moderate (3 to 6) and vigorous (over 6) bands
         _ => (30, 45, 65),
     };
     match effort {

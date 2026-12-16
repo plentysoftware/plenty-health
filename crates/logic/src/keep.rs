@@ -120,6 +120,8 @@ pub struct State {
     pub sources: Vec<String>,
     /// Goal reached notifications already shown: the day's key.
     pub goal_told: String,
+    /// This phone's step counter at its last reading (Android 8 to 13), never sent anywhere.
+    pub counter: Option<health::steps::Counter>,
 }
 
 impl State {
@@ -149,6 +151,13 @@ impl State {
                 })
                 .unwrap_or_default(),
             goal_told: s("goalTold"),
+            counter: v.get("counter").and_then(|c| {
+                Some(health::steps::Counter {
+                    count: c.get("count")?.as_i64()?,
+                    boot: c.get("boot")?.as_i64()?,
+                    at: c.get("at")?.as_i64()?,
+                })
+            }),
         }
     }
 
@@ -164,6 +173,7 @@ impl State {
             "hcProblem": self.hc_problem,
             "sources": self.sources,
             "goalTold": self.goal_told,
+            "counter": self.counter.map(|c| json!({"count": c.count, "boot": c.boot, "at": c.at})),
         })
     }
 }
@@ -301,6 +311,20 @@ impl Kept {
             CYCLE
         } else {
             COLLECTION
+        }
+    }
+
+    /// Food and workout energy as Format says (`plenty_format_energy`: `cal` for Calories, else kilojoules). The
+    /// screens also follow the region when nothing is chosen; this is for the widgets and notifications.
+    pub fn energy(&self) -> health::units::Energy {
+        match self
+            .state
+            .shared
+            .get("plenty_format_energy")
+            .and_then(Value::as_str)
+        {
+            Some("cal") => health::units::Energy::Cal,
+            _ => health::units::Energy::Kj,
         }
     }
 

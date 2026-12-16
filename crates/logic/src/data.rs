@@ -151,7 +151,8 @@ pub fn food_csv(k: &Kept, phone: &dyn Phone) -> Result<Vec<u8>, String> {
     .map_err(|e| e.0)
 }
 
-/// Bringing in from another app: `apple` (export.zip or export.xml), `openscale` or `weights` (CSV). Gives how
+/// Bringing in from another app: `apple` (export.zip or export.xml), `ont` (OpenNutriTracker's export .zip),
+/// `openscale` or `weights` (CSV). Gives how
 /// many weights and meals (and other records) were added.
 pub fn bring_in(
     k: &mut Kept,
@@ -177,6 +178,35 @@ pub fn bring_in(
                 health::import::apple(Cursor::new(bytes), &zone, k.settings.day_start())
             }
         }
+        "ont" => {
+            let mut zip =
+                zip::ZipArchive::new(Cursor::new(bytes)).map_err(|_| crate::w("hl_not_ont"))?;
+            let mut files = Vec::new();
+            for i in 0..zip.len() {
+                let Ok(f) = zip.by_index(i) else { continue };
+                let name = f.name().to_string();
+                let wanted = [
+                    "user_intake.json",
+                    "user_activity.json",
+                    "user_intake.csv",
+                    "user_activity.csv",
+                ];
+                if !wanted.iter().any(|w| name.rsplit('/').next() == Some(*w)) {
+                    continue;
+                }
+                let mut text = String::new();
+                if f.take(health::limits::IMPORT_BYTES)
+                    .read_to_string(&mut text)
+                    .is_ok()
+                {
+                    files.push((name, text));
+                }
+            }
+            if files.is_empty() {
+                return Err(crate::w("hl_not_ont"));
+            }
+            health::import::opennutritracker(&files, &zone)
+        }
         "openscale" => health::import::openscale_csv(&String::from_utf8_lossy(bytes), &zone),
         _ => health::import::weights_csv(&String::from_utf8_lossy(bytes), &zone),
     };
@@ -184,15 +214,24 @@ pub fn bring_in(
     let me = k.me();
     let snap = crate::snap::Snap::read(k, &me);
     for r in brought.records {
-        // the same weight at the same moment isn't added twice
-        if let Record::Weight(wt) = &r {
-            if snap
+        // the same weight at the same moment isn't added twice; nor the same food or workout
+        let there = match &r {
+            Record::Weight(wt) => snap
                 .weights
                 .iter()
-                .any(|(_, x)| x.time == wt.time && x.weight_g == wt.weight_g)
-            {
-                continue;
-            }
+                .any(|(_, x)| x.time == wt.time && x.weight_g == wt.weight_g),
+            Record::Entry(e) => snap
+                .entries
+                .iter()
+                .any(|(_, x)| x.time == e.time && x.name == e.name && x.grams == e.grams),
+            Record::Workout(wk) => snap
+                .workouts
+                .iter()
+                .any(|(_, x)| x.start == wk.start && x.kind == wk.kind),
+            _ => false,
+        };
+        if there {
+            continue;
         }
         let id = match &r {
             Record::CycleDay(c) => health::model::ids::cycle_day(&me, &c.date),
@@ -240,6 +279,23 @@ mod tests {
             "nothing twice"
         );
         assert!(backup_name(&phone).ends_with(".plentyhealth"));
+    }
+
+    #[test]
+    fn opennutritracker_comes_in_once() {
+        use std::io::Write;
+        let dir = tempfile::tempdir().unwrap();
+        let phone = Fake::new(dir.path(), NOW);
+        let mut k = Kept::open(dir.path()).unwrap();
+        let mut zip = zip::ZipWriter::new(Cursor::new(Vec::new()));
+        zip.start_file("user_intake.json", zip::write::SimpleFileOptions::default())
+            .unwrap();
+        zip.write_all(br#"[{"id":"a","unit":"g","amount":50,"type":"lunch","dateTime":"2026-12-01T12:00:00.000","meal":{"name":"Rice","source":"custom","nutriments":{"energyKcal100":130}}}]"#)
+            .unwrap();
+        let file = zip.finish().unwrap().into_inner();
+        assert_eq!(bring_in(&mut k, &phone, "ont", &file).unwrap(), (0, 1, 0));
+        assert_eq!(bring_in(&mut k, &phone, "ont", &file).unwrap(), (0, 0, 0));
+        assert!(bring_in(&mut k, &phone, "ont", b"not a zip").is_err());
     }
 
     #[test]

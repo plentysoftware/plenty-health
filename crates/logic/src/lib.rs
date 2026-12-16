@@ -28,6 +28,7 @@
 )]
 
 pub mod act;
+pub mod counter;
 pub mod data;
 pub mod devices;
 pub mod forms;
@@ -37,6 +38,7 @@ pub mod notes;
 pub mod pages;
 pub mod phone;
 pub mod rekey;
+pub mod report;
 pub mod snap;
 pub mod sync;
 pub mod view;

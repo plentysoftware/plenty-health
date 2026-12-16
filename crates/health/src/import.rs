@@ -6,7 +6,10 @@
 //! - Apple Health's `export.xml`, **streamed** (an export can be gigabytes): weight, body fat, water, food energy,
 //!   sleep, workouts, steps (as a `reading` from `apple`, hourly) and menstrual flow (kept only while Cycle is on).
 //!
-//! Samsung Health's CSV and OpenNutriTracker's export are held for part B (docs/STATUS.md).
+//! - OpenNutriTracker's export (the `.zip` from its Settings › Export, JSON or CSV), as its `docs/export-format.md`
+//!   describes it: what was eaten (with its nutrients for the amount eaten) and workouts.
+//!
+//! Samsung Health's CSV is held: Samsung doesn't publish what its export's files and columns mean (docs/STATUS.md).
 //!
 //! ```
 //! use health::import::weights_csv;
@@ -344,6 +347,286 @@ pub fn apple<R: BufRead>(xml: R, tz: &TimeZone, day_start: i32) -> Brought {
     out
 }
 
+// ---------------------------------------------------------------- OpenNutriTracker
+
+/// A number from JSON, or from CSV text with `.` or `,` as the decimal mark (`Infinity` and `NaN` are no number).
+fn ont_number(v: Option<&serde_json::Value>) -> Option<f64> {
+    let n = match v? {
+        serde_json::Value::Number(n) => n.as_f64(),
+        serde_json::Value::String(s) => s.trim().replace(',', ".").parse::<f64>().ok(),
+        _ => None,
+    }?;
+    n.is_finite().then_some(n)
+}
+
+fn ont_text(v: Option<&serde_json::Value>) -> String {
+    match v {
+        Some(serde_json::Value::String(s)) => s.trim().to_string(),
+        Some(serde_json::Value::Number(n)) => n.to_string(),
+        _ => String::new(),
+    }
+}
+
+/// The meal slot from OpenNutriTracker's `type`.
+fn ont_meal(t: &str) -> u8 {
+    match t.trim().to_ascii_lowercase().as_str() {
+        "lunch" => 1,
+        "dinner" => 2,
+        "snack" => 3,
+        _ => 0,
+    }
+}
+
+/// One intake (`user_intake.json`'s shape; the CSV rows are turned into it first) as an Entry.
+fn ont_intake(row: &serde_json::Value, tz: &TimeZone) -> Option<Entry> {
+    let time = date_ms(&ont_text(row.get("dateTime")), tz)?;
+    let meal = row.get("meal")?;
+    let n = meal.get("nutriments").cloned().unwrap_or_default();
+    let amount = ont_number(row.get("amount")).filter(|a| *a > 0.0)?;
+    let unit = ont_text(row.get("unit")).to_ascii_lowercase();
+    // grams (or mL) eaten
+    let grams = match unit.as_str() {
+        "g" | "ml" => amount,
+        "serving" => amount * ont_number(meal.get("servingQuantity")).filter(|q| *q > 0.0)?,
+        _ => return None,
+    };
+    let name = ont_text(meal.get("name"));
+    let source = ont_text(meal.get("source"));
+    let code = ont_text(meal.get("code"));
+    // Open Food Facts rows from before dataVersion 1 kept minerals and vitamins in grams
+    let old_off = source == "off" && ont_number(meal.get("dataVersion")).unwrap_or(0.0) < 1.0;
+    let per = |key: &str, scale: f64| -> Option<i64> {
+        let v = ont_number(n.get(key))?;
+        Some((v * grams / 100.0 * scale).round() as i64).filter(|x| *x >= 0)
+    };
+    let small = |key: &str, unit: f64| per(key, if old_off { unit * 1_000.0 } else { 1.0 });
+    let nutrients = Nutrients {
+        energy_kj: per("energyKcal100", 4.184),
+        protein_mg: per("proteins100", 1000.0),
+        fat_mg: per("fat100", 1000.0),
+        satfat_mg: per("saturatedFat100", 1000.0),
+        carb_mg: per("carbohydrates100", 1000.0),
+        sugars_mg: per("sugars100", 1000.0),
+        fibre_mg: per("fiber100", 1000.0),
+        sodium_mg: small("sodium100", 1.0),
+        calcium_mg: small("calcium100", 1.0),
+        iron_mg: small("iron100", 1.0),
+        potassium_mg: small("potassium100", 1.0),
+        magnesium_mg: small("magnesium100", 1.0),
+        vitd_ug: small("vitaminD100", 1_000.0),
+        b12_ug: small("vitaminB12100", 1_000.0),
+        ..Nutrients::default()
+    };
+    let (unit_out, amount_out) = match unit.as_str() {
+        "g" => ("g".to_string(), amount.round() as i64),
+        "ml" => ("mL".to_string(), amount.round() as i64),
+        _ => ("serving".to_string(), (amount * 1000.0).round() as i64),
+    };
+    Some(Entry {
+        time,
+        meal: ont_meal(&ont_text(row.get("type"))),
+        name: if name.is_empty() {
+            "OpenNutriTracker".into()
+        } else {
+            crate::cut(&name, crate::limits::TEXT)
+        },
+        brand: crate::cut(&ont_text(meal.get("brands")), crate::limits::TEXT),
+        source: "ont".into(),
+        food: if source == "off" && !code.is_empty() {
+            format!("off:{code}")
+        } else {
+            String::new()
+        },
+        amount: amount_out,
+        unit: unit_out,
+        grams: grams.round() as i64,
+        nutrients,
+        ..Default::default()
+    })
+}
+
+/// One activity (`user_activity.json`'s shape) as a Workout: its kind from the Compendium code and words, how hard
+/// from its MET, its energy as OpenNutriTracker kept it.
+fn ont_activity(row: &serde_json::Value, tz: &TimeZone) -> Option<Workout> {
+    let start = date_ms(&ont_text(row.get("date")), tz)?;
+    let minutes = ont_number(row.get("duration")).filter(|m| *m > 0.0 && *m < 24.0 * 60.0)?;
+    let a = row.get("physicalActivityDBO").cloned().unwrap_or_default();
+    let code = ont_text(a.get("code"));
+    let words = format!(
+        "{} {}",
+        ont_text(a.get("specificActivity")),
+        ont_text(a.get("description"))
+    )
+    .to_lowercase();
+    let kind = if words.contains("yoga") {
+        "yoga"
+    } else if words.contains("pilates") {
+        "pilates"
+    } else if words.contains("swim") {
+        "swim"
+    } else if code.starts_with("17") || words.starts_with("walking") {
+        "walk"
+    } else if code.starts_with("12") {
+        "run"
+    } else if code.starts_with("01") {
+        "cycle"
+    } else if words.contains("resistance") || words.contains("weight") {
+        "strength"
+    } else {
+        "other"
+    };
+    let mets = ont_number(a.get("mets")).unwrap_or(4.0);
+    let kcal = ont_number(row.get("userKcal")).or_else(|| ont_number(row.get("burnedKcal")));
+    Some(Workout {
+        kind: kind.into(),
+        own_name: if kind == "other" {
+            crate::cut(&ont_text(a.get("specificActivity")), crate::limits::TEXT)
+        } else {
+            String::new()
+        },
+        start,
+        duration_s: (minutes * 60.0).round() as i64,
+        energy_kj: kcal
+            .filter(|k| *k >= 0.0)
+            .map(|k| (k * 4.184).round() as i64),
+        effort: if mets < 3.0 {
+            Effort::Easy
+        } else if mets <= 6.0 {
+            Effort::Moderate
+        } else {
+            Effort::Hard
+        },
+        ..Default::default()
+    })
+}
+
+/// A CSV file's rows as objects, by lower-case header.
+fn ont_csv(text: &str) -> Vec<serde_json::Map<String, serde_json::Value>> {
+    let mut r = csv::ReaderBuilder::new()
+        .flexible(true)
+        .from_reader(text.as_bytes());
+    let Ok(head) = r.headers().cloned() else {
+        return Vec::new();
+    };
+    let head: Vec<String> = head.iter().map(|h| h.trim().to_lowercase()).collect();
+    r.records()
+        .map(|row| {
+            let mut m = serde_json::Map::new();
+            if let Ok(row) = row {
+                for (h, v) in head.iter().zip(row.iter()) {
+                    if !v.trim().is_empty() {
+                        m.insert(h.clone(), serde_json::Value::String(v.to_string()));
+                    }
+                }
+            }
+            m
+        })
+        .collect()
+}
+
+/// `user_intake.csv`'s flat row in the JSON shape.
+fn ont_intake_of_csv(m: &serde_json::Map<String, serde_json::Value>) -> serde_json::Value {
+    let g = |k: &str| m.get(k).cloned().unwrap_or(serde_json::Value::Null);
+    let mut n = serde_json::Map::new();
+    for (csv_key, json_key) in [
+        ("kcal_per_100g", "energyKcal100"),
+        ("carbs_per_100g", "carbohydrates100"),
+        ("fat_per_100g", "fat100"),
+        ("protein_per_100g", "proteins100"),
+        ("sugars_per_100g", "sugars100"),
+        ("saturated_fat_per_100g", "saturatedFat100"),
+        ("fiber_per_100g", "fiber100"),
+        ("sodium_per_100g", "sodium100"),
+        ("calcium_per_100g", "calcium100"),
+        ("iron_per_100g", "iron100"),
+        ("potassium_per_100g", "potassium100"),
+        ("magnesium_per_100g", "magnesium100"),
+        ("vitamin_d_per_100g", "vitaminD100"),
+        ("vitamin_b12_per_100g", "vitaminB12100"),
+    ] {
+        n.insert(json_key.into(), g(csv_key));
+    }
+    serde_json::json!({
+        "dateTime": g("date_time"),
+        "type": g("type"),
+        "amount": g("amount"),
+        "unit": g("unit"),
+        "meal": {
+            "code": g("meal_code"),
+            "name": g("meal_name"),
+            "brands": g("meal_brands"),
+            "source": g("meal_source"),
+            "servingQuantity": g("meal_serving_quantity"),
+            "dataVersion": g("meal_data_version"),
+            "nutriments": n,
+        }
+    })
+}
+
+/// `user_activity.csv`'s flat row in the JSON shape.
+fn ont_activity_of_csv(m: &serde_json::Map<String, serde_json::Value>) -> serde_json::Value {
+    let g = |k: &str| m.get(k).cloned().unwrap_or(serde_json::Value::Null);
+    serde_json::json!({
+        "date": g("date"),
+        "duration": g("duration"),
+        "burnedKcal": g("burned_kcal"),
+        "userKcal": g("user_kcal"),
+        "physicalActivityDBO": {
+            "code": g("activity_code"),
+            "specificActivity": g("specific_activity"),
+            "description": g("description"),
+            "mets": g("mets"),
+        }
+    })
+}
+
+/// OpenNutriTracker's export, its files by name (`user_intake.json`, `user_activity.json`, or the CSV bundle's
+/// `user_intake.csv`, `user_activity.csv`): what was eaten and the workouts. Tracked days, recipes and goals aren't
+/// brought in (Health works its days out from what was eaten).
+pub fn opennutritracker(files: &[(String, String)], tz: &TimeZone) -> Brought {
+    let mut out = Brought::default();
+    let file = |name: &str| {
+        files
+            .iter()
+            .find(|(n, _)| n.rsplit('/').next() == Some(name))
+            .map(|(_, t)| t.as_str())
+    };
+    let rows = |json: Option<&str>,
+                csv: Option<&str>,
+                of_csv: fn(&serde_json::Map<String, serde_json::Value>) -> serde_json::Value|
+     -> Vec<serde_json::Value> {
+        if let Some(j) = json {
+            return match serde_json::from_str::<serde_json::Value>(j) {
+                Ok(serde_json::Value::Array(a)) => a,
+                _ => Vec::new(),
+            };
+        }
+        csv.map(|c| ont_csv(c).iter().map(of_csv).collect())
+            .unwrap_or_default()
+    };
+    for row in rows(
+        file("user_intake.json"),
+        file("user_intake.csv"),
+        ont_intake_of_csv,
+    ) {
+        match ont_intake(&row, tz) {
+            Some(e) => out.records.push(Record::Entry(e)),
+            None => out.skipped += 1,
+        }
+    }
+    for row in rows(
+        file("user_activity.json"),
+        file("user_activity.csv"),
+        ont_activity_of_csv,
+    ) {
+        match ont_activity(&row, tz) {
+            Some(w) => out.records.push(Record::Workout(w)),
+            None => out.skipped += 1,
+        }
+    }
+    out
+}
+
 #[cfg(test)]
 mod tests {
     #![allow(clippy::unwrap_used, clippy::panic)]
@@ -399,6 +682,89 @@ mod tests {
             (w.kind.as_str(), w.duration_s, w.distance_mm),
             ("walk", 1920, Some(3_100_000))
         );
+    }
+
+    #[test]
+    fn opennutritracker_json_and_csv() {
+        let intake = r#"[
+          {"id": "a", "unit": "g", "amount": 120.0, "type": "breakfast", "dateTime": "2026-12-14T08:15:00.000",
+           "meal": {"code": "9300633", "name": "Whole Milk", "brands": "Acme", "source": "off", "servingQuantity": 250.0,
+                    "nutriments": {"energyKcal100": 61.0, "proteins100": 3.2, "fat100": 3.3, "sodium100": 0.044},
+                    "dataVersion": 0}},
+          {"id": "b", "unit": "serving", "amount": 2, "type": "snack", "dateTime": "2026-12-14T15:00:00.000",
+           "meal": {"name": "Biscuit", "source": "custom", "servingQuantity": 15,
+                    "nutriments": {"energyKcal100": 480, "sodium100": 300}, "dataVersion": 1}},
+          {"id": "c", "unit": "oz", "amount": 1, "type": "lunch", "dateTime": "2026-12-14T12:00:00.000", "meal": {}}
+        ]"#;
+        let activity = r#"[
+          {"id": "r", "duration": 45.0, "burnedKcal": 320.0, "userKcal": null, "date": "2026-12-14T18:00:00.000",
+           "physicalActivityDBO": {"code": "12050", "specificActivity": "Running, 6 mph", "description": "", "mets": 9.3, "type": "running"}},
+          {"id": "y", "duration": 30, "burnedKcal": 90, "date": "2026-12-15T07:00:00.000",
+           "physicalActivityDBO": {"code": "02185", "specificActivity": "Yoga, Vinyasa", "mets": 2.7, "type": "conditioningExercise"}}
+        ]"#;
+        let files = vec![
+            ("export/user_intake.json".to_string(), intake.to_string()),
+            ("user_activity.json".to_string(), activity.to_string()),
+        ];
+        let got = opennutritracker(&files, &mel());
+        assert_eq!(got.skipped, 1, "ounces aren't a unit Health keeps");
+        let entries: Vec<&Entry> = got
+            .records
+            .iter()
+            .filter_map(|r| match r {
+                Record::Entry(e) => Some(e),
+                _ => None,
+            })
+            .collect();
+        let milk = entries.first().unwrap();
+        assert_eq!((milk.grams, milk.unit.as_str(), milk.meal), (120, "g", 0));
+        assert_eq!(milk.nutrients.energy_kj, Some(306)); // 61 kcal × 1.2 × 4.184
+        assert_eq!(milk.nutrients.protein_mg, Some(3840));
+        assert_eq!(
+            milk.nutrients.sodium_mg,
+            Some(53),
+            "an old Open Food Facts row: grams"
+        );
+        assert_eq!(milk.food, "off:9300633");
+        let biscuit = entries.get(1).unwrap();
+        assert_eq!((biscuit.grams, biscuit.amount, biscuit.meal), (30, 2000, 3));
+        assert_eq!(biscuit.nutrients.sodium_mg, Some(90));
+        let kinds: Vec<(&str, Effort)> = got
+            .records
+            .iter()
+            .filter_map(|r| match r {
+                Record::Workout(w) => Some((w.kind.as_str(), w.effort)),
+                _ => None,
+            })
+            .collect();
+        assert_eq!(kinds, [("run", Effort::Hard), ("yoga", Effort::Easy)]);
+
+        // the CSV bundle: the same rows, flat, with a decimal comma
+        let csv = "id,date_time,type,amount,unit,meal_name,meal_source,kcal_per_100g\nx,2026-12-14T08:15:00.000,lunch,\"100,5\",g,Toast,custom,250\n";
+        let act = "id,date,duration,burned_kcal,activity_code,specific_activity,description,mets,type\nw,2026-12-14T06:40:00.000,32,150,17200,\"Walking, brisk\",,4.8,sport\n";
+        let got = opennutritracker(
+            &[
+                ("user_intake.csv".into(), csv.into()),
+                ("user_activity.csv".into(), act.into()),
+            ],
+            &mel(),
+        );
+        assert_eq!(got.skipped, 0);
+        let Some(Record::Entry(toast)) = got.records.first() else {
+            panic!()
+        };
+        assert_eq!(
+            (toast.grams, toast.meal, toast.nutrients.energy_kj),
+            (101, 1, Some(1051))
+        );
+        let Some(Record::Workout(walk)) = got.records.get(1) else {
+            panic!()
+        };
+        assert_eq!(
+            (walk.kind.as_str(), walk.duration_s, walk.energy_kj),
+            ("walk", 1920, Some(628))
+        );
+        assert!(opennutritracker(&[], &mel()).records.is_empty());
     }
 
     #[test]

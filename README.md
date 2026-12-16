@@ -41,15 +41,15 @@ Plenty Health keeps your steps, water, food, workouts, sleep and weight in one p
 
 - **Five tabs**: Today, Food, Move, Sleep and Trends, in a coloured bar at the bottom.
 - **Today**: Up to three rings for the goals you pick, and cards for water, food, sleep, weight, resting heart rate, workouts and more. Edit Today chooses the cards and their order.
-- **Food**: Log meals from the Australian food list (FSANZ, about 1,600 foods, kept on the phone: searching it never goes online), your recent and favourite foods, your own foods and saved meals, or Open Food Facts by name or barcode (with the camera, or from a photo). Quick add energy too. Energy shows in kJ.
+- **Food**: Log meals from the Australian food list (FSANZ, about 1,600 foods, kept on the phone: searching it never goes online), your recent and favourite foods, your own foods and saved meals, or Open Food Facts by name or barcode (with the camera, or from a photo). Quick add energy too. Energy shows in kJ or Calories, as **Settings › Format › Energy** says (kJ in Australia and New Zealand to start).
 - **Water and drinks**: Add water in a tap, other drinks with their caffeine, and reminders that stop once you reach your goal.
-- **Move**: Steps and move minutes from Health Connect, workouts you log (energy worked out from the 2024 Compendium of Physical Activities), and streaks. Counting steps on the phone itself, without Health Connect, comes later.
+- **Move**: Steps and move minutes from Health Connect, workouts you log (energy worked out from the 2024 Compendium of Physical Activities), and streaks. On Android 8 to 13 the phone counts its own steps too (**Count steps on this phone**), used only for the hours Health Connect has none.
 - **Sleep**: From your watch or logged by hand, with naps kept apart from the main sleep.
 - **Trends**: Week, a month grid of the days you reached your goal, and year.
 - **You**: Your weight history, and About you and Your goals (every question can be skipped; goals are what you type, never worked out for you).
-- **Fasting and cycle**: Both off until you turn them on. Fasting with your own plan, and End fast on its reminder. Cycle days with estimates of the next start and fertile days (never "safe days"), its own lock, and reminders that only ever say "Health reminder".
+- **Fasting and cycle**: Both off until you turn them on. Fasting with your own plan, and End fast on its reminder. Cycle days with estimates of the next start and fertile days (never "safe days"), its own lock, reminders that only ever say "Health reminder", and a cycle report as a PDF (the last 3, 6 or 12 cycles; sex and notes only if you tick them), made on the phone and sent only where you share it.
 - **Health Connect**: Reads what your watch app puts in Health Connect, only the kinds you allow: when the app opens, on Read now and every 30 minutes. Readings from another of your phones say where they came from. Android 9 and newer; Health works without it too.
-- **Bring in and take out**: The Health file, your food as CSV, and imports from Apple Health, openScale and a plain weights CSV.
+- **Bring in and take out**: The Health file, your food as CSV, and imports from Apple Health, OpenNutriTracker (its export .zip: what you ate and your workouts), openScale and a plain weights CSV.
 - **Quick to reach**: Today, Water and Steps widgets, an Add water tile, and shortcuts for Add water, Log food, Scan a barcode and Start a fast.
 - **Plenty Connect**: sync and back up with your household's own server, over an encrypted link. Scan its QR code once and every Plenty app on the phone can join; an app installed later says Welcome back and joins with a tap. Syncs every 15 minutes (or as often as you pick) and a few seconds after you change something.
 - **Sync with your other phone**: no server needed. Pair two phones once with a QR code and they stay in step over your Wi-Fi, encrypted, or through a folder you pick (**Settings › Plenty Connect › Other ways to sync**).
@@ -329,7 +329,8 @@ The Australian food list is made from FSANZ's own file at build time (checked ag
 
 - [Australian Food Composition Database](https://www.foodstandards.gov.au/), Release 3, © Food Standards Australia New Zealand (CC BY 4.0): the Australian food list. Built into the app from FSANZ's own file (checked against its SHA-256) and only changed into a list the phone can search.
 - [Open Food Facts](https://world.openfoodfacts.org) (ODbL): food searches and barcode lookups, while they're switched on.
-- The [2024 Adult Compendium of Physical Activities](https://pacompendium.com/) (Herrmann and others, 2024): the energy a workout uses.
+- The [2024 Adult Compendium of Physical Activities](https://pacompendium.com/) (Herrmann SD, Willis EA, Ainsworth BE and others, *Journal of Sport and Health Science* 13, 2024): the energy a workout uses. Each MET value in `crates/health/src/energy.rs` names its Compendium code (checked 17 December 2026).
+- [pdf-writer](https://github.com/typst/pdf-writer) (MIT or Apache-2.0), through Plenty Core's PDF piece: the cycle report.
 - [Health Connect client](https://developer.android.com/jetpack/androidx/releases/health-connect) (Apache-2.0): Health Connect on Android 9 to 13.
 - [SQLite](https://sqlite.org) (public domain) through [rusqlite](https://github.com/rusqlite/rusqlite) (MIT): the food list. [quick-xml](https://github.com/tafia/quick-xml) (MIT), [csv](https://github.com/BurntSushi/rust-csv) (MIT or Unlicense) and [zip](https://github.com/zip-rs/zip2) (MIT): bringing in and taking out. [jiff](https://github.com/BurntSushi/jiff) (MIT or Unlicense): days in your time zone.
 - [Plenty Core](https://github.com/plentysoftware/plenty-core) (GPL-3.0) and [Slint](https://slint.dev) (GPL-3.0): the app's base and its screens.

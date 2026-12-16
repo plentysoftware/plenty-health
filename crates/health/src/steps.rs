@@ -22,12 +22,16 @@ pub struct Hourly {
     pub hours: Vec<Option<i64>>,
 }
 
-/// The rank of `source` in `priority` (sources not listed come after, in the order found).
-fn rank(source: &str, priority: &[String]) -> usize {
+/// This phone's own step counter's source name (Android 8 to 13).
+pub const PHONE: &str = "phone";
+
+/// The rank of `source` in `priority` (sources not listed come after, in the order found; this phone's own counter
+/// after those, unless listed: it fills in only where Health Connect has no steps).
+pub fn rank(source: &str, priority: &[String]) -> usize {
     priority
         .iter()
         .position(|p| p == source)
-        .unwrap_or(priority.len())
+        .unwrap_or(priority.len() + usize::from(source == PHONE))
 }
 
 /// Per hour, the highest-priority source's count; and the day's total. The same source appearing twice (read on
@@ -67,6 +71,67 @@ pub fn counter_delta(last: Option<i64>, now: i64) -> i64 {
         Some(_) => now.max(0),
         None => 0,
     }
+}
+
+/// One step counter reading: the count since the phone started, when the phone started (ms), when it was read (ms).
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Counter {
+    /// Steps since the phone started.
+    pub count: i64,
+    /// When the phone started (now − time since it started).
+    pub boot: i64,
+    /// When this was read.
+    pub at: i64,
+}
+
+/// The steps taken between two readings and when they started: from the last reading, or after a restart (the phone
+/// started again, or the count went down) the whole new count, from when the phone started. The first reading only
+/// sets the mark: (0, its time).
+///
+/// ```
+/// use health::steps::{taken, Counter};
+/// let a = Counter { count: 1_000, boot: 0, at: 3_600_000 };
+/// let b = Counter { count: 1_500, boot: 0, at: 7_200_000 };
+/// assert_eq!(taken(Some(a), b), (500, 3_600_000));
+/// // a restart: 200 steps since the phone started at 6,000,000
+/// let c = Counter { count: 200, boot: 6_000_000, at: 7_200_000 };
+/// assert_eq!(taken(Some(a), c), (200, 6_000_000));
+/// assert_eq!(taken(None, b), (0, 7_200_000));
+/// ```
+pub fn taken(last: Option<Counter>, now: Counter) -> (i64, i64) {
+    match last {
+        // the start time moves a little between readings (the clocks are read apart): a minute is the same start
+        Some(l) if (now.boot - l.boot).abs() > crate::MINUTE || now.count < l.count => {
+            (now.count.max(0), now.boot.max(l.at).min(now.at))
+        }
+        Some(l) => (now.count - l.count, l.at.min(now.at)),
+        None => (0, now.at),
+    }
+}
+
+/// `steps` shared out by `parts` (times), whole steps, adding up to `steps` exactly: each part's share once, so steps
+/// taken across the day's start count once, split between the two days.
+///
+/// ```
+/// assert_eq!(health::steps::share(100, &[30, 30, 0, 40]), vec![30, 30, 0, 40]);
+/// assert_eq!(health::steps::share(10, &[1, 1, 1]), vec![3, 4, 3]);
+/// assert_eq!(health::steps::share(5, &[]), Vec::<i64>::new());
+/// ```
+pub fn share(steps: i64, parts: &[i64]) -> Vec<i64> {
+    let total: i128 = parts.iter().map(|p| i128::from((*p).max(0))).sum();
+    if total == 0 {
+        return vec![0; parts.len()];
+    }
+    let mut out = Vec::with_capacity(parts.len());
+    let (mut so_far, mut given) = (0i128, 0i64);
+    for p in parts {
+        so_far += i128::from((*p).max(0));
+        let upto =
+            i64::try_from((i128::from(steps) * so_far * 2 + total) / (total * 2)).unwrap_or(steps);
+        out.push(upto - given);
+        given = upto;
+    }
+    out
 }
 
 #[cfg(test)]
