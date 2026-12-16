@@ -5,7 +5,6 @@
 use health_logic::phone::jobs;
 use health_logic::{data, fill, w};
 use plenty_ui::settings::{Page, Row, Section};
-use slint::ComponentHandle;
 
 use crate::{AppPhone, HealthWindow, Ui};
 

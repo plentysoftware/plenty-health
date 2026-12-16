@@ -37,7 +37,7 @@ component ChipRow inherits Flickable {
     callback tapped(string);
     callback picked(int);
     height: 52px;
-    viewport-width: max(self.width, lay.preferred-width);
+    content-width: max(self.width, lay.preferred-width);
     lay := HorizontalLayout {
         spacing: 8px;
         alignment: start;

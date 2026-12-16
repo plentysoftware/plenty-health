@@ -1137,8 +1137,9 @@ fn search_food(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
     if typed.chars().count() < 3 || !st.k.settings.bool("online.off") {
         return;
     }
+    let asked = typed.clone();
     phone.off_search(
-        &typed,
+        &asked,
         Box::new(move |found| {
             later(move |win, st, phone| {
                 if st.add.typed.trim() != typed {
@@ -1182,8 +1183,9 @@ fn barcode(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, code: &str) {
         return;
     }
     say(win, &w("hl_looking_up"), false);
+    let asked = code.clone();
     phone.off_product(
-        &code,
+        &asked,
         Box::new(move |got| {
             later(move |win, st, phone| match got {
                 Ok(p) => {
