@@ -76,6 +76,17 @@
                 <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
             </intent-filter>
         </activity-alias>
+        <!-- reminders (water, bedtime, a fast done, the cycle's): plenty-shell's PlentyReminder keeps the plan and sets
+             them again after a restart, an update or a time change -->
+        <receiver android:name="org.plentysoftware.shell.PlentyReminder" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
         <!-- the Today, Water and Steps widgets: plenty-shell's PlentyWidget -->
         <receiver android:name="org.plentysoftware.health.TodayWidget" android:exported="true" android:label="@string/hl_widget_today">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>

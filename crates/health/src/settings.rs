@@ -146,6 +146,9 @@ const TABLE: &[Row] = &[
     ("hc.priority.sleep", || json!([]), true),
     ("hc.priority.heart", || json!([]), true),
     ("hc.priority.weight", || json!([]), true),
+    // Notifications (handover §8.12) that aren't a page's own switch
+    ("notify.goals", || json!(false), false),
+    ("notify.hc_problem", || json!(true), false),
 ];
 
 /// Protected keys: an import or a sync can only turn them on, never off.
