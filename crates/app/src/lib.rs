@@ -1750,6 +1750,8 @@ fn settings_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &s
         "android_permissions" => phone.open_system("app"),
         "feedback" => phone.open_link("mailto:support@plentysoftware.org?subject=Plenty%20Health"),
         "privacy_link" => phone.open_link("https://apps.plentysoftware.org/privacy/"),
+        // Help's Plenty Software row (Plenty Core before housekeeping-core passes it here)
+        "plenty_software" => phone.open_link(plenty_ui::actions::WEBSITE),
         "made_by" | "source" => phone.open_link("https://github.com/plentysoftware/plenty-health"),
         "reset_settings" => {
             st.k.settings = health_logic::keep::Settings::default();
