@@ -7,7 +7,10 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - Part A (laptop), pass 1: the outline, the handover and the pictures. **Done.**
 - Pass 2: the engine (`crates/health`) with tests: records (with the new `reading` kind), days, units, food maths and search order, steps by priority, move minutes, streaks, MET energy, water, sleep and naps, fasting, cycle estimates, settings, the Health file and CSV, imports (weights CSV, openScale, Apple Health streamed). 69 tests. **Done.**
 - Pass 3: Plenty Core on `health-core` (854ccef, worktree `~/plenty/plenty-core-health`): `plenty-shell::hconnect` with `PlentyHealthConnect` (Jetpack client 1.1.0) and `PlentyHealthRationale`, a tile that acts (`widget::TILE`), and the new crate `plenty-nutrition` (Australian food list reader, Open Food Facts with its cache). The engine now uses its `Nutrients`; the submodule follows `health-core`. **Done** (Check on GitHub).
-- Pass 4 (started): `android/` (manifest with Health Connect's permissions, rationale activity and alias, three widgets, the Add water tile; `proguard-rules.pro`), `gradle.properties` (0.1.0, code 10), `release.yml` (signed APKs, tells `plenty-fdroid`). **Next:** `crates/logic` and `crates/app` (shape: Little Joey's `crates/logic` and `crates/app`), the widgets' layouts, then build.yml gains the app's jobs (copy Little Joey's), green Build.
+- Pass 4: `android/` (manifest with Health Connect's permissions, rationale activity and alias, three widgets and their layouts, the Add water tile, the reminders' receiver; `proguard-rules.pro`), `gradle.properties` (0.1.0, code 10), `release.yml` (signed APKs, tells `plenty-fdroid`). **The app half (16–17 Dec, second helper):**
+  - `crates/logic` (`health-logic`): every screen as data (`view`: Today with up to three rings and the cards, Water, Food with its day, Add food, Food detail, Move, Sleep, Trends week, month grid and year, You, Weight history, Cycle with its month, Fasting, Edit Today, a record's own page, histories, drinks), the forms (`forms`: About you and Your goals for first open, Add weight, Log a workout, Log sleep, other water, a drink, Quick add, Make a food, Log a cycle day, a goal's number, meals, your own fasting plan, changing anything logged), Health Connect readings (`hc`: one `reading` record per kind, source and day, replaced on each read; heart rate as hourly averages; Health's own records never read back), the reminders' plan (`notes`, exact times through Plenty Core's `remind`), Plenty Connect's round (`sync`, `cycle` stays home while phone-only is on), Sync with another device (`devices`), Your data (`data`: the Health file, food CSV, Apple Health, openScale and weights), the widgets' words (`widgets`) and Health's own Settings pages (`pages`). Tests through a fake phone.
+  - `crates/app`: one Slint piece draws every screen's items (`ui/health.slint`), the tabs Today · Food · Move · Sleep · Trends, pages, forms, first open (About you, Your goals), Settings and the bin, the ⋮ and + menus; `android.rs`: Health Connect reads (on open, Read now, every 30 minutes in the background), writes and deletes, Open Food Facts (with its phone-only cache), the Australian food list from the APK's assets, barcode by camera and by a photo through Android's photo picker (`files::Pick::Image`), the widgets and the tile (`widget_hook`), reminders' buttons (Add 250 mL, End fast, Taken), shortcuts (Add water, Log food, Scan a barcode, Start a fast while Fasting is on).
+  - `build.yml`: Little Joey's app jobs (licences, the app's tests, clippy for Android, three debug APKs) and the Australian food list step.
 - Pass 5: Plenty Connect, `health-connect`, draft PR plentysoftware/plenty-connect#6: `health` and `cycle` private-only, Health in the apps list, black-box `test/health.test.mjs`. **Done** (checks on GitHub).
 - Part B (the Pixel) after pass 4.
 
@@ -22,12 +25,23 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - 17 Dec: Open Food Facts is a switch under Privacy and security › Going online (answer 27), on to start, the same switch as Settings › Food.
 - 17 Dec: Published to the Plenty Apps F-Droid repo (`plenty-fdroid`), like the family's other apps.
 
+- 17 Dec: Cycle reminders' title is only "Health reminder" with no cycle words at all (Plenty Core's notifications have no separate lock-screen version yet; handover §8.12 wants cycle words hidden on the lock screen). Suggest a `public` text in Core's `notify`/`remind` later; then the words can show when unlocked.
+- 17 Dec: The energy unit is read from the shared setting `plenty_format_energy` ("cal" for Cal); Plenty Core's Format page has no Energy row yet (outline §6.4), so everyone sees kJ until Core adds it.
+- 17 Dec: Health Connect is read again from the day before the last read (whole days, records replaced) instead of with a changes token: Core's `hconnect` has no changes token yet. Same result, a little more reading.
+- 17 Dec: Goals travel to the person's other phones in their Goals record; other Health settings stay per phone for 0.1.0.
+- 17 Dec: "Where sleep comes from" and the other source priorities: each tap moves the next source to the top (no drag list yet).
+- 17 Dec: Edit Today moves cards with Move earlier / Move later buttons (the handover's screen-reader actions), no hold-and-drag yet.
+- 17 Dec: Times in forms step by 5 minutes and by the hour (−1 h, −5 min, +5 min, +1 h) with Today, Yesterday or 2 days ago.
+
 ## Held
 
 - The MET table (`crates/health/src/energy.rs`) is to be checked against the 2024 Compendium's published values before 1.0.0. Suggest: the next helper with the paper open checks each row.
+- Make a cycle report (PDF): says "comes in the next version" for now. Suggest building it in part B with plenty-pdf.
+- Rings are drawn as filled arcs (Slint paths); check sizes on the Pixel.
+- Step counter on the phone (Android 8 to 13, `move.phone_steps`): the switch is there, the counting isn't (outline §6.5 held to part B).
 - Samsung Health CSV and OpenNutriTracker imports: part B (the formats need real sample files). Suggest: build them from sample exports on the Pixel.
 
 ## Open questions (new; the build carries on with the suggestion)
 
-1. The FSANZ food list is built in CI from FSANZ's files (pinned by SHA-256, never committed). Suggest yes.
-2. Readings from another phone say where they came from ("from Garmin · on Declan's Pixel"). Suggest yes.
+1. The FSANZ food list is built in CI from FSANZ's files (pinned by SHA-256, never committed). Suggest yes. **Built:** FSANZ's terms are Creative Commons Attribution 4.0 ("© Food Standards Australia New Zealand", foodstandards.gov.au/legal-policies/copyright); the file is "AFCD Release 3 - Nutrient profiles.xlsx" from foodstandards.gov.au/sites/default/files/2025-12/ (SHA-256 in `tools/afcd.sha256`); `tools/afcd.py` (Python standard library only) makes `assets/afcd.sqlite` (1,588 foods, 213 drinks per 100 mL) in Build and Release. Never committed.
+2. Readings from another phone say where they came from ("from Garmin · on Declan's Pixel"). Suggest yes. **Built** (`view::from_words`, tested).

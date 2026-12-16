@@ -1309,19 +1309,16 @@ fn g_text(mg: Option<i64>) -> String {
     health::units::grams_text(mg)
 }
 
-/// The nutrients turned on, in Australian label order: (word, field reader, unit is mg).
-pub fn nutrient_rows(
-    s: &Settings,
-) -> Vec<(
+/// A nutrient row: its word, how to read it, its unit.
+pub type NutrientRow = (
     &'static str,
     fn(&health::model::Nutrients) -> Option<i64>,
     &'static str,
-)> {
-    let mut v: Vec<(
-        &'static str,
-        fn(&health::model::Nutrients) -> Option<i64>,
-        &'static str,
-    )> = Vec::new();
+);
+
+/// The nutrients turned on, in Australian label order: (word, field reader, unit is mg).
+pub fn nutrient_rows(s: &Settings) -> Vec<NutrientRow> {
+    let mut v: Vec<NutrientRow> = Vec::new();
     if s.bool("food.n.label") {
         v.push(("hl_n_protein", |n| n.protein_mg, "g"));
         v.push(("hl_n_fat", |n| n.fat_mg, "g"));
