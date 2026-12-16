@@ -11,6 +11,7 @@
 //! - [`hc`]: Health Connect: what a phone read becomes `reading` records (synced, answer H1), and what Health writes.
 //! - [`notes`]: the channels and the reminders' plan.
 //! - [`sync`]: Plenty Connect's round.
+//! - [`rekey`]: records made before joining Plenty Connect take this phone's ids when it joins.
 //! - [`devices`]: Sync with another device.
 //! - [`data`]: Your data and Backups: the Health file, CSV and the imports.
 //! - [`widgets`]: the Today, Water and Steps widgets' words.
@@ -35,6 +36,7 @@ pub mod keep;
 pub mod notes;
 pub mod pages;
 pub mod phone;
+pub mod rekey;
 pub mod snap;
 pub mod sync;
 pub mod view;
