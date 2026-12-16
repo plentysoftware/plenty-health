@@ -1,0 +1,17 @@
+[package]
+name = "health"
+description = "Plenty Health's engine: the records in health and cycle, days that start when the person says, units, food maths and search order, steps by source priority, move minutes, streaks and the month grid, workout energy (MET), water and caffeine, sleep and naps, fasting, cycle estimates, the settings and what stays on the phone, the Health file, CSV and the imports, and the words"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+jiff = { version = "0.2", default-features = false, features = ["std", "tzdb-bundle-always"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+csv = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+quick-xml = "0.37"
+
+[lints]
+workspace = true
