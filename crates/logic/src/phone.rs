@@ -111,4 +111,7 @@ pub mod jobs {
     pub const SYNC: &str = "sync";
     /// Reading Health Connect (every 30 minutes when allowed, handover §8.13).
     pub const READ: &str = "hc_read";
+    /// Reading this phone's own step counter (every 30 minutes on Android 8 to 13 while Count steps on this phone is
+    /// on).
+    pub const STEPS: &str = "steps";
 }

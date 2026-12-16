@@ -186,6 +186,16 @@ pub trait AppPhone: Phone {
     }
     /// Opens Health Connect (or its store page).
     fn hc_open(&self) {}
+    /// Whether this phone counts its own steps here (Android 8 to 13 with a step counter; Health Connect counts them
+    /// on 14 and newer).
+    fn counts_steps(&self) -> bool {
+        false
+    }
+    /// Reads this phone's step counter and keeps the steps since the last reading, off the screen's thread; `then`
+    /// gets the steps added.
+    fn count_steps(&self, then: Box<dyn FnOnce(i64) + Send>) {
+        then(0);
+    }
     /// Looks up a barcode on Open Food Facts (and its cache); `then` hears the product or the problem.
     fn off_product(
         &self,
@@ -314,6 +324,8 @@ pub struct Ui {
     menu: Vec<(String, String)>,
     /// What the question is for.
     asking: String,
+    /// The phone's region (Format's choices start from it).
+    country: String,
 }
 
 type St = Rc<RefCell<Ui>>;
@@ -360,16 +372,14 @@ impl Ui {
         }
     }
 
+    /// kJ or Cal: Format's Energy row, else the region's (kJ in Australia and New Zealand).
     fn energy(&self) -> Energy {
-        match self
-            .k
-            .state
-            .shared
-            .get("plenty_format_energy")
-            .and_then(serde_json::Value::as_str)
-        {
-            Some("cal") => Energy::Cal,
-            _ => Energy::Kj,
+        let r =
+            plenty_ui::region::Region::new(self.shared.region.clone(), &self.country, None, None);
+        if r.kilojoules() {
+            Energy::Kj
+        } else {
+            Energy::Cal
         }
     }
 
@@ -444,10 +454,6 @@ impl Ui {
         let l = lock.cloned().unwrap_or_else(|| self.lock());
         let mut m = self.shared.to_prefs();
         m.extend(l.to_prefs());
-        // the energy unit isn't one of Plenty Core's choices yet: keep it as it was
-        if let Some(e) = self.k.state.shared.get("plenty_format_energy").cloned() {
-            m.insert("plenty_format_energy".into(), e);
-        }
         self.k.state.shared = m;
         let _ = self.k.save();
     }
@@ -943,6 +949,10 @@ fn save_form(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
     let Some((id, a, _, back)) = st.form.clone() else {
         return;
     };
+    if id == "cycle_report" {
+        make_cycle_report(win, st, phone, &a, &back);
+        return;
+    }
     let energy = st.energy();
     match forms::save(&id, &a, &mut st.k, phone, energy) {
         Ok(made) => {
@@ -964,6 +974,33 @@ fn save_form(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
             match made {
                 Some(nid) => saved(win, st, nid, &w("hl_saved")),
                 None => say(win, &w("hl_saved"), false),
+            }
+        }
+        Err(problem) => win.set_fm_problem(problem.into()),
+    }
+}
+
+/// The cycle report: made on the phone, handed to the share sheet (handover §7.9).
+fn make_cycle_report(
+    win: &HealthWindow,
+    st: &mut Ui,
+    phone: &dyn AppPhone,
+    a: &Answers,
+    back: &str,
+) {
+    let me = st.k.me();
+    let snap = Snap::read(&st.k, &me);
+    let days: Vec<health::model::CycleDay> = snap.cycle.into_iter().map(|(_, c)| c).collect();
+    let today = health::day::day_of(phone.now(), &tz(phone), st.k.settings.day_start());
+    match health_logic::report::pdf(&days, forms::report_choice(a), today) {
+        Ok(pdf) => {
+            form_done(win, st, phone, back);
+            if let Err(e) = phone.share_files(&[(
+                health_logic::report::file_name(today),
+                "application/pdf".into(),
+                pdf,
+            )]) {
+                say(win, &e, false);
             }
         }
         Err(problem) => win.set_fm_problem(problem.into()),
@@ -1006,6 +1043,14 @@ fn first_open_done(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
     win.set_screen(0);
     refresh(win, st, phone);
     ask_hc(st, phone);
+    if phone.hc_status() != HcStatus::Ready
+        && st.k.settings.bool("move.phone_steps")
+        && phone.counts_steps()
+    {
+        // Health Connect's own question isn't showing: ask for Physical activity now (Android 10 to 13)
+        phone.ask("activity");
+        phone.every(jobs::STEPS, 30);
+    }
 }
 
 /// Asks Health Connect's permissions for what's turned on (each asked when first needed).
@@ -1480,7 +1525,7 @@ pub(crate) fn tapped(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: 
         }
         "edit_today" => save_edit_today(win, st, phone),
         "cycle_day" => open_form(win, st, phone, id, ""),
-        "cycle_report" => say(win, &w("hl_report_later"), false),
+        "cycle_report" => open_form(win, st, phone, "cycle_report", ""),
         "session" => say(win, &w("hl_lives_elsewhere"), false),
         "menu" => {
             let s = tab_screen(st, phone, 0);
@@ -1661,7 +1706,36 @@ fn set_value(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, key: &str, v
     if key == "fast.on" {
         phone.set_shortcuts(on);
     }
+    if key == "move.phone_steps" && phone.counts_steps() {
+        if on {
+            phone.ask("activity");
+            phone.every(jobs::STEPS, 30);
+            count_steps(phone);
+        } else {
+            phone.every(jobs::STEPS, 0);
+        }
+    }
     show_settings(win, st, phone);
+}
+
+/// This phone's own steps (Android 8 to 13): read the step counter now, then show what changed.
+fn count_steps(phone: &dyn AppPhone) {
+    phone.count_steps(Box::new(|added| {
+        if added <= 0 {
+            return;
+        }
+        later(move |win, st, phone| {
+            // the count was kept in its own copy: read it again
+            if let Some(d) = phone.data_dir() {
+                if let Ok(k) = Kept::open(&d) {
+                    st.k = k;
+                }
+            }
+            if win.get_screen() == 0 {
+                refresh(win, st, phone);
+            }
+        });
+    }));
 }
 
 fn settings_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
@@ -1771,7 +1845,7 @@ fn settings_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &s
             let s = &st.k.settings;
             phone.hc_ask(&health_logic::hc::kinds(s), &[], false, true);
         }
-        "cycle_report" => say(win, &w("hl_report_later"), false),
+        "cycle_report" => open_form(win, st, phone, "cycle_report", "settings"),
         "delete_cycle" => ask(
             win,
             st,
@@ -2015,6 +2089,7 @@ pub fn run(win: &HealthWindow, phone: Rc<dyn AppPhone>) {
         draft: None,
         menu: Vec::new(),
         asking: String::new(),
+        country: phone.country(),
     }));
     words(win);
     win.set_tabs(tabs());
@@ -2085,6 +2160,10 @@ pub fn run(win: &HealthWindow, phone: Rc<dyn AppPhone>) {
         }
         if s.k.settings.bool("hc.background") {
             phone.every(jobs::READ, 30);
+        }
+        if s.k.state.welcomed && s.k.settings.bool("move.phone_steps") && phone.counts_steps() {
+            phone.every(jobs::STEPS, 30);
+            count_steps(phone.as_ref());
         }
     }
     // the clocks (a fast's) move each 30 seconds while the app is open

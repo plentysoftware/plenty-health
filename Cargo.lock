@@ -484,6 +484,7 @@ dependencies = [
  "jiff",
  "plenty-model",
  "plenty-nutrition",
+ "plenty-pdf",
  "plenty-store",
  "plenty-sync",
  "plenty-ui",

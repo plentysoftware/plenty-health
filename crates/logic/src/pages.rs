@@ -85,7 +85,8 @@ pub fn credits() -> Vec<String> {
         "rusqlite and SQLite (MIT, public domain)",
         "Australian Food Composition Database, Release 3, Food Standards Australia New Zealand (credited)",
         "Open Food Facts (Open Database Licence)",
-        "2024 Adult Compendium of Physical Activities (MET values, cited)",
+        "2024 Adult Compendium of Physical Activities: Herrmann SD, Willis EA, Ainsworth BE and others, Journal of Sport and Health Science 13 (2024), pacompendium.com (MET values, cited)",
+        "pdf-writer (MIT or Apache-2.0)",
         "Google's Health Connect client (Apache-2.0)",
         "Ideas from Chompass, OpenNutriTracker, HydroTracker, Gadgetbridge, Feeel, Google, Samsung, Apple, Flo and Clearblue (ideas only, no code)",
     ]

@@ -238,6 +238,32 @@ pub fn estimate(logged: &[Logged], usual: Usual, today: Date) -> Option<Estimate
     })
 }
 
+/// One cycle as logged (the cycle report): its first day, its length in days (none while it's still going) and its
+/// period's length.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Cycle {
+    /// The period's first day.
+    pub start: Date,
+    /// Days to the next period's first day; none for the cycle still going.
+    pub length: Option<i64>,
+    /// Days with flow from the start (spotting included).
+    pub period: i64,
+}
+
+/// Every cycle logged, oldest first.
+pub fn cycles(logged: &[Logged]) -> Vec<Cycle> {
+    let st = starts(logged);
+    let lens = period_lengths(logged, &st);
+    st.iter()
+        .enumerate()
+        .map(|(i, s)| Cycle {
+            start: *s,
+            length: st.get(i + 1).map(|n| days_between(*s, *n)),
+            period: lens.get(i).copied().unwrap_or(0),
+        })
+        .collect()
+}
+
 /// Whether `date` is an expected period day (dashed on the calendar).
 pub fn expected(e: &Estimate, date: Date) -> bool {
     date >= e.next.0 && days_between(e.next.0, date) < e.period_len
@@ -346,6 +372,20 @@ mod tests {
         let e = estimate(&l, Usual::default(), date(2026, 12, 5)).unwrap();
         assert_eq!(e.next.0, date(2026, 12, 27));
         assert_eq!(days_to_next(&e, date(2026, 12, 5)), 22);
+    }
+
+    #[test]
+    fn cycles_as_logged() {
+        let mut l = Vec::new();
+        period(date(2026, 10, 1), 5, &mut l);
+        period(date(2026, 10, 29), 4, &mut l);
+        period(date(2026, 11, 27), 6, &mut l);
+        let c = cycles(&l);
+        let lengths: Vec<Option<i64>> = c.iter().map(|x| x.length).collect();
+        assert_eq!(lengths, [Some(28), Some(29), None]);
+        let periods: Vec<i64> = c.iter().map(|x| x.period).collect();
+        assert_eq!(periods, [5, 4, 6]);
+        assert!(cycles(&[]).is_empty());
     }
 
     #[test]

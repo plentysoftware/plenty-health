@@ -31,7 +31,7 @@ pub fn said(k: &Kept, phone: &dyn Phone, which: &str) -> Said {
         s: &k.settings,
         now: phone.now(),
         tz: &zone,
-        energy: health::units::Energy::Kj,
+        energy: k.energy(),
         device: &device,
         marks: true,
     };

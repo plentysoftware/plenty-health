@@ -393,6 +393,9 @@ pub fn hours_min(minutes: i64) -> String {
 
 /// A source app's name for people.
 pub fn source_name(package: &str) -> String {
+    if package == health::steps::PHONE {
+        return w("hl_this_phone");
+    }
     let known = [
         ("garmin", "Garmin"),
         ("samsung", "Samsung Health"),
@@ -432,10 +435,7 @@ pub fn from_words(r: &Reading, device: &str) -> String {
 // ---------------------------------------------------------------- a day's figures
 
 fn rank(source: &str, priority: &[String]) -> usize {
-    priority
-        .iter()
-        .position(|p| p == source)
-        .unwrap_or(priority.len())
+    health::steps::rank(source, priority)
 }
 
 /// The readings of one kind for one day, the highest-priority source first.

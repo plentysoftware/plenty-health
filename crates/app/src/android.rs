@@ -317,6 +317,12 @@ impl crate::AppPhone for Android<'static> {
         if name == "notifications" && plenty_shell::notify::allowed(self.0) {
             return;
         }
+        // Physical activity is asked for from Android 10; before that the step counter needs nothing
+        if name == "activity"
+            && !plenty_shell::steps::needs_permission(plenty_shell::phone::sdk(self.0))
+        {
+            return;
+        }
         if let Some(p) = permission(name) {
             if !plenty_shell::permission::has(self.0, p) {
                 let _ = plenty_shell::permission::ask(self.0, &[p]);
@@ -326,6 +332,11 @@ impl crate::AppPhone for Android<'static> {
     fn allowed(&self, name: &str) -> bool {
         match name {
             "exact_alarms" => plenty_shell::remind::exact_allowed(self.0),
+            "activity"
+                if !plenty_shell::steps::needs_permission(plenty_shell::phone::sdk(self.0)) =>
+            {
+                true
+            }
             "health_connect" => {
                 self.0.files().is_some() && hconnect::status(self.0) == hconnect::Status::Ready
             }
@@ -597,6 +608,13 @@ impl crate::AppPhone for Android<'static> {
     fn hc_open(&self) {
         let _ = hconnect::open(self.0);
     }
+    fn counts_steps(&self) -> bool {
+        (26..34).contains(&plenty_shell::phone::sdk(self.0)) && plenty_shell::steps::has(self.0)
+    }
+    fn count_steps(&self, then: Box<dyn FnOnce(i64) + Send>) {
+        let p: &'static ShellPhone = self.0;
+        std::thread::spawn(move || then(step_round(p)));
+    }
     fn off_product(
         &self,
         barcode: &str,
@@ -793,7 +811,31 @@ fn other_sync_here(
     ran
 }
 
-/// Background jobs: a sync, a Health Connect read, Sync with another device, and a backup a day.
+/// This phone's own steps (Android 8 to 13): one reading of the step counter, kept by the logic. The steps added.
+fn step_round(p: &ShellPhone) -> i64 {
+    let sdk = plenty_shell::phone::sdk(p);
+    if sdk >= 34 {
+        return 0;
+    }
+    if plenty_shell::steps::needs_permission(sdk)
+        && !plenty_shell::permission::has(p, plenty_shell::steps::PERMISSION)
+    {
+        return 0;
+    }
+    let up = plenty_shell::phone::since_boot_ms(p);
+    if up <= 0 {
+        return 0;
+    }
+    let Some(count) = plenty_shell::steps::count(p, 3_000) else {
+        return 0;
+    };
+    let boot = crate::now_ms() - up;
+    let Ok(_one) = HOOKS.lock() else { return 0 };
+    let Some(mut k) = kept(p) else { return 0 };
+    health_logic::counter::take(&mut k, &Android(p), count, boot)
+}
+
+/// Background jobs: a sync, a Health Connect read, this phone's steps, Sync with another device, and a backup a day.
 fn background_hook(job: &str, p: &ShellPhone) -> bool {
     if job == health_logic::devices::JOB {
         let _ = other_sync_here(p, plenty_sync::phone::runner::BACKGROUND_MS, false);
@@ -801,6 +843,9 @@ fn background_hook(job: &str, p: &ShellPhone) -> bool {
     }
     if job.starts_with(jobs::READ) {
         let _ = hc_round(p);
+    }
+    if job.starts_with(jobs::STEPS) {
+        let _ = step_round(p);
     }
     if job.starts_with(jobs::SYNC) {
         let Ok(_one) = HOOKS.lock() else { return false };

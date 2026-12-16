@@ -471,9 +471,49 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
             f.title = w("hl_plan");
             f.fields = vec![number("hours", &w("hl_fast_hours"), "h")];
         }
+        "cycle_report" => {
+            f.title = w("hl_cycle_report");
+            f.save = w("hl_make_pdf");
+            f.fields.push(choice(
+                "cycles",
+                &w("hl_report_cycles"),
+                crate::report::RANGES
+                    .iter()
+                    .map(|n| {
+                        (
+                            match n {
+                                3 => "3",
+                                6 => "6",
+                                _ => "12",
+                            },
+                            fill("hl_report_cycles_n", &[&n.to_string()]),
+                        )
+                    })
+                    .collect(),
+            ));
+            if s.bool("cycle.log_sex") {
+                f.fields.push(switch("sex", &w("hl_report_with_sex")));
+            }
+            f.fields.push(switch("notes", &w("hl_report_with_notes")));
+            f.fields.push(note(&w("hl_report_info")));
+        }
         _ => {}
     }
     f
+}
+
+/// The cycle report's choices from its form's answers.
+pub fn report_choice(ans: &Answers) -> crate::report::Choice {
+    let on = |k: &str| ans.get(k).map(String::as_str) == Some("on");
+    crate::report::Choice {
+        cycles: ans
+            .get("cycles")
+            .and_then(|n| n.parse().ok())
+            .filter(|n| crate::report::RANGES.contains(n))
+            .unwrap_or(6),
+        sex: on("sex"),
+        notes: on("notes"),
+    }
 }
 
 fn meal_choice(a: &Ask<'_>) -> Field {
@@ -795,6 +835,9 @@ pub fn start(id: &str, k: &Kept, phone: &dyn Phone, energy: Energy) -> Answers {
             for (i, m) in k.settings.meals().into_iter().enumerate() {
                 set(&mut a, &format!("m{i}"), m);
             }
+        }
+        "cycle_report" => {
+            set(&mut a, "cycles", "6".into());
         }
         "fast_own" => {
             set(

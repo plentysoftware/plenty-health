@@ -15,6 +15,7 @@ pub fn your_data() -> Vec<Section> {
         Some(&w("hl_other_apps")),
         vec![
             action(&w("hl_in_apple"), None, "import:apple", None, false),
+            action(&w("hl_in_ont"), None, "import:ont", None, false),
             action(&w("hl_in_openscale"), None, "import:openscale", None, false),
             action(&w("hl_in_weights"), None, "import:weights", None, false),
             action(&w("hl_out_food_csv"), None, "export:food_csv", None, false),
@@ -96,12 +97,12 @@ pub fn data_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &s
             }
             true
         }
-        "choose_import" | "move_from_file" | "import:apple" | "import:openscale"
+        "choose_import" | "move_from_file" | "import:apple" | "import:ont" | "import:openscale"
         | "import:weights" => {
             let what = id.strip_prefix("import:").unwrap_or("").to_string();
             let mime = match what.as_str() {
                 "" => "application/*",
-                "apple" => "*/*",
+                "apple" | "ont" => "*/*",
                 _ => "text/*",
             };
             phone.pick_file(
