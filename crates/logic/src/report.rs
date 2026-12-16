@@ -43,7 +43,7 @@ fn word_of(list: &[(&str, &str)], v: &str) -> String {
 fn counted(days: &[&CycleDay], pick: impl Fn(&CycleDay) -> Vec<String>) -> Vec<(String, usize)> {
     let mut n: std::collections::BTreeMap<String, usize> = std::collections::BTreeMap::new();
     for d in days {
-        let mut seen = pick(*d);
+        let mut seen = pick(d);
         seen.sort();
         seen.dedup();
         for v in seen {
