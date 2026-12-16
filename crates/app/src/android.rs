@@ -94,6 +94,7 @@ impl Phone for Android<'_> {
         crate::now_ms()
     }
     fn zone(&self) -> String {
+        use plenty_sync::calendar_bridge::Zone;
         plenty_shell::zone::PhoneZone::new(self.0).id()
     }
     fn seed(&self) -> u64 {
