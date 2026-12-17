@@ -117,7 +117,7 @@ jobs:
           # 0.x versions are beta releases (pre-release on GitHub until 1.0.0): say so on the release page
           if [ "${v%%.*}" = "0" ]; then
             title="Plenty Health $v (beta)"
-            notes="Beta release: it works and is used every day, but expect the odd rough edge. Please report anything wrong (Settings › Send feedback, or Issues)."
+            notes="Beta release: expect the odd rough edge. Please report anything wrong (Settings › Send feedback, or Issues)."
           else
             title="Plenty Health $v"
             notes=""
