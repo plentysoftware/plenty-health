@@ -35,7 +35,7 @@
 
 Plenty Health keeps your steps, water, food, workouts, sleep and weight in one private app, with fasting and cycle tracking when you turn them on. It reads your watch through Health Connect only if you allow it. It records and shows; it never gives medical, diet or fitness advice. New in the family (0.1.0, beta).
 
-> **Beta.** Plenty Health is in beta (versions 0.x; the badge above shows the newest). It works and people use it every day, but expect the odd rough edge, and back up anything important. Releases are marked "(beta)".
+> **Beta.** Plenty Health is in beta (versions 0.x; the badge above shows the newest). Expect the odd rough edge, and back up anything important. Releases are marked "(beta)". The first release, 0.1.0, passed its automated tests and screen checks but hasn't been tried on a real phone yet; that check is happening now, and fixes follow in 0.1.x.
 
 ## What it does
 
