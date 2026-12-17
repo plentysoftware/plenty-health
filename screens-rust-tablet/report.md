@@ -38,7 +38,7 @@ None.
 - `011.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 4 minutes ago: opened another app or Android's own screen
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
 - `012.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
@@ -63,8 +63,8 @@ None.
   - Man: switched on, then back
 - `023.png` tablet: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
-- `024.png` tablet: Settings › You › Your name, – › Save
-  - Save: opened You
-  - (came back to Settings, not About you)
-  - (came back to Today, not You)
-  - (came back to , not Settings)
+- `024.png` tablet: Settings › You › Your name, – › Save (back to You)
+  - Save: closed About you, back to You
+  - (opened About you again to carry on)
+  - (came back to About you, not You)
+  - (came back to About you, not Settings)
