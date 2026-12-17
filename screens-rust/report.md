@@ -118,64 +118,66 @@ None.
 - `046.png` normal: Settings › Goals › Fat, 70 g › Save (back to Goals)
   - Save: closed Fat, back to Goals
   - (opened Fat again to carry on)
-  - Dietary fibre, 30 g: did nothing on screen
-- `047.png` normal: Settings › Goals › Different goals on weekends (switched)
+- `047.png` normal: Settings › Goals › Dietary fibre, 30 g
+  - Dietary fibre, 30 g: opened Dietary fibre
+- `048.png` normal: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+  - Save: closed Dietary fibre, back to Goals
+  - (opened Dietary fibre again to carry on)
+- `049.png` normal: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched on, then back
-- `048.png` normal: Settings › Goals › Weight you're aiming for, –
+- `050.png` normal: Settings › Goals › Weight you're aiming for, –
   - Weight you're aiming for, –: opened Weight you're aiming for
-- `049.png` normal: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+- `051.png` normal: Settings › Goals › Weight you're aiming for, – › Save (over the page)
   - Save: changed the page
-  - Australia's movement guidelines: opened another app or Android's own screen
-  - Australia's eating guidelines: opened another app or Android's own screen
-- `050.png` normal: Settings › Today
+- `052.png` normal: Settings › Today
   - Today: opened Today
-- `051.png` normal: Settings › Today › Edit Today
+- `053.png` normal: Settings › Today › Edit Today
   - Edit Today: opened Edit Today
-- `052.png` normal: Settings › Today › Edit Today › Steps (switched)
+- `054.png` normal: Settings › Today › Edit Today › Steps (switched)
   - Steps: switched on, then back
-- `053.png` normal: Settings › Today › Edit Today › Move minutes (switched)
+- `055.png` normal: Settings › Today › Edit Today › Move minutes (switched)
   - Move minutes: switched on, then back
-- `054.png` normal: Settings › Today › Edit Today › Water (switched)
+- `056.png` normal: Settings › Today › Edit Today › Water (switched)
   - Water: switched on, then back
-- `055.png` normal: Settings › Today › Edit Today › Energy (switched)
+- `057.png` normal: Settings › Today › Edit Today › Energy (switched)
   - Energy: switched (no change shown), then back
-- `056.png` normal: Settings › Today › Edit Today › Large (over the page)
+- `058.png` normal: Settings › Today › Edit Today › Large (over the page)
   - Large: changed the page
-- `057.png` normal: Settings › Today › Edit Today › Small (over the page)
+- `059.png` normal: Settings › Today › Edit Today › Small (over the page)
   - Small: changed the page
   - Move earlier: did nothing on screen
-- `058.png` normal: Settings › Today › Edit Today › Move later (over the page)
+- `060.png` normal: Settings › Today › Edit Today › Move later (over the page)
   - Move later: changed the page
-- `059.png` normal: Settings › Today › Edit Today › Food (switched)
+- `061.png` normal: Settings › Today › Edit Today › Food (switched)
   - Food: switched on, then back
-- `060.png` normal: Settings › Today › Edit Today › Sleep (switched)
+- `062.png` normal: Settings › Today › Edit Today › Sleep (switched)
   - Sleep: switched on, then back
-- `061.png` normal: Settings › Today › Edit Today › Save (back to Today)
+- `063.png` normal: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-- `062.png` normal: Settings › Today › You
+- `064.png` normal: Settings › Today › You
   - You: opened You
-- `063.png` normal: Settings › Today › You › More options (over the page)
+- `065.png` normal: Settings › Today › You › More options (over the page)
   - More options: changed the page
-- `064.png` normal: Settings › Today › You › Change
+- `066.png` normal: Settings › Today › You › Change
   - Change: opened About you
-- `065.png` normal: Settings › Today › You › Your name
+- `067.png` normal: Settings › Today › You › Your name
   - Your name: opened About you
-- `066.png` normal: Settings › Today › You › Weight, 71.5 kg. Down 0.4 kg this week
+- `068.png` normal: Settings › Today › You › Weight, 71.5 kg. Down 0.4 kg this week
   - Weight, 71.5 kg. Down 0.4 kg this week: opened Weight history
-- `067.png` normal: Settings › Today › Settings (back to Settings)
+- `069.png` normal: Settings › Today › Settings (back to Settings)
   - Settings: closed Today, back to Settings
   - (opened Today again to carry on)
   - Food: did nothing on screen
-- `068.png` normal: Settings › Water
+- `070.png` normal: Settings › Water
   - Water: opened Water
-- `069.png` normal: Settings › Water › Your drinks
+- `071.png` normal: Settings › Water › Your drinks
   - Your drinks: opened Edit drinks
-- `070.png` normal: Settings › Water › Your drinks › Glass, 250 mL (over the page)
+- `072.png` normal: Settings › Water › Your drinks › Glass, 250 mL (over the page)
   - Glass, 250 mL: changed the page
-- `071.png` normal: Settings › Water › Your drinks › Save (over the page)
+- `073.png` normal: Settings › Water › Your drinks › Save (over the page)
   - Save: changed the page
-- `072.png` normal: Settings › Water › Your drinks › Bottle, 600 mL (over the page)
+- `074.png` normal: Settings › Water › Your drinks › Bottle, 600 mL (over the page)
   - Bottle, 600 mL: changed the page
   - (came back to Edit drinks, not Water)
   - (came back to Today, not Settings)
