@@ -38,31 +38,25 @@ None.
 - `011.png` dark: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Back up now, 4 minutes ago: opened another app or Android's own screen
 - `012.png` dark: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
 - `014.png` dark: Settings › You
   - You: opened You
-- `015.png` dark: Settings › You › Your name, – (over the page)
-  - Your name, –: changed the page
-- `016.png` dark: Settings › You › Female (switched)
+- `015.png` dark: Settings › You › Your name, –
+  - Your name, –: opened About you
+- `016.png` dark: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `017.png` dark: Settings › You › Male (switched)
+- `017.png` dark: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `018.png` dark: Settings › You › Intersex (switched)
+- `018.png` dark: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `019.png` dark: Settings › You › Write your own (switched)
+- `019.png` dark: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `020.png` dark: Settings › You › Save (over the page)
-  - Save: changed the page
-- `021.png` dark: Settings › You › Birthday, – (over the page)
-  - Birthday, –: changed the page
-- `022.png` dark: Settings › You › Woman (switched)
-  - Woman: switched on, then back
-- `023.png` dark: Settings › You › Man (switched)
-  - Man: switched on, then back
-- `024.png` dark: Settings › You › Non-binary (switched)
-  - Non-binary: switched on, then back
-  - (came back to You, not Settings)
+- `020.png` dark: Settings › You › Your name, – › Save
+  - Save: opened You
+  - (came back to Settings, not About you)
+  - (came back to Today, not You)
+  - (came back to , not Settings)
