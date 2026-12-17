@@ -1,0 +1,85 @@
+# Screens check: org.plentysoftware.health.debug
+
+## Problems
+
+None.
+
+## large-text
+
+- `001.png` large-text: first open 1
+- `002.png` large-text: first open 2
+- `003.png` large-text: first open 3
+- `004.png` large-text: main screen
+- `005.png` large-text: Settings
+- `006.png` large-text: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+- `007.png` large-text: Settings › Plenty Connect › Paste a join link (over the page)
+  - Paste a join link: opened a dialog
+- `008.png` large-text: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+  - Sync with another device, Off: did nothing on screen
+- `009.png` large-text: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: opened another app or Android's own screen
+  - Choose what to import: opened another app or Android's own screen
+- `010.png` large-text: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: did nothing on screen
+  - Share: did nothing on screen
+  - Send to a device nearby: did nothing on screen
+  - From a file: opened another app or Android's own screen
+  - Scan another device's code: did nothing on screen
+  - Bring in an Apple Health export: did nothing on screen
+  - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
+  - Bring in from openScale (CSV): opened another app or Android's own screen
+  - Bring in weights (CSV): opened another app or Android's own screen
+  - Export food diary as CSV: opened another app or Android's own screen
+  - What's stored: did nothing on screen
+- `011.png` large-text: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
+- `012.png` large-text: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `013.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `014.png` large-text: Settings › You
+  - You: opened You
+- `015.png` large-text: Settings › You › Your name, –
+  - Your name, –: opened About you
+- `016.png` large-text: Settings › You › Your name, – › Female (switched)
+  - Female: switched on, then back
+- `017.png` large-text: Settings › You › Your name, – › Male (switched)
+  - Male: switched on, then back
+- `018.png` large-text: Settings › You › Your name, – › Intersex (switched)
+  - Intersex: switched on, then back
+- `019.png` large-text: Settings › You › Your name, – › Woman (switched)
+  - Woman: switched on, then back
+- `020.png` large-text: Settings › You › Your name, – › Man (switched)
+  - Man: switched on, then back
+- `021.png` large-text: Settings › You › Your name, – › Non-binary (switched)
+  - Non-binary: switched on, then back
+- `022.png` large-text: Settings › You › Your name, – › Save (back to You)
+  - Save: closed About you, back to You
+  - (opened About you again to carry on)
+- `023.png` large-text: Settings › You › Birthday, –
+  - Birthday, –: opened About you
+- `024.png` large-text: Settings › You › Sex, Female
+  - Sex, Female: opened About you
+- `025.png` large-text: Settings › You › Gender, Woman
+  - Gender, Woman: opened About you
+- `026.png` large-text: Settings › You › Height, –
+  - Height, –: opened About you
+- `027.png` large-text: Settings › You › Step length, –
+  - Step length, –: opened About you
+- `028.png` large-text: Settings › Goals
+  - Goals: opened Goals
+- `029.png` large-text: Settings › Goals › Day starts at, 12:00 am (a list of 9)
+  - Day starts at, 12:00 am: opened a list of 9 choices
+- `030.png` large-text: Settings › Goals › Steps, 8000
+  - Steps, 8000: opened Steps
+- `031.png` large-text: Settings › Goals › Steps, 8000 › Save (back to Goals)
+  - Save: closed Steps, back to Goals
+  - (opened Steps again to carry on)
+  - (came back to Steps, not Goals)
+  - (came back to Steps, not Settings)
