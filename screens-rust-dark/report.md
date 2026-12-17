@@ -55,8 +55,14 @@ None.
   - Intersex: switched on, then back
 - `019.png` dark: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `020.png` dark: Settings › You › Your name, – › Save
-  - Save: opened You
-  - (came back to Settings, not About you)
-  - (came back to Today, not You)
-  - (came back to , not Settings)
+- `020.png` dark: Settings › You › Your name, – › Save (back to You)
+  - Save: closed About you, back to You
+  - (opened About you again to carry on)
+- `021.png` dark: Settings › You › Your name, – › Woman (switched)
+  - Woman: switched on, then back
+- `022.png` dark: Settings › You › Your name, – › Man (switched)
+  - Man: switched on, then back
+- `023.png` dark: Settings › You › Your name, – › Non-binary (switched)
+  - Non-binary: switched on, then back
+  - (came back to About you, not You)
+  - (came back to About you, not Settings)
