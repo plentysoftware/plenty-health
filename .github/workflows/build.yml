@@ -77,7 +77,7 @@ jobs:
           python3 -I tools/afcd.py afcd-nutrient-profiles.xlsx android/app/src/main/assets/afcd.sqlite
       - uses: gradle/actions/setup-gradle@v4
       - name: The Android app (debug)
-        run: ./gradlew --no-daemon -p android assembleDebug
+        run: ./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx4g -p android assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: plenty-health-debug

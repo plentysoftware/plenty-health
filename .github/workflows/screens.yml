@@ -68,7 +68,7 @@ jobs:
       - name: Package the app (debug)
         run: |
           set -o pipefail
-          ./gradlew --no-daemon -p android assembleDebug 2>&1 | tee -a build.log
+          ./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx4g -p android assembleDebug 2>&1 | tee -a build.log
           cp "$(ls android/app/build/outputs/apk/debug/*x86_64*.apk | head -1)" screens.apk
       - uses: actions/upload-artifact@v4
         with:

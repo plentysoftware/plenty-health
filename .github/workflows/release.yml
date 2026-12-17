@@ -93,7 +93,7 @@ jobs:
           SIGNING_KEY_PASSWORD: ${{ secrets.PLENTY_KEYSTORE_PASSWORD }}
           TAG: ${{ steps.version.outputs.tag }}
         run: |
-          ./gradlew --no-daemon -p android assembleRelease
+          ./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx4g -p android assembleRelease
           mkdir -p out
           # one APK per phone processor (each with its own version code, set in android/app/build.gradle.kts)
           d=android/app/build/outputs/apk/release
