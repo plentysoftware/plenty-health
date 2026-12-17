@@ -38,33 +38,33 @@ None.
 - `011.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Back up now, 4 minutes ago: opened another app or Android's own screen
 - `012.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
 - `014.png` tablet: Settings › You
   - You: opened You
-- `015.png` tablet: Settings › You › Your name, – (a list of 9)
-  - Your name, –: opened a list of 9 choices
-- `016.png` tablet: Settings › You › Birthday, – (a list of 9)
-  - Birthday, –: opened a list of 9 choices
-- `017.png` tablet: Settings › You › Sex, – (a list of 9)
-  - Sex, –: opened a list of 9 choices
-- `018.png` tablet: Settings › You › Gender, – (a list of 9)
-  - Gender, –: opened a list of 9 choices
-- `019.png` tablet: Settings › You › Height, – (a list of 9)
-  - Height, –: opened a list of 9 choices
-- `020.png` tablet: Settings › You › Step length, – (a list of 9)
-  - Step length, –: opened a list of 9 choices
-- `021.png` tablet: Settings › Goals
-  - Goals: opened Goals
-- `022.png` tablet: Settings › Goals › Day starts at, 12:00 am (a list of 14)
-  - Day starts at, 12:00 am: opened a list of 14 choices
-- `023.png` tablet: Settings › Goals › Steps, 8000
-  - Steps, 8000: opened Steps
-- `024.png` tablet: Settings › Goals › Steps, 8000 › Save
-  - Save: opened Goals
-  - (came back to Settings, not Steps)
-  - (came back to Today, not Goals)
+- `015.png` tablet: Settings › You › Your name, –
+  - Your name, –: opened About you
+- `016.png` tablet: Settings › You › Your name, – › Female (switched)
+  - Female: switched on, then back
+- `017.png` tablet: Settings › You › Your name, – › Male (switched)
+  - Male: switched on, then back
+- `018.png` tablet: Settings › You › Your name, – › Intersex (switched)
+  - Intersex: switched on, then back
+- `019.png` tablet: Settings › You › Your name, – › Write your own (switched)
+  - Write your own: switched on, then back
+- `020.png` tablet: Settings › You › Your name, – › Skip (switched)
+  - Skip: switched on, then back
+- `021.png` tablet: Settings › You › Your name, – › Woman (switched)
+  - Woman: switched on, then back
+- `022.png` tablet: Settings › You › Your name, – › Man (switched)
+  - Man: switched on, then back
+- `023.png` tablet: Settings › You › Your name, – › Non-binary (switched)
+  - Non-binary: switched on, then back
+- `024.png` tablet: Settings › You › Your name, – › Save
+  - Save: opened You
+  - (came back to Settings, not About you)
+  - (came back to Today, not You)
   - (came back to , not Settings)
