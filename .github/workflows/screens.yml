@@ -15,11 +15,6 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: write
-env:
-  # Plenty Core's screens.py with the fix for taps under the bottom bar (pricetracker-core, 5e14f0a: a row under
-  # the bar is scrolled up first, so the tap reaches the row, not the tab over it) and a first open's last button
-  # named for the app (screens-tool, ee864bb), until they reach this app's core
-  CORE_SCREENS: ee864bbaf60fcd7d322341be2af5ca5906d5b994
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -55,6 +50,8 @@ jobs:
           curl -sSL -o slint.tgz https://codeload.github.com/fidderr/slint/tar.gz/a7e339888d0b4067f283789df3dc60b3f446e124
           echo "db4cfb48af49db3b717be18ac5c778db4ca66bc21262413992828c5fe4abf79b  slint.tgz" | sha256sum -c -
           mkdir -p "$RUNNER_TEMP/slint" && tar -xzf slint.tgz -C "$RUNNER_TEMP/slint" --strip-components=1
+          # the privacy round's private keyboard (Plenty Core 0.30.0)
+          bash plenty-core/tools/slint-private-keyboard.sh "$RUNNER_TEMP/slint"
           sed -i "s#/home/plentydev/plenty/trial-deps/slint-a11y-a7e339888#$RUNNER_TEMP/slint#g" crates/app/Cargo.toml
       - name: Android's platform 36, Rust for Android
         run: |
@@ -101,11 +98,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # only the check's tool (Plenty Core) and the report script (plenty-apps)
-      - name: Plenty Core's screens.py
+      - name: Plenty Core's screens.py (the submodule's own, v0.31.0)
         run: |
           git submodule update --init --depth 1 plenty-core
-          git -C plenty-core fetch -q --depth 1 origin "$CORE_SCREENS"
-          git -C plenty-core show "$CORE_SCREENS:tools/screens.py" > plenty-core/tools/screens.py
       - uses: actions/checkout@v4
         with:
           repository: plentysoftware/plenty-apps
