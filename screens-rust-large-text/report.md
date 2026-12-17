@@ -29,10 +29,10 @@ None.
   - Send to a device nearby: did nothing on screen
   - From a file: opened another app or Android's own screen
   - Scan another device's code: did nothing on screen
-  - Bring in an Apple Health export: opened another app or Android's own screen
+  - Bring in an Apple Health export: did nothing on screen
   - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
-  - Bring in weights (CSV): opened another app or Android's own screen
+  - Bring in weights (CSV): did nothing on screen
   - Export food diary as CSV: opened another app or Android's own screen
   - What's stored: did nothing on screen
 - `011.png` large-text: Settings › Backups
@@ -59,8 +59,27 @@ None.
   - Man: switched on, then back
 - `021.png` large-text: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
-- `022.png` large-text: Settings › You › Your name, – › Save
-  - Save: opened You
-  - (came back to Settings, not About you)
-  - (came back to Today, not You)
-  - (came back to , not Settings)
+- `022.png` large-text: Settings › You › Your name, – › Save (back to You)
+  - Save: closed About you, back to You
+  - (opened About you again to carry on)
+- `023.png` large-text: Settings › You › Birthday, –
+  - Birthday, –: opened About you
+- `024.png` large-text: Settings › You › Sex, Intersex
+  - Sex, Intersex: opened About you
+- `025.png` large-text: Settings › You › Gender, Non-binary
+  - Gender, Non-binary: opened About you
+- `026.png` large-text: Settings › You › Height, –
+  - Height, –: opened About you
+- `027.png` large-text: Settings › You › Step length, –
+  - Step length, –: opened About you
+- `028.png` large-text: Settings › Goals
+  - Goals: opened Goals
+- `029.png` large-text: Settings › Goals › Day starts at, 12:00 am (a list of 9)
+  - Day starts at, 12:00 am: opened a list of 9 choices
+- `030.png` large-text: Settings › Goals › Steps, 8000
+  - Steps, 8000: opened Steps
+- `031.png` large-text: Settings › Goals › Steps, 8000 › Save (back to Goals)
+  - Save: closed Steps, back to Goals
+  - (opened Steps again to carry on)
+  - (came back to Steps, not Goals)
+  - (came back to Steps, not Settings)
