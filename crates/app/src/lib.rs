@@ -369,6 +369,7 @@ impl Ui {
                 self.k.settings.bool("online.off"),
                 None,
             )],
+            privacy: Default::default(),
         }
     }
 
@@ -1614,6 +1615,7 @@ fn settings_tapped(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, s: usi
                 open_colour(win, &title, key, &palette, chosen);
             }
         }
+        Tapped::Open(url) => phone.open_link(&url),
         Tapped::Nothing => {}
     }
 }
