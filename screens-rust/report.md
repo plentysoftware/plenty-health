@@ -45,24 +45,18 @@ None.
   - Use the recycle bin: switched on, then back
 - `014.png` normal: Settings › You
   - You: opened You
-- `015.png` normal: Settings › You › Your name, – (over the page)
-  - Your name, –: changed the page
-- `016.png` normal: Settings › You › Female (switched)
+- `015.png` normal: Settings › You › Your name, –
+  - Your name, –: opened About you
+- `016.png` normal: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `017.png` normal: Settings › You › Male (switched)
+- `017.png` normal: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `018.png` normal: Settings › You › Intersex (switched)
+- `018.png` normal: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `019.png` normal: Settings › You › Write your own (switched)
+- `019.png` normal: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `020.png` normal: Settings › You › Save (over the page)
-  - Save: changed the page
-- `021.png` normal: Settings › You › Birthday, – (over the page)
-  - Birthday, –: changed the page
-- `022.png` normal: Settings › You › Woman (switched)
-  - Woman: switched on, then back
-- `023.png` normal: Settings › You › Man (switched)
-  - Man: switched on, then back
-- `024.png` normal: Settings › You › Non-binary (switched)
-  - Non-binary: switched on, then back
-  - (came back to You, not Settings)
+- `020.png` normal: Settings › You › Your name, – › Save
+  - Save: opened You
+  - (came back to Settings, not About you)
+  - (came back to Today, not You)
+  - (came back to , not Settings)
