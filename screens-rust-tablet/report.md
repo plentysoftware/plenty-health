@@ -38,7 +38,7 @@ None.
 - `011.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 4 minutes ago: opened another app or Android's own screen
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
 - `012.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
@@ -70,8 +70,8 @@ None.
   - Birthday, –: opened About you
 - `026.png` tablet: Settings › You › Sex, –
   - Sex, –: opened About you
-- `027.png` tablet: Settings › You › Gender, Non-binary
-  - Gender, Non-binary: opened About you
+- `027.png` tablet: Settings › You › Gender, Woman
+  - Gender, Woman: opened About you
 - `028.png` tablet: Settings › You › Height, –
   - Height, –: opened About you
 - `029.png` tablet: Settings › You › Step length, –
