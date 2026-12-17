@@ -38,7 +38,7 @@ None.
 - `011.png` sideways: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
 - `012.png` sideways: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
@@ -55,14 +55,167 @@ None.
   - Intersex: switched on, then back
 - `019.png` sideways: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `020.png` sideways: Settings › You › Your name, – › Save (back to You)
+- `020.png` sideways: Settings › You › Your name, – › Woman (switched)
+  - Woman: switched on, then back
+- `021.png` sideways: Settings › You › Your name, – › Man (switched)
+  - Man: switched on, then back
+- `022.png` sideways: Settings › You › Your name, – › Non-binary (switched)
+  - Non-binary: switched on, then back
+- `023.png` sideways: Settings › You › Your name, – › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `021.png` sideways: Settings › You › Your name, – › Woman (switched)
-  - Woman: switched on, then back
-- `022.png` sideways: Settings › You › Your name, – › Man (switched)
-  - Man: switched on, then back
-- `023.png` sideways: Settings › You › Your name, – › Non-binary (switched)
-  - Non-binary: switched on, then back
-  - (came back to About you, not You)
-  - (came back to About you, not Settings)
+- `024.png` sideways: Settings › You › Birthday, –
+  - Birthday, –: opened About you
+- `025.png` sideways: Settings › You › Sex, Female
+  - Sex, Female: opened About you
+- `026.png` sideways: Settings › You › Gender, Woman
+  - Gender, Woman: opened About you
+- `027.png` sideways: Settings › You › Height, –
+  - Height, –: opened About you
+- `028.png` sideways: Settings › You › Step length, –
+  - Step length, –: opened About you
+- `029.png` sideways: Settings › Goals
+  - Goals: opened Goals
+- `030.png` sideways: Settings › Goals › Day starts at, 12:00 am (a list of 9)
+  - Day starts at, 12:00 am: opened a list of 9 choices
+- `031.png` sideways: Settings › Goals › Steps, 8000
+  - Steps, 8000: opened Steps
+- `032.png` sideways: Settings › Goals › Steps, 8000 › Save (back to Goals)
+  - Save: closed Steps, back to Goals
+  - (opened Steps again to carry on)
+- `033.png` sideways: Settings › Goals › Move minutes, 30 min
+  - Move minutes, 30 min: opened Move minutes
+- `034.png` sideways: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+  - Save: closed Move minutes, back to Goals
+  - (opened Move minutes again to carry on)
+- `035.png` sideways: Settings › Goals › Water, 2.5 L
+  - Water, 2.5 L: opened Water
+- `036.png` sideways: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+  - Save: closed Water, back to Goals
+  - (opened Water again to carry on)
+- `037.png` sideways: Settings › Goals › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep
+- `038.png` sideways: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+  - Save: closed Sleep, back to Goals
+  - (opened Sleep again to carry on)
+- `039.png` sideways: Settings › Goals › Energy, 2079 Cal
+  - Energy, 2079 Cal: opened Energy
+- `040.png` sideways: Settings › Goals › Energy, 2079 Cal › Save (back to Goals)
+  - Save: closed Energy, back to Goals
+  - (opened Energy again to carry on)
+- `041.png` sideways: Settings › Goals › Protein, 110 g
+  - Protein, 110 g: opened Protein
+- `042.png` sideways: Settings › Goals › Protein, 110 g › Save (back to Goals)
+  - Save: closed Protein, back to Goals
+  - (opened Protein again to carry on)
+- `043.png` sideways: Settings › Goals › Carbs, 230 g
+  - Carbs, 230 g: opened Carbs
+- `044.png` sideways: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+  - Save: closed Carbs, back to Goals
+  - (opened Carbs again to carry on)
+- `045.png` sideways: Settings › Goals › Fat, 70 g
+  - Fat, 70 g: opened Fat
+- `046.png` sideways: Settings › Goals › Fat, 70 g › Save (back to Goals)
+  - Save: closed Fat, back to Goals
+  - (opened Fat again to carry on)
+- `047.png` sideways: Settings › Goals › Dietary fibre, 30 g
+  - Dietary fibre, 30 g: opened Dietary fibre
+- `048.png` sideways: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+  - Save: closed Dietary fibre, back to Goals
+  - (opened Dietary fibre again to carry on)
+- `049.png` sideways: Settings › Goals › Different goals on weekends (switched)
+  - Different goals on weekends: switched on, then back
+- `050.png` sideways: Settings › Goals › Weight you're aiming for, –
+  - Weight you're aiming for, –: opened Weight you're aiming for
+- `051.png` sideways: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+  - Save: changed the page
+- `052.png` sideways: Settings › Today
+  - Today: opened Today
+- `053.png` sideways: Settings › Today › Edit Today
+  - Edit Today: opened Edit Today
+- `054.png` sideways: Settings › Today › Edit Today › Steps (switched)
+  - Steps: switched on, then back
+- `055.png` sideways: Settings › Today › Edit Today › Move minutes (switched)
+  - Move minutes: switched on, then back
+- `056.png` sideways: Settings › Today › Edit Today › Water (switched)
+  - Water: switched on, then back
+- `057.png` sideways: Settings › Today › Edit Today › Energy (switched)
+  - Energy: switched (no change shown), then back
+- `058.png` sideways: Settings › Today › Edit Today › Large (over the page)
+  - Large: changed the page
+- `059.png` sideways: Settings › Today › Edit Today › Small (over the page)
+  - Small: changed the page
+  - Move earlier: did nothing on screen
+- `060.png` sideways: Settings › Today › Edit Today › Move later (over the page)
+  - Move later: changed the page
+- `061.png` sideways: Settings › Today › Edit Today › Food (switched)
+  - Food: switched on, then back
+- `062.png` sideways: Settings › Today › Edit Today › Sleep (switched)
+  - Sleep: switched on, then back
+- `063.png` sideways: Settings › Today › Edit Today › Save (back to Today)
+  - Save: closed Edit Today, back to Today
+  - (opened Edit Today again to carry on)
+- `064.png` sideways: Settings › Today › You
+  - You: opened You
+- `065.png` sideways: Settings › Today › You › More options (over the page)
+  - More options: changed the page
+- `066.png` sideways: Settings › Today › You › Change
+  - Change: opened About you
+- `067.png` sideways: Settings › Today › You › Your name
+  - Your name: opened About you
+- `068.png` sideways: Settings › Today › You › Weight, 71.5 kg. Down 0.4 kg this week
+  - Weight, 71.5 kg. Down 0.4 kg this week: opened Weight history
+- `069.png` sideways: Settings › Today › Settings (back to Settings)
+  - Settings: closed Today, back to Settings
+  - (opened Today again to carry on)
+- `070.png` sideways: Settings › Food
+  - Food: opened Food
+- `071.png` sideways: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
+  - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
+- `072.png` sideways: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
+  - Save: closed Meals, back to Food
+  - (opened Meals again to carry on)
+- `073.png` sideways: Settings › Food › Split energy across meals, Evenly (over the page)
+  - Split energy across meals, Evenly: opened a dialog
+- `074.png` sideways: Settings › Food › Show amounts in grams first (switched)
+  - Show amounts in grams first: switched on, then back
+- `075.png` sideways: Settings › Food › Energy, Cal · from Format
+  - Energy, Cal · from Format: opened Format
+- `076.png` sideways: Settings › Food › Energy, Cal · from Format › Units, Region default: Imperial (over the page)
+  - Units, Region default: Imperial: opened a dialog
+- `077.png` sideways: Settings › Food › Energy, Cal · from Format › Temperature, Region default: Fahrenheit (°F) (over the page)
+  - Temperature, Region default: Fahrenheit (°F): opened a dialog
+- `078.png` sideways: Settings › Food › Energy, Cal · from Format › Currency, Region default: USD (a list of 9)
+  - Currency, Region default: USD: opened a list of 9 choices
+- `079.png` sideways: Settings › Food › Energy, Cal · from Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `080.png` sideways: Settings › Food › Energy, Cal · from Format › Energy, Region default: Calories (Cal) (over the page)
+  - Energy, Region default: Calories (Cal): opened a dialog
+- `081.png` sideways: Settings › Food › Energy, Cal · from Format › Date format, Region default: 12/17/2026 (a list of 9)
+  - Date format, Region default: 12/17/2026: opened a list of 9 choices
+- `082.png` sideways: Settings › Food › Energy, Cal · from Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `083.png` sideways: Settings › Food › Energy, Cal · from Format › First day of the week, Region default: Sunday (over the page)
+  - First day of the week, Region default: Sunday: opened a dialog
+- `084.png` sideways: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
+  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched (no change shown), then back
+- `085.png` sideways: Settings › Food › Saturated fat (switched)
+  - Saturated fat: switched on, then back
+- `086.png` sideways: Settings › Food › Calcium (switched)
+  - Calcium: switched on, then back
+- `087.png` sideways: Settings › Food › Iron (switched)
+  - Iron: switched on, then back
+- `088.png` sideways: Settings › Food › Potassium (switched)
+  - Potassium: switched on, then back
+- `089.png` sideways: Settings › Food › Magnesium (switched)
+  - Magnesium: switched on, then back
+- `090.png` sideways: Settings › Food › Vitamin D (switched)
+  - Vitamin D: switched on, then back
+- `091.png` sideways: Settings › Food › Vitamin B12 (switched)
+  - Vitamin B12: switched on, then back
+- `092.png` sideways: Settings › Food › Caffeine (switched)
+  - Caffeine: switched on, then back
+- `093.png` sideways: Settings › Food › Fasting (switched)
+  - Fasting: switched on, then back
+  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
+  - (came back to , not Settings)
