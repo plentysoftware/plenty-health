@@ -168,54 +168,16 @@ None.
 - `069.png` dark: Settings › Today › Settings (back to Settings)
   - Settings: closed Today, back to Settings
   - (opened Today again to carry on)
-- `070.png` dark: Settings › Food
-  - Food: opened Food
-- `071.png` dark: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
-  - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
-- `072.png` dark: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
-  - Save: closed Meals, back to Food
-  - (opened Meals again to carry on)
-- `073.png` dark: Settings › Food › Split energy across meals, Evenly (over the page)
-  - Split energy across meals, Evenly: opened a dialog
-- `074.png` dark: Settings › Food › Show amounts in grams first (switched)
-  - Show amounts in grams first: switched on, then back
-- `075.png` dark: Settings › Food › Energy, Cal · from Format
-  - Energy, Cal · from Format: opened Format
-- `076.png` dark: Settings › Food › Energy, Cal · from Format › Units, Region default: Imperial (over the page)
-  - Units, Region default: Imperial: opened a dialog
-- `077.png` dark: Settings › Food › Energy, Cal · from Format › Temperature, Region default: Fahrenheit (°F) (over the page)
-  - Temperature, Region default: Fahrenheit (°F): opened a dialog
-- `078.png` dark: Settings › Food › Energy, Cal · from Format › Currency, Region default: USD (a list of 9)
-  - Currency, Region default: USD: opened a list of 9 choices
-- `079.png` dark: Settings › Food › Energy, Cal · from Format › Thousands marks, $1,234.00 (over the page)
-  - Thousands marks, $1,234.00: opened a dialog
-- `080.png` dark: Settings › Food › Energy, Cal · from Format › Energy, Region default: Calories (Cal) (over the page)
-  - Energy, Region default: Calories (Cal): opened a dialog
-- `081.png` dark: Settings › Food › Energy, Cal · from Format › Date format, Region default: 12/17/2026 (a list of 9)
-  - Date format, Region default: 12/17/2026: opened a list of 9 choices
-- `082.png` dark: Settings › Food › Energy, Cal · from Format › Time format, Region default: 12-hour (over the page)
-  - Time format, Region default: 12-hour: opened a dialog
-- `083.png` dark: Settings › Food › Energy, Cal · from Format › First day of the week, Region default: Sunday (over the page)
-  - First day of the week, Region default: Sunday: opened a dialog
-- `084.png` dark: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
-  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched (no change shown), then back
-- `085.png` dark: Settings › Food › Saturated fat (switched)
-  - Saturated fat: switched on, then back
-- `086.png` dark: Settings › Food › Calcium (switched)
-  - Calcium: switched on, then back
-- `087.png` dark: Settings › Food › Iron (switched)
-  - Iron: switched on, then back
-- `088.png` dark: Settings › Food › Potassium (switched)
-  - Potassium: switched on, then back
-- `089.png` dark: Settings › Food › Magnesium (switched)
-  - Magnesium: switched on, then back
-- `090.png` dark: Settings › Food › Vitamin D (switched)
-  - Vitamin D: switched on, then back
-- `091.png` dark: Settings › Food › Vitamin B12 (switched)
-  - Vitamin B12: switched on, then back
-- `092.png` dark: Settings › Food › Caffeine (switched)
-  - Caffeine: switched on, then back
-- `093.png` dark: Settings › Food › Fasting (switched)
-  - Fasting: switched on, then back
-  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
-  - (came back to , not Settings)
+  - Food: did nothing on screen
+- `070.png` dark: Settings › Water
+  - Water: opened Water
+- `071.png` dark: Settings › Water › Your drinks
+  - Your drinks: opened Edit drinks
+- `072.png` dark: Settings › Water › Your drinks › Glass, 250 mL (over the page)
+  - Glass, 250 mL: changed the page
+- `073.png` dark: Settings › Water › Your drinks › Save (over the page)
+  - Save: changed the page
+- `074.png` dark: Settings › Water › Your drinks › Bottle, 600 mL (over the page)
+  - Bottle, 600 mL: changed the page
+  - (came back to Edit drinks, not Water)
+  - (came back to Today, not Settings)
