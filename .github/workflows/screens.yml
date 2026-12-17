@@ -98,7 +98,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # only the check's tool (Plenty Core) and the report script (plenty-apps)
-      - name: Plenty Core's screens.py (the submodule's own, v0.31.0)
+      - name: Plenty Core's screens.py (the submodule's own, Plenty Core 0.31.1)
         run: |
           git submodule update --init --depth 1 plenty-core
       - uses: actions/checkout@v4
