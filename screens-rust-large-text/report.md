@@ -32,7 +32,7 @@ None.
   - Bring in an Apple Health export: did nothing on screen
   - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
-  - Bring in weights (CSV): opened another app or Android's own screen
+  - Bring in weights (CSV): did nothing on screen
   - Export food diary as CSV: opened another app or Android's own screen
   - What's stored: did nothing on screen
 - `011.png` large-text: Settings › Backups
