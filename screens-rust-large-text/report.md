@@ -45,22 +45,22 @@ None.
   - Use the recycle bin: switched on, then back
 - `014.png` large-text: Settings › You
   - You: opened You
-- `015.png` large-text: Settings › You › Your name, – (over the page)
-  - Your name, –: changed the page
-- `016.png` large-text: Settings › You › Female (switched)
+- `015.png` large-text: Settings › You › Your name, –
+  - Your name, –: opened About you
+- `016.png` large-text: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `017.png` large-text: Settings › You › Male (switched)
+- `017.png` large-text: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `018.png` large-text: Settings › You › Intersex (switched)
+- `018.png` large-text: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `019.png` large-text: Settings › You › Woman (switched)
+- `019.png` large-text: Settings › You › Your name, – › Woman (switched)
   - Woman: switched on, then back
-- `020.png` large-text: Settings › You › Man (switched)
+- `020.png` large-text: Settings › You › Your name, – › Man (switched)
   - Man: switched on, then back
-- `021.png` large-text: Settings › You › Non-binary (switched)
+- `021.png` large-text: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
-- `022.png` large-text: Settings › You › Save (over the page)
-  - Save: changed the page
-- `023.png` large-text: Settings › You › Birthday, – (over the page)
-  - Birthday, –: changed the page
-  - (came back to You, not Settings)
+- `022.png` large-text: Settings › You › Your name, – › Save
+  - Save: opened You
+  - (came back to Settings, not About you)
+  - (came back to Today, not You)
+  - (came back to , not Settings)
