@@ -131,10 +131,20 @@ component Items inherits VerticalLayout {
                 }
                 if it.fraction >= 0: ProgressBar { fraction: it.fraction; colour: it.colour; spoken: it.title; }
                 if it.line != "": Text { text: it.line; color: PlentyTheme.quiet; font-size: 0.929rem; wrap: word-wrap; accessible-role: none; }
-                if it.labels.length > 0: HorizontalLayout {
+                // two buttons to a row, each half the card, so their words fit at large text (Water's + 250 mL, + Other)
+                if it.labels.length > 0: VerticalLayout {
                     spacing: 8px;
-                    alignment: start;
-                    for l[i] in it.labels: Button { label: l; clicked => { root.tapped(it.ids[i]); } }
+                    for ln in ceil(it.labels.length / 2): HorizontalLayout {
+                        spacing: 8px;
+                        for j in 2: HorizontalLayout {
+                            horizontal-stretch: 1;
+                            if ln * 2 + j < it.labels.length: Button {
+                                horizontal-stretch: 1;
+                                label: it.labels[ln * 2 + j];
+                                clicked => { root.tapped(it.ids[ln * 2 + j]); }
+                            }
+                        }
+                    }
                 }
             }
         }
