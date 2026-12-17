@@ -38,7 +38,7 @@ None.
 - `011.png` dark: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 4 minutes ago: opened another app or Android's own screen
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
 - `012.png` dark: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
