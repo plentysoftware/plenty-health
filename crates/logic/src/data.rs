@@ -21,7 +21,11 @@ pub fn backup_name(phone: &dyn Phone) -> String {
     )
 }
 
-/// The Health file: every record not in the bin (cycle data too, unless `no_cycle`) and the settings that travel.
+/// What marks a record that was in the bin, in a Health file: when it was deleted (ms).
+const BINNED_AT: &str = "binnedAt";
+
+/// The Health file: every record (cycle data too, unless `no_cycle`) and the settings that travel. What's in the bin
+/// goes too, marked with when it was deleted (Declan, 17 December 2026: every app's backup carries the bin).
 pub fn backup(k: &Kept, no_cycle: bool) -> Result<Vec<u8>, String> {
     let mut records: Vec<(String, Value)> = Vec::new();
     for c in [health::COLLECTION, health::CYCLE] {
@@ -32,6 +36,13 @@ pub fn backup(k: &Kept, no_cycle: bool) -> Result<Vec<u8>, String> {
             if !s.deleted {
                 records.push((s.id, s.data));
             }
+        }
+        for s in k.store.bin(c).unwrap_or_default() {
+            let mut data = s.data;
+            if let Value::Object(m) = &mut data {
+                m.insert(BINNED_AT.into(), json!(s.deleted_at.unwrap_or(0)));
+            }
+            records.push((s.id, data));
         }
     }
     let mut settings = Map::new();
@@ -64,7 +75,20 @@ pub fn restore(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<usize, S
             }
             continue;
         }
-        if id.is_empty() || id.len() > 160 || k.record(&id).is_some() {
+        // anything here already (in the bin too) is left as it is
+        let here = [health::COLLECTION, health::CYCLE]
+            .iter()
+            .any(|c| k.store.get(c, &id).ok().flatten().is_some());
+        if id.is_empty() || id.len() > 160 || here {
+            continue;
+        }
+        // the bin's go back to the bin with the day they were deleted; what has waited 30 days stays out
+        let mut v = v;
+        let binned_at = match &mut v {
+            Value::Object(m) => m.remove(BINNED_AT).and_then(|b| b.as_i64()),
+            _ => None,
+        };
+        if binned_at.is_some_and(|at| phone.now() - at >= 30 * 86_400_000) {
             continue;
         }
         let Ok(r) = Record::from_value(v) else {
@@ -72,6 +96,9 @@ pub fn restore(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<usize, S
         };
         if k.put(&id, &r, phone.now()).is_ok() {
             added += 1;
+            if let Some(at) = binned_at {
+                let _ = k.store.delete(r.collection(), &id, at);
+            }
         }
     }
     let _ = k.save();
@@ -279,6 +306,41 @@ mod tests {
             "nothing twice"
         );
         assert!(backup_name(&phone).ends_with(".plentyhealth"));
+    }
+
+    #[test]
+    fn the_bin_goes_in_the_backup_and_comes_back_to_the_bin() {
+        let dir = tempfile::tempdir().unwrap();
+        let phone = Fake::new(dir.path(), NOW);
+        let mut k = Kept::open(dir.path()).unwrap();
+        let (kept, _) = crate::act::first_drink(&mut k, &phone).unwrap();
+        let (gone, _) = crate::act::first_drink(&mut k, &phone).unwrap();
+        assert_ne!(kept, gone);
+        crate::act::delete(&mut k, &phone, &gone);
+        let file = backup(&k, false).unwrap();
+        let dir2 = tempfile::tempdir().unwrap();
+        let phone2 = Fake::new(dir2.path(), NOW);
+        let mut k2 = Kept::open(dir2.path()).unwrap();
+        assert_eq!(
+            restore(&mut k2, &phone2, &file).unwrap(),
+            2,
+            "the bin's too"
+        );
+        assert!(k2.record(&kept).is_some());
+        assert!(k2.record(&gone).is_none(), "not back in the diary");
+        let bin = k2.store.bin(health::COLLECTION).unwrap();
+        assert_eq!(bin.len(), 1, "back in the bin");
+        assert_eq!(bin[0].id, gone);
+        assert_eq!(bin[0].deleted_at, Some(NOW));
+        assert!(!bin[0].data.as_object().unwrap().contains_key("binnedAt"));
+        // a record in the bin here isn't brought back out of it
+        assert_eq!(restore(&mut k2, &phone2, &file).unwrap(), 0);
+        assert!(k2.record(&gone).is_none());
+        // 30 days on, what was in the bin stays out
+        let dir3 = tempfile::tempdir().unwrap();
+        let phone3 = Fake::new(dir3.path(), NOW + 30 * 86_400_000);
+        let mut k3 = Kept::open(dir3.path()).unwrap();
+        assert_eq!(restore(&mut k3, &phone3, &file).unwrap(), 1);
     }
 
     #[test]

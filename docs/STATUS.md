@@ -36,6 +36,9 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - 17 Dec: First open's promise changed to match (it no longer says "stay on this phone").
 - 17 Dec: Open Food Facts is a switch under Privacy and security › Going online (answer 27), on to start, the same switch as Settings › Food.
 - 17 Dec: Published to the Plenty Apps F-Droid repo (`plenty-fdroid`), like the family's other apps.
+- 17 Dec, Declan ("all yes"): **the FSANZ food list is built in CI from FSANZ's files, pinned and never committed** (built: `tools/afcd.py`, SHA-256 in `tools/afcd.sha256`, in Build and Release), and **readings from another phone say where they came from** ("from Garmin · on Declan's Pixel"; built: `view::from_words`). Both confirmed in place.
+- 17 Dec, Declan: **every app's backup carries the bin.** Health's left it out on purpose before; now the Health file has what's in the bin too, each marked with when it was deleted, and bringing it back puts those back in the bin with their days (what has waited 30 days stays out). Bringing a file back no longer takes a record out of this phone's bin (`data::tests::the_bin_goes_in_the_backup_and_comes_back_to_the_bin`).
+- 17 Dec, Declan: Screens pictures keep showing the app already set up for first open (no change). Privacy round design calls accepted as in Plenty Core's STATUS.
 
 - 17 Dec: Cycle reminders' title is only "Health reminder" with no cycle words at all (Plenty Core's notifications have no separate lock-screen version yet; handover §8.12 wants cycle words hidden on the lock screen). Suggest a `public` text in Core's `notify`/`remind` later; then the words can show when unlocked.
 - 17 Dec: The energy unit is Plenty Core's Format › Energy (`plenty_format_energy`, added on `health-core`); nothing chosen follows the region (kJ in Australia and New Zealand). Widgets use the chosen one, else kJ.
@@ -52,7 +55,6 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 - **Health Connect changes token: noted for the Core chat, not built.** Deletions come back as Health Connect's record ids only, so the app would need a phone-only id-to-day table to know which days to read again; Health keeps reading whole days from the day before the last read (same result). Written in Plenty Core's STATUS (`health-core`).
 - On the Pixel (part B): the cycle report through the share sheet; the step counter on an Android 8 to 13 phone (the Pixel 9a is Android 16, where Health Connect counts, so the counter stays off there); OpenNutriTracker from a real export.
 
-## Open questions (new; the build carries on with the suggestion)
+## Open questions
 
-1. The FSANZ food list is built in CI from FSANZ's files (pinned by SHA-256, never committed). Suggest yes. **Built:** FSANZ's terms are Creative Commons Attribution 4.0 ("© Food Standards Australia New Zealand", foodstandards.gov.au/legal-policies/copyright); the file is "AFCD Release 3 - Nutrient profiles.xlsx" from foodstandards.gov.au/sites/default/files/2025-12/ (SHA-256 in `tools/afcd.sha256`); `tools/afcd.py` (Python standard library only) makes `assets/afcd.sqlite` (1,588 foods, 213 drinks per 100 mL) in Build and Release. Never committed.
-2. Readings from another phone say where they came from ("from Garmin · on Declan's Pixel"). Suggest yes. **Built** (`view::from_words`, tested).
+None open. Declan answered both on 17 Dec ("all yes"; see Decisions).
