@@ -25,20 +25,20 @@ None.
 - `010.png` large-text: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: did nothing on screen
-  - Share: did nothing on screen
+  - Share: opened another app or Android's own screen
   - Send to a device nearby: did nothing on screen
   - From a file: opened another app or Android's own screen
   - Scan another device's code: did nothing on screen
   - Bring in an Apple Health export: did nothing on screen
   - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
-  - Bring in weights (CSV): did nothing on screen
+  - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
   - What's stored: did nothing on screen
 - `011.png` large-text: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
 - `012.png` large-text: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
@@ -64,10 +64,10 @@ None.
   - (opened About you again to carry on)
 - `023.png` large-text: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `024.png` large-text: Settings › You › Sex, Intersex
-  - Sex, Intersex: opened About you
-- `025.png` large-text: Settings › You › Gender, Non-binary
-  - Gender, Non-binary: opened About you
+- `024.png` large-text: Settings › You › Sex, Female
+  - Sex, Female: opened About you
+- `025.png` large-text: Settings › You › Gender, Woman
+  - Gender, Woman: opened About you
 - `026.png` large-text: Settings › You › Height, –
   - Height, –: opened About you
 - `027.png` large-text: Settings › You › Step length, –

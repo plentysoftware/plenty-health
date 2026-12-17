@@ -1,17 +1,17 @@
 # screens-rust-large-text: success
 
-- commit: bb3e3bbafd3b3a794f19301a2b8dc217b6199290
+- commit: ebb2d6d9dbab72567d40f1f2084020d61e445aea
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50003503119
-- time: 2026-12-17T08:03:52Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50021426349
+- time: 2026-12-17T09:53:36Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-warning: plenty-health@0.1.0:      |             ^^^^^^^^^^^^^^^
-    Finished `release` profile [optimized] target(s) in 1m 26s
+   Compiling health-logic v0.1.0 (/home/runner/work/plenty-health/plenty-health/crates/logic)
+    Finished `release` profile [optimized] target(s) in 1m 47s
      Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
@@ -32,11 +32,11 @@ Daemon will be stopped at the end of the build
 > Task :app:javaPreCompileDebug
 > Task :shell:mergeDebugAssets
 > Task :shell:parseDebugLocalResources
-> Task :app:parseDebugLocalResources
 > Task :app:mergeDebugAssets
+> Task :app:parseDebugLocalResources
 > Task :app:compressDebugAssets
-> Task :app:generateDebugRFile
 > Task :shell:generateDebugRFile
+> Task :app:generateDebugRFile
 > Task :app:generateDebugGlobalSynthetics
 > Task :shell:compileDebugKotlin NO-SOURCE
 
@@ -54,8 +54,8 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:mergeDebugJavaResource
 > Task :shell:writeDebugAarMetadata
 > Task :app:mapDebugSourceSetPaths
-> Task :app:checkDebugAarMetadata
 > Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:checkDebugAarMetadata
 > Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
@@ -76,26 +76,26 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 
 > Task :app:processDebugManifest
 > Task :shell:mapDebugSourceSetPaths
-> Task :app:processDebugManifestForPackage
 > Task :shell:compileDebugLibraryResources
+> Task :app:processDebugManifestForPackage
 > Task :app:mergeDebugJniLibFolders
 > Task :shell:mergeDebugJniLibFolders
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
 > Task :app:mergeDebugNativeLibs
+> Task :app:processDebugResources
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libplenty_health.so. Run with --info option to learn more.
 
-> Task :app:processDebugResources
 > Task :app:dexBuilderDebug
 > Task :app:mergeProjectDexDebug
 > Task :app:mergeExtDexDebug
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:checkDebugAarMetadata
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:extractDebugAnnotations
 > Task :shell:extractDeepLinksForAarDebug
@@ -115,7 +115,7 @@ There are no .so files available to package in the APK for armeabi-v7a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797493653462.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797500071627.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
 
@@ -125,7 +125,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 21s
+BUILD SUCCESSFUL in 27s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 made-up person seeded and screenshots allowed (files/rust: 2 files)
