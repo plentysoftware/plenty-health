@@ -368,7 +368,11 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
         }
         "you" | "about" => {
             let first = base == "about";
-            f.title = if first { w("hl_step_1") } else { w("hl_you") };
+            f.title = if first {
+                w("hl_step_1")
+            } else {
+                w("hl_about_you")
+            };
             if first {
                 f.fields.push(note(&w("hl_about_you")));
                 f.fields.push(note(&w("hl_about_you_line")));
