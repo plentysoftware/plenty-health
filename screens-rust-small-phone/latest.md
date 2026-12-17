@@ -1,17 +1,17 @@
 # screens-rust-small-phone: success
 
-- commit: b3fad2600666744ff7e2b8b61e06ad715d35402e
+- commit: 0738606b5c4b8e6c430e192c96416f911b963cd9
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50046606469
-- time: 2026-12-17T12:32:53Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50074875046
+- time: 2026-12-17T15:12:01Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-warning: plenty-health@0.1.0:      |             ^^^^^^^^^^^^^^^
-    Finished `release` profile [optimized] target(s) in 1m 40s
+   Compiling health-logic v0.1.0 (/home/runner/work/plenty-health/plenty-health/crates/logic)
+    Finished `release` profile [optimized] target(s) in 1m 33s
      Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
@@ -60,19 +60,12 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :shell:extractDeepLinksDebug
-> Task :app:mergeDebugResources
-> Task :shell:mapDebugSourceSetPaths
-> Task :shell:compileDebugLibraryResources
-> Task :app:mergeDebugJniLibFolders
-> Task :shell:mergeDebugJniLibFolders
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectOnly
 
 > Task :shell:processDebugManifest
 /home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
 	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
 
-> Task :app:mergeDebugNativeLibs
+> Task :app:mergeDebugResources
 
 > Task :app:processDebugMainManifest
 /home/runner/work/plenty-health/plenty-health/android/app/src/main/AndroidManifest.xml:51:37-70 Warning:
@@ -82,17 +75,26 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
 > Task :app:processDebugManifest
+> Task :shell:mapDebugSourceSetPaths
 > Task :app:processDebugManifestForPackage
+> Task :shell:compileDebugLibraryResources
+> Task :app:mergeDebugJniLibFolders
+> Task :shell:mergeDebugJniLibFolders
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :shell:copyDebugJniLibsProjectOnly
+> Task :app:mergeDebugNativeLibs
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libplenty_health.so. Run with --info option to learn more.
 
 > Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
 > Task :app:validateSigningDebug
+> Task :app:mergeLibDexDebug
 > Task :app:dexBuilderDebug
 > Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
 > Task :app:mergeProjectDexDebug
+> Task :app:writeDebugSigningConfigVersions
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:checkDebugAarMetadata
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
@@ -104,10 +106,8 @@ Unable to strip the following libraries, packaging them as they are: libplenty_h
 > Task :shell:prepareLintJarForPublish
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
-> Task :app:mergeExtDexDebug
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
-> Task :app:mergeLibDexDebug
 
 > Task :app:packageDebug
 There are no .so files available to package in the APK for armeabi-v7a.
@@ -115,7 +115,7 @@ There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797508566755.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797517537421.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
 
@@ -125,7 +125,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 24s
+BUILD SUCCESSFUL in 21s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 made-up person seeded and screenshots allowed (files/rust: 2 files)
