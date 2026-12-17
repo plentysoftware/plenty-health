@@ -38,7 +38,7 @@ None.
 - `011.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
 - `012.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `013.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
@@ -189,47 +189,6 @@ None.
 - `078.png` tablet: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
   - Save: closed Meals, back to Food
   - (opened Meals again to carry on)
-- `079.png` tablet: Settings › Food › Split energy across meals, Evenly (over the page)
-  - Split energy across meals, Evenly: opened a dialog
-- `080.png` tablet: Settings › Food › Show amounts in grams first (switched)
-  - Show amounts in grams first: switched on, then back
-- `081.png` tablet: Settings › Food › Energy, Cal · from Format
-  - Energy, Cal · from Format: opened Format
-- `082.png` tablet: Settings › Food › Energy, Cal · from Format › Units, Region default: Imperial (over the page)
-  - Units, Region default: Imperial: opened a dialog
-- `083.png` tablet: Settings › Food › Energy, Cal · from Format › Temperature, Region default: Fahrenheit (°F) (over the page)
-  - Temperature, Region default: Fahrenheit (°F): opened a dialog
-- `084.png` tablet: Settings › Food › Energy, Cal · from Format › Currency, Region default: USD (a list of 14)
-  - Currency, Region default: USD: opened a list of 14 choices
-- `085.png` tablet: Settings › Food › Energy, Cal · from Format › Thousands marks, $1,234.00 (over the page)
-  - Thousands marks, $1,234.00: opened a dialog
-- `086.png` tablet: Settings › Food › Energy, Cal · from Format › Energy, Region default: Calories (Cal) (over the page)
-  - Energy, Region default: Calories (Cal): opened a dialog
-- `087.png` tablet: Settings › Food › Energy, Cal · from Format › Date format, Region default: 12/17/2026 (a list of 10)
-  - Date format, Region default: 12/17/2026: opened a list of 10 choices
-- `088.png` tablet: Settings › Food › Energy, Cal · from Format › Time format, Region default: 12-hour (over the page)
-  - Time format, Region default: 12-hour: opened a dialog
-- `089.png` tablet: Settings › Food › Energy, Cal · from Format › First day of the week, Region default: Sunday (over the page)
-  - First day of the week, Region default: Sunday: opened a dialog
-- `090.png` tablet: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
-  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched on, then back
-- `091.png` tablet: Settings › Food › Saturated fat (switched)
-  - Saturated fat: switched on, then back
-- `092.png` tablet: Settings › Food › Calcium (switched)
-  - Calcium: switched on, then back
-- `093.png` tablet: Settings › Food › Iron (switched)
-  - Iron: switched on, then back
-- `094.png` tablet: Settings › Food › Potassium (switched)
-  - Potassium: switched on, then back
-- `095.png` tablet: Settings › Food › Magnesium (switched)
-  - Magnesium: switched on, then back
-- `096.png` tablet: Settings › Food › Vitamin D (switched)
-  - Vitamin D: switched on, then back
-- `097.png` tablet: Settings › Food › Vitamin B12 (switched)
-  - Vitamin B12: switched on, then back
-- `098.png` tablet: Settings › Food › Caffeine (switched)
-  - Caffeine: switched on, then back
-- `099.png` tablet: Settings › Food › Fasting (switched)
-  - Fasting: switched on, then back
-  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
-  - (came back to , not Settings)
+  - (came back to Meals, not Food)
+  - (asked whether to save the changes: left without saving)
+  - (came back to Food, not Settings)
