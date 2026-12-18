@@ -149,6 +149,9 @@ const TABLE: &[Row] = &[
     // Notifications (handover §8.12) that aren't a page's own switch
     ("notify.goals", || json!(false), false),
     ("notify.hc_problem", || json!(true), false),
+    // what the lock screen shows of Health's notifications (Plenty Core 0.33.0's lock-screen words): its plain
+    // words ("Health reminder") to start, as the cycle's always were
+    ("notify.lock", || json!("words"), false),
 ];
 
 /// Protected keys: an import or a sync can only turn them on, never off.

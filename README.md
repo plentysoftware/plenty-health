@@ -51,12 +51,12 @@ Plenty Health keeps your steps, water, food, workouts, sleep and weight in one p
 - **Health Connect**: Reads what your watch app puts in Health Connect, only the kinds you allow: when the app opens, on Read now and every 30 minutes. Readings from another of your phones say where they came from. Android 9 and newer; Health works without it too.
 - **Bring in and take out**: The Health file, your food as CSV, and imports from Apple Health, OpenNutriTracker (its export .zip: what you ate and your workouts), openScale and a plain weights CSV.
 - **Quick to reach**: Today, Water and Steps widgets, an Add water tile, and shortcuts for Add water, Log food, Scan a barcode and Start a fast.
-- **Plenty Connect**: sync and back up with your household's own server, over an encrypted link. Scan its QR code once and every Plenty app on the phone can join; an app installed later says Welcome back and joins with a tap. Syncs every 15 minutes (or as often as you pick) and a few seconds after you change something.
+- **Plenty Connect**: sync and back up with your household's own server, over an encrypted link. Join Plenty Connect offers the Plenty Connect already on the phone, or scan its QR code or paste a join link on one page. Syncs every 15 minutes (or as often as you pick) and a few seconds after you change something.
 - **Sync with your other phone**: no server needed. Pair two phones once with a QR code and they stay in step over your Wi-Fi, encrypted, or through a folder you pick (**Settings › Plenty Connect › Other ways to sync**).
 - **Your data**: choose what to export or import, with a tick box for each part (your settings too), or move everything to a new phone by QR code over Wi-Fi.
 - **Make it yours** and **Accessibility**: its own colours or the Plenty Apps family colours, any colour from a wheel, corners, spacing, date format, light, dark or true black, text size, contrast and more.
-- **Privacy and security**: App lock (fingerprint, PIN or pattern) and Hide from screenshots.
-- **Send feedback**: email Plenty Software (no account needed) or report it on GitHub; the app and phone details go in only if you tick them.
+- **Privacy and security**: App lock (fingerprint, PIN or pattern), Hide from screenshots, what notifications show on the lock screen, Offline mode, a proxy or Tor, Share privately and plain file names, and What this app sent.
+- **Help and Send feedback** in the app: Health's own questions and the family's; feedback goes by email to Plenty Software (no account needed) or report it on GitHub; the app and phone details go in only if you tick them.
 - **For tinkerers**: export just your settings as a readable JSON file (**Settings › Your data › Choose what to export**), bring them into another phone, and see exactly what the app stores (**Your data › What's stored**).
 
 ## Install

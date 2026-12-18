@@ -24,6 +24,15 @@ android {
             keyAlias = System.getenv("SIGNING_KEY_ALIAS")
             keyPassword = System.getenv("SIGNING_KEY_PASSWORD")
         }
+        // debug builds (GitHub's and any computer's) signed with one key kept here, so each new debug build installs
+        // over the last on the test phone (each GitHub runner made its own key, and Android refused the update). A
+        // debug key is no secret: it signs only the .debug apps, never a release
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
     }
     packaging { jniLibs { useLegacyPackaging = false } }
     // one APK per phone processor

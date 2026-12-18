@@ -361,6 +361,72 @@ impl crate::AppPhone for Android<'static> {
     fn client(&self) -> Option<Arc<Client>> {
         client(self.0)
     }
+    fn join_host(
+        &self,
+        syncs: Vec<String>,
+        join: crate::JoinThen,
+    ) -> Option<Rc<dyn plenty_ui::join_start::Host>> {
+        let p: &'static ShellPhone = self.0;
+        Some(Rc::new(
+            plenty_shell::join::ShellJoin::new(
+                p,
+                &w("app_name"),
+                move || client(p).is_some_and(|c| c.is_joined() && !c.needs_rejoin()),
+                join,
+            )
+            .with_syncs(syncs),
+        ))
+    }
+    fn join_link_opened(&self) -> Option<String> {
+        plenty_shell::widget::opened_link(self.0, "plentyconnect")
+    }
+    fn feedback_details(&self) -> String {
+        let a = plenty_shell::crash::about(self.0);
+        plenty_ui::feedback::details(
+            &a.name,
+            Some(&a.version),
+            None,
+            &a.android,
+            a.api,
+            &a.maker,
+            &a.model,
+        )
+    }
+    fn privacy_apply(&self, shared: &plenty_ui::shared::Shared) -> Option<String> {
+        plenty_shell::privacy_round::start(self.0.files(), crate::privacy_pieces());
+        plenty_shell::privacy_round::apply(shared)
+    }
+    fn privacy(&self, now: i64) -> plenty_ui::privacy::Privacy {
+        let offset = health_logic::phone::tz(self)
+            .to_offset(jiff::Timestamp::now())
+            .seconds();
+        plenty_shell::privacy_round::privacy(
+            crate::privacy_pieces(),
+            plenty_shell::privacy_round::genuine(self.0),
+            now,
+            i64::from(offset) * 1000,
+        )
+    }
+    fn privacy_action(&self, id: &str) -> bool {
+        plenty_shell::privacy_round::action(id)
+    }
+    fn set_lock_screen(&self, id: &str) {
+        plenty_shell::lockscreen::set_lock_screen(plenty_shell::lockscreen::from_setting(
+            id,
+            &w("app_name"),
+            &w("hl_n_private"),
+        ));
+    }
+    fn request_tile(&self, then: Box<dyn FnOnce(Option<bool>) + Send>) {
+        use plenty_shell::widget::TileAnswer;
+        let _ = plenty_shell::widget::request_tile(self.0, "", move |a| {
+            then(match a {
+                TileAnswer::Added | TileAnswer::AlreadyAdded => Some(true),
+                TileAnswer::NotAdded => Some(false),
+                TileAnswer::Unsupported | TileAnswer::Failed => None,
+            })
+        });
+    }
     fn phone_dark(&self) -> bool {
         plenty_shell::screen::phone_dark(self.0)
     }
@@ -863,6 +929,19 @@ fn step_round(p: &ShellPhone) -> i64 {
 
 /// Background jobs: a sync, a Health Connect read, this phone's steps, Sync with another device, and a backup a day.
 fn background_hook(job: &str, p: &ShellPhone) -> bool {
+    // the privacy round (offline mode, the proxy, What this app sent) and the lock screen's words, before anything
+    // goes online or shows
+    if let Some(k) = kept(p) {
+        plenty_shell::privacy_round::start(p.files(), crate::privacy_pieces());
+        let _ = plenty_shell::privacy_round::apply(&plenty_ui::shared::Shared::from_prefs(
+            &k.state.shared,
+        ));
+        plenty_shell::lockscreen::set_lock_screen(plenty_shell::lockscreen::from_setting(
+            &k.settings.text("notify.lock"),
+            &w("app_name"),
+            &w("hl_n_private"),
+        ));
+    }
     if job == health_logic::devices::JOB {
         let _ = other_sync_here(p, plenty_sync::phone::runner::BACKGROUND_MS, false);
         return true;

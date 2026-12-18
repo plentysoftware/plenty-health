@@ -560,6 +560,20 @@
     "hl_what_writes": "What Health writes",
     "hl_where_foods": "Where foods come from",
     "hl_your_day": "Your day",
+    "hl_join_link_q": "Join the Plenty Connect household in this link? Your health records are sent encrypted to its server and kept private to you.",
+    "hl_tile_added": "The Water tile is in Quick Settings.",
+    "hl_help_q_watch": "How do I get my watch's steps and sleep in?",
+    "hl_help_a_watch": "Your watch's app writes to Health Connect, and Health reads it from there: Settings › Watches and Health Connect, then allow what Health may read when Android asks. Health reads it every 30 minutes, or straight away with Read now.",
+    "hl_help_q_food": "How do I log a food?",
+    "hl_help_a_food": "Tap + › Food, then search the Australian food list, scan a barcode, or pick one of your own foods or meals. Quick add energy takes just the numbers.",
+    "hl_help_q_private": "Who can see my health records?",
+    "hl_help_a_private": "Only you. They stay on this phone, and with Plenty Connect they go encrypted to your household's own server, private to you: nobody else in the household can see them.",
+    "hl_help_q_cycle": "Where's cycle tracking?",
+    "hl_help_a_cycle": "It's off until you turn it on: Settings › Cycle › Track my cycle. Its data can stay on this phone only, and it can have a lock of its own.",
+    "hl_lock_screen": "On the lock screen",
+    "hl_lock_everything": "Everything",
+    "hl_lock_words": "Just “Health reminder”",
+    "hl_lock_nothing": "Nothing on the lock screen",
     "hl_your_drinks_set": "Your drinks"
   }
 }
