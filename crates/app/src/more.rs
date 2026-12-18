@@ -449,7 +449,7 @@ pub fn connect_page(phone: &dyn AppPhone) -> Page {
     if cycle_here {
         stays.push(w("hl_stays_cycle"));
     }
-    let mut p = plenty_ui::settings::connect(&Connect {
+    let p = plenty_ui::settings::connect(&Connect {
         description: None,
         note: None,
         joined,
@@ -470,11 +470,7 @@ pub fn connect_page(phone: &dyn AppPhone) -> Page {
         stays_here: stays,
         welcome_back: None,
     });
-    for s in &mut p.sections {
-        s.rows
-            .retain(|r| !matches!(r, Row::Action { id: "scan", .. }));
-    }
-    p.sections.retain(|s| !s.rows.is_empty());
+    // Plenty Core 0.33.0: the page's one Join Plenty Connect row opens the one join flow (Tapped::Join)
     p
 }
 

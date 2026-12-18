@@ -7,6 +7,8 @@ local.properties
 captures/
 *.keystore
 *.jks
+# the debug key is no secret: it signs only the .debug app, so each CI debug build installs over the last
+!android/app/debug.keystore
 
 # Rust
 /target

@@ -3,8 +3,9 @@
 // and the bin. Made of plenty-ui pieces only; the app's own drawing is the rings, the bars' goal line and the month
 // grid. What each screen shows comes from health-logic's `view` as a list of items, so every screen draws the same.
 import { PlentyTheme, PlentyWindow, SettingsRowData, SettingsSectionData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, ColourPicker, LockScreen, SwitchRow, QrCode, PlentyMenu, MenuItem, ColumnBars, ProgressBar, TimePicker } from "@plenty/plenty.slint";
+import { PlentyJoin, JoinStart, HelpScreen, HelpItem, FeedbackScreen, ChoiceDialog } from "@plenty/plenty.slint";
 import { ScrollView } from "std-widgets.slint";
-export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab, MenuItem }
+export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab, MenuItem, PlentyJoin, HelpItem }
 
 export struct PathData { path: string, colour: color, track: bool }
 export struct CellData { text: string, level: int, today: bool, spoken: string, id: string, col: int, row: int }
@@ -275,9 +276,11 @@ component Items inherits VerticalLayout {
 export component HealthWindow inherits PlentyWindow {
     title: "Plenty Health";
     background: PlentyTheme.page;
-    depth: root.lock-shown ? (root.lock-can-cancel ? 1 : 0) : (root.dialog != 0 || root.menu-open ? 1 : 0) + (root.screen == 1 || root.screen == 3 || root.screen == 4 || root.screen == 6 ? 1 : 0) + (root.screen == 0 && root.tab != 0 ? 1 : 0);
+    // Join Plenty Connect (Plenty Core 0.33.0's one flow) is over everything, one step deeper
+    depth: (PlentyJoin.open ? 1 : 0) + (root.lock-shown ? (root.lock-can-cancel ? 1 : 0) : (root.dialog != 0 || root.menu-open ? 1 : 0) + (root.screen == 1 || root.screen == 3 || root.screen == 4 || root.screen == 6 || root.screen == 13 || root.screen == 14 ? 1 : 0) + (root.screen == 0 && root.tab != 0 ? 1 : 0));
     go-back => {
-        if (root.lock-shown) { if (root.lock-can-cancel) { root.lock-cancel(); } }
+        if (PlentyJoin.open) { PlentyJoin.tapped("back"); }
+        else if (root.lock-shown) { if (root.lock-can-cancel) { root.lock-cancel(); } }
         else if (root.menu-open) { root.menu-open = false; }
         else if (root.dialog == 1) { root.dialog = 0; root.chose(-1); }
         else if (root.dialog != 0) { root.dialog = 0; }
@@ -285,10 +288,12 @@ export component HealthWindow inherits PlentyWindow {
         else if (root.screen == 3) { root.page-back(); }
         else if (root.screen == 4) { root.form-back(); }
         else if (root.screen == 6) { root.screen = 1; }
+        else if (root.screen == 13) { root.screen = 1; }
+        else if (root.screen == 14) { root.screen = root.feedback-from; }
         else if (root.screen == 0) { root.tab-chosen(0); }
     }
 
-    // 0 the tabs, 1 Settings, 2 first open, 3 a page, 4 a form, 6 the bin
+    // 0 the tabs, 1 Settings, 2 first open, 3 a page, 4 a form, 6 the bin, 13 Help, 14 Send feedback
     in-out property <int> screen: 2;
     // 0 none, 1 a choice, 9 a question, 11 the colour picker, 12 the pairing code
     in-out property <int> dialog;
@@ -406,11 +411,12 @@ export component HealthWindow inherits PlentyWindow {
     callback asked(int);
     callback ask-link-tapped();
     // a pasted link (Join Plenty Connect)
-    in property <string> link-title;
-    in-out property <string> link-text;
-    in property <string> link-hint;
-    in property <string> link-problem;
-    callback link-done(string);
+    // Help (Plenty Core 0.33.0's HelpScreen) and Send feedback (FeedbackScreen)
+    in property <[HelpItem]> help-items;
+    in property <string> feedback-details;
+    in-out property <int> feedback-from: 1;
+    callback help-web();
+    callback feedback-send(bool, string, bool);
     // the pairing code
     in property <string> qr-title;
     in property <image> qr-code;
@@ -567,8 +573,8 @@ export component HealthWindow inherits PlentyWindow {
             if root.fm-skip != "": Button { label: root.fm-skip; horizontal-stretch: 1; clicked => { root.fm-skip-tapped(); } }
             Button { label: root.fm-save; main: true; horizontal-stretch: 1; clicked => { root.fm-save-tapped(); } }
         }
-        // the keyboard's height when it's up, so Save and the lower boxes stay above it (it covered them)
-        Rectangle { height: max(PlentyTheme.inset-bottom, PlentyTheme.keyboard); }
+        // Plenty Core 0.33.0 keeps the field being typed in, and Save, above the keyboard itself
+        Rectangle { height: PlentyTheme.inset-bottom; }
     }
 
     // ================================================================ first open
@@ -630,21 +636,14 @@ export component HealthWindow inherits PlentyWindow {
         picked(i) => { root.menu-picked(i); }
         closed => { root.menu-open = false; }
     }
-    if root.dialog == 1: Dialog {
+    // a choice acts on one tap (Plenty Core 0.33.0's ChoiceDialog)
+    if root.dialog == 1: ChoiceDialog {
         title: root.choice-title;
-        main-label: root.w-use;
         cancel-label: root.w-cancel;
-        for name[i] in root.choice-options: Choice { label: name; chosen: root.choice-index == i; clicked => { root.choice-index = i; } }
-        main => { root.dialog = 0; root.chose(root.choice-index); }
+        options: root.choice-options;
+        chosen: root.choice-index;
+        picked(i) => { root.choice-index = i; root.dialog = 0; root.chose(i); }
         cancel => { root.dialog = 0; root.chose(-1); }
-    }
-    if root.dialog == 8: Dialog {
-        title: root.link-title;
-        main-label: root.w-use;
-        cancel-label: root.w-cancel;
-        TextBox { label: root.link-hint; text <=> root.link-text; problem: root.link-problem; }
-        main => { root.link-done(root.link-text); }
-        cancel => { root.dialog = 0; }
     }
     if root.dialog == 9: Dialog {
         title: root.ask-title;
@@ -689,6 +688,18 @@ export component HealthWindow inherits PlentyWindow {
         main => { root.colour-use(); root.dialog = 0; }
         cancel => { root.dialog = 0; }
     }
+    if root.screen == 13: HelpScreen {
+        items: root.help-items;
+        go-back => { root.screen = 1; }
+        web => { root.help-web(); }
+        feedback => { root.feedback-from = 13; root.screen = 14; }
+    }
+    if root.screen == 14: FeedbackScreen {
+        details: root.feedback-details;
+        go-back => { root.screen = root.feedback-from; }
+        email(m, d) => { root.feedback-send(true, m, d); }
+        github(m, d) => { root.feedback-send(false, m, d); }
+    }
     if root.message != "" && root.screen != 1: Message {
         y: parent.height - self.height - 120px;
         text: root.message;
@@ -720,4 +731,7 @@ export component HealthWindow inherits PlentyWindow {
         fingerprint => { root.lock-fingerprint(); }
         cancel => { root.lock-cancel(); }
     }
+
+    // Join Plenty Connect (Plenty Core 0.33.0's one flow), over everything
+    if PlentyJoin.open: JoinStart { }
 }

@@ -15,9 +15,18 @@ Health moves to the same version and the same Plenty Core as every Plenty app.
 - **Other ways to sync and Transfer between devices work:** Sync with another device opens its page, and Save to a folder, Share, Send to a device nearby, From a file, Scan another device's code and What's stored do what they say.
 - Water shows 250 mL as 0.25 L (it said 0.3); "1 day" not "1 days"; screen readers say "per cent"; empty Water, Weight history and Move say what to do.
 
+**New**
+- **Join Plenty Connect, one way for every app.** If Plenty Connect or another Plenty app is already joined on this phone, Health offers to use it, one tap. Otherwise one page has both ways: scan the QR code or paste a join link. The camera is asked for only when you tap Scan. A join link opened from the server's QR code asks before joining.
+- **Help in the app:** Health's own questions (your watch, logging food, who sees your records, cycle tracking) and the family's, then More help on the web. It opened GitHub in another app.
+- **Send feedback in the app:** write it, then Email it or Report on GitHub; the app's and phone's details go in only if you tick them.
+- **On the lock screen** (Settings › Notifications): everything, just "Health reminder" (the start), or nothing.
+- **The privacy round:** Offline mode, a proxy or Tor, Share privately and plain file names, and What this app sent, in Privacy and security, as in every Plenty app.
+- **Add the Water tile** asks Android to add it to Quick Settings (on Android 12 and older it says how).
+- A drink's form is called Drink, and a choice acts on one tap.
+
 **Also**
 - After a reinstall or on a new phone, your own things on Plenty Connect come back as this phone's.
-- Built on Plenty Core 0.32.0.
+- Built on Plenty Core 0.33.0.
 
 It records and shows; it never gives medical, diet or fitness advice.
 

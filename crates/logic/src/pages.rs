@@ -764,6 +764,17 @@ pub fn notifications(s: &Settings) -> Page {
         t(s, "hl_ch_fasting", "fast.tell_done", None),
         t(s, "hl_ch_goals", "notify.goals", None),
         t(s, "hl_ch_problem", "notify.hc_problem", None),
+        choice(
+            &w("hl_lock_screen"),
+            None,
+            "notify.lock",
+            vec![
+                (Value::Text("everything".into()), w("hl_lock_everything")),
+                (Value::Text("words".into()), w("hl_lock_words")),
+                (Value::Text("nothing".into()), w("hl_lock_nothing")),
+            ],
+            Value::Text(s.text("notify.lock")),
+        ),
     ];
     if s.bool("cycle.on") {
         rows.push(action(
