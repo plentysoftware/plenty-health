@@ -27,9 +27,23 @@ const BINNED_AT: &str = "binnedAt";
 /// The Health file: every record (cycle data too, unless `no_cycle`) and the settings that travel. What's in the bin
 /// goes too, marked with when it was deleted (Declan, 17 December 2026: every app's backup carries the bin).
 pub fn backup(k: &Kept, no_cycle: bool) -> Result<Vec<u8>, String> {
+    export(k, true, !no_cycle, true)
+}
+
+/// Your data's Choose what to export: a Health file with only what's ticked (your records, cycle data, your
+/// settings). Ticking only settings makes a settings file.
+pub fn export(
+    k: &Kept,
+    records_too: bool,
+    cycle: bool,
+    settings_too: bool,
+) -> Result<Vec<u8>, String> {
+    if !records_too && !cycle && !settings_too {
+        return Err(crate::w("hl_export_nothing"));
+    }
     let mut records: Vec<(String, Value)> = Vec::new();
     for c in [health::COLLECTION, health::CYCLE] {
-        if no_cycle && c == health::CYCLE {
+        if (c == health::CYCLE && !cycle) || (c == health::COLLECTION && !records_too) {
             continue;
         }
         for s in k.store.list(c).unwrap_or_default() {
@@ -52,7 +66,9 @@ pub fn backup(k: &Kept, no_cycle: bool) -> Result<Vec<u8>, String> {
             settings.insert(key.clone(), v.clone());
         }
     }
-    records.push(("settings".into(), Value::Object(settings)));
+    if settings_too {
+        records.push(("settings".into(), Value::Object(settings)));
+    }
     health::file::write(&records, crate::VERSION).map_err(|e| e.0)
 }
 

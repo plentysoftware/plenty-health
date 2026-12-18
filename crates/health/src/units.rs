@@ -94,6 +94,16 @@ pub fn litres_text(ml: i64) -> String {
     format!("{}.{}", tenths / 10, tenths % 10)
 }
 
+/// Litres as drunk, to two places when one isn't enough: 250 mL is "0.25" (it said "0.3"), 1,400 mL is "1.4".
+pub fn litres_exact(ml: i64) -> String {
+    let hundredths = (ml + 5) / 10;
+    if hundredths % 10 == 0 {
+        litres_text(ml)
+    } else {
+        format!("{}.{:02}", hundredths / 100, hundredths % 100)
+    }
+}
+
 /// Body weight from grams to kg with one place: 82,400 g is "82.4".
 pub fn kg_text(g: i64) -> String {
     let tenths = (g + if g >= 0 { 50 } else { -50 }) / 100;
@@ -177,5 +187,13 @@ mod tests {
         assert_eq!(read_thousandths("abc"), None);
         assert_eq!(read_thousandths(""), None);
         assert_eq!(read_thousandths("1.x"), None);
+    }
+
+    #[test]
+    fn litres_as_drunk() {
+        assert_eq!(litres_exact(250), "0.25");
+        assert_eq!(litres_exact(1400), "1.4");
+        assert_eq!(litres_exact(2000), "2.0");
+        assert_eq!(litres_exact(330), "0.33");
     }
 }

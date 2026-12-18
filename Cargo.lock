@@ -465,7 +465,7 @@ dependencies = [
 
 [[package]]
 name = "health"
-version = "0.1.0"
+version = "0.22.0"
 dependencies = [
  "csv",
  "jiff",
@@ -478,7 +478,7 @@ dependencies = [
 
 [[package]]
 name = "health-logic"
-version = "0.1.0"
+version = "0.22.0"
 dependencies = [
  "health",
  "jiff",
