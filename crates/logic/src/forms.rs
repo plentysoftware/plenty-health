@@ -260,7 +260,8 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
             ];
         }
         "drink" => {
-            f.title = w("hl_edit_drinks");
+            // "Drink", not the list's "Edit drinks": the same name made the form and the list read as one page
+            f.title = w("hl_drink");
             f.fields = vec![
                 text("name", &w("hl_drink_name"), ""),
                 number("ml", &w("hl_amount"), "mL"),
