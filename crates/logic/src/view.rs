@@ -3243,7 +3243,7 @@ mod tests {
         let t = today(&cx);
         assert_eq!(t.items[0].kind, Kind::Rings);
         assert_eq!(t.items[0].labels[0], "Steps 6,240 / 8,000");
-        assert_eq!(t.items[0].labels[2], "Water 0.3 / 2.5 L");
+        assert_eq!(t.items[0].labels[2], "Water 0.25 / 2.5 L");
         assert!(t.items.iter().any(|i| i.title == "Water · 250 of 2,500 mL"));
         let m = move_screen(&cx, cx.today());
         assert!(m.items.iter().any(|i| i.kind == Kind::Bars));
