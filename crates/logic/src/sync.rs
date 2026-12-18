@@ -48,7 +48,7 @@ impl SyncSource for Source<'_> {
     }
 }
 
-/// A record's id once the phone has joined, for one made before (`crate::rekey`): one made by this phone or a paired
+/// A record's id once the phone has joined, for one made before (Plenty Core's `plenty_store::rekey`): one made by this phone or a paired
 /// one (`h<8 hex>.…`, `crate::act::device` before joining) takes the phone's prefix; one kept by person
 /// (`p<8 hex>.you`, `.goals`, `.fav.…`, `.day.…`, `.settings`: `crate::act::me` before joining) becomes the person's.
 /// Sync with another device pairs a person's own phones, so a paired phone's person records are the same person's.
@@ -71,11 +71,19 @@ pub fn joined_id(id: &str, prefix: &str, person: &str) -> Option<String> {
     }
 }
 
-/// Records made before joining take this phone's ids, in both collections (`crate::rekey`).
-pub fn own_ids(k: &Kept, prefix: &str, person: &str) -> Result<crate::rekey::Moves, String> {
-    let mut all = crate::rekey::Moves::new();
+/// Records made before joining take this phone's ids, in both collections (Plenty Core's `plenty_store::rekey`).
+pub fn own_ids(k: &Kept, prefix: &str, person: &str) -> Result<plenty_store::rekey::Moves, String> {
+    own_ids_in(&k.store, prefix, person)
+}
+
+fn own_ids_in(
+    store: &Store,
+    prefix: &str,
+    person: &str,
+) -> Result<plenty_store::rekey::Moves, String> {
+    let mut all = plenty_store::rekey::Moves::new();
     for c in [health::COLLECTION, health::CYCLE] {
-        all.extend(crate::rekey::on_join(&k.store, c, prefix, |id, _| {
+        all.extend(plenty_store::rekey::on_join(store, c, prefix, |id, _| {
             joined_id(id, prefix, person)
         })?);
     }
@@ -86,21 +94,17 @@ pub fn own_ids(k: &Kept, prefix: &str, person: &str) -> Result<crate::rekey::Mov
 /// its prefix), then the records made before joining take this phone's ids. Nothing is sent until that's done.
 fn ready(client: &Client, k: &Kept) -> Result<(), String> {
     let prefix = client.prefix().unwrap_or_default();
-    if ![health::COLLECTION, health::CYCLE]
+    let due = [health::COLLECTION, health::CYCLE]
         .iter()
-        .any(|c| crate::rekey::due(&k.store, c, &prefix))
-    {
-        return Ok(());
-    }
+        .any(|c| plenty_store::rekey::due(&k.store, c, &prefix));
     let source = Source {
         store: &k.store,
         cycle_here: k.settings.bool("cycle.phone_only"),
     };
-    let mut report = plenty_sync::Report::default();
+    let person = client.person_id().unwrap_or_default();
     Engine::new(client, &source)
-        .pull(&mut report)
-        .map_err(|e| e.message)?;
-    own_ids(k, &prefix, &client.person_id().unwrap_or_default()).map(|_| ())
+        .ready_to_push(due, || own_ids_in(&k.store, &prefix, &person).map(|_| ()))
+        .map_err(|e| e.message)
 }
 
 /// One round with the server: what was sent and fetched, or the problem in plain words.
@@ -115,8 +119,14 @@ pub fn round(client: &Client, k: &mut Kept, phone: &dyn Phone) -> Result<(usize,
         store: &k.store,
         cycle_here: k.settings.bool("cycle.phone_only"),
     };
-    let report = match Engine::new(client, &source).sync() {
-        Ok(r) => r,
+    // your own things back first after a reinstall or on a new phone (Plenty Core 0.32.0); cycle data only when it
+    // syncs at all
+    let prefix = client.prefix().unwrap_or_default();
+    let colls: Vec<String> = source.collections();
+    let colls: Vec<&str> = colls.iter().map(String::as_str).collect();
+    let back = plenty_store::StoreRestore::new(&k.store, &prefix, &colls);
+    let report = match Engine::new(client, &source).sync_restoring(&back) {
+        Ok((r, _)) => r,
         Err(e) => {
             crate::keep::SyncInfo::change(&dir, |i| i.problem = e.message.clone());
             return Err(e.message);

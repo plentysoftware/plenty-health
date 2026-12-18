@@ -17,7 +17,7 @@ use health_logic::view::{self, Ctx, Screen};
 use health_logic::{act, fill, pages, w, ACCENT, BAR};
 use plenty_ui::settings::{ids, Page, Value};
 use plenty_ui::shared::{Nav, Shared, Tapped};
-use slint::{ComponentHandle, ModelRc, SharedString, VecModel};
+use slint::{ComponentHandle, Model, ModelRc, SharedString, VecModel};
 
 // Slint's generated code isn't held to the app's lints
 #[allow(
@@ -75,10 +75,33 @@ pub enum HcStatus {
     Ready,
 }
 
+/// What a date picker hands back: (year, month, day), or nothing.
+pub type DateThen = Box<dyn FnOnce(Option<(i32, u32, u32)>) + Send>;
+
 /// What the screens need from the phone besides what the logic needs (the shell on Android).
 pub trait AppPhone: Phone {
     /// Opens a link.
     fn open_link(&self, _url: &str) {}
+    /// A file to make where the person chooses (Transfer between devices' Save to a folder); `then` hears
+    /// whether it was written.
+    fn save_file(
+        &self,
+        _name: &str,
+        _mime: &str,
+        _bytes: Vec<u8>,
+        then: Box<dyn FnOnce(bool) + Send>,
+    ) {
+        then(false);
+    }
+    /// This phone's address on the Wi-Fi and the app's package (Send to a device nearby); None off the Wi-Fi.
+    fn nearby(&self) -> Option<(String, String)> {
+        None
+    }
+    /// Android's date picker (Plenty Core's `pickers::date`), starting at (year, month, day); `then` gets the day
+    /// picked, or nothing.
+    fn pick_date(&self, _at: (i32, u32, u32), then: crate::DateThen) {
+        then(None);
+    }
     /// One of Android's own settings pages (`notifications`, `app`).
     fn open_system(&self, _page: &str) {}
     /// Hide from screenshots.
@@ -326,6 +349,8 @@ pub struct Ui {
     asking: String,
     /// The phone's region (Format's choices start from it).
     country: String,
+    /// Choose what to export's ticks: your records, cycle data, your settings.
+    export: [bool; 3],
 }
 
 type St = Rc<RefCell<Ui>>;
@@ -440,6 +465,9 @@ impl Ui {
             }
             if let Some(p) = more::other_sync_page(phone, id) {
                 return Some(p);
+            }
+            if id == more::EXPORT {
+                return Some(more::export_page(self.export));
             }
             pages::own_page(id, s, &x)
         })
@@ -685,8 +713,41 @@ pub(crate) fn show_page(win: &HealthWindow, st: &Ui, phone: &dyn AppPhone) {
     win.set_pg_add(!s.add.is_empty());
     win.set_pg_menu(!s.menu.is_empty());
     win.set_pg_pinned(s.pinned.map(|(l, _)| l).unwrap_or_default().into());
-    win.set_pg_items(items(phone, s.items));
+    // the page shown last, so a page drawn again over itself is filled in place (a new page starts at its top)
+    thread_local! {
+        static SHOWN: std::cell::RefCell<String> = const { std::cell::RefCell::new(String::new()) };
+    }
+    let same = win.get_screen() == 3 && SHOWN.with(|x| *x.borrow() == id);
+    SHOWN.with(|x| *x.borrow_mut() = id.clone());
+    let new = items(phone, s.items);
+    // the same page again (a letter typed in Search foods): its rows filled in place, so the search box isn't made
+    // again and keeps the keyboard (it lost it after every letter)
+    if !(same && refill(&win.get_pg_items(), &new)) {
+        win.set_pg_items(new);
+    }
     win.set_screen(3);
+}
+
+/// Puts `new`'s rows into the list on screen, keeping the rows' pieces; false when the list isn't one to fill.
+fn refill(cur: &ModelRc<ItemData>, new: &ModelRc<ItemData>) -> bool {
+    let Some(v) = cur.as_any().downcast_ref::<VecModel<ItemData>>() else {
+        return false;
+    };
+    let n = new.row_count();
+    for i in 0..n {
+        let Some(row) = new.row_data(i) else {
+            continue;
+        };
+        if i < v.row_count() {
+            v.set_row_data(i, row);
+        } else {
+            v.push(row);
+        }
+    }
+    while v.row_count() > n {
+        v.remove(v.row_count() - 1);
+    }
+    true
 }
 
 fn open_page(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
@@ -855,8 +916,10 @@ fn show_form(win: &HealthWindow, st: &Ui, phone: &dyn AppPhone) {
                             .map(|(v, _)| picked.contains(&v.as_str()))
                             .collect(),
                     ),
-                    hour: SharedString::new(),
-                    minute: SharedString::new(),
+                    hour: (if m / 60 % 12 == 0 { 12 } else { m / 60 % 12 })
+                        .to_string()
+                        .into(),
+                    minute: format!("{:02}", m % 60).into(),
                     pm: m >= 720,
                     words: view::clock_of(m).into(),
                     value: value.into(),
@@ -929,6 +992,61 @@ fn form_time(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize, wh
         .unwrap_or(12 * 60);
     let step = if which == 0 { 60 } else { 5 };
     let next = (m + by * step).rem_euclid(24 * 60);
+    form_set(win, st, phone, i, Some(next.to_string()), None);
+    show_form(win, st, phone);
+}
+
+/// Whether form field `i` is a day (today, yesterday, two days ago, or one picked).
+fn is_day_field(st: &Ui, phone: &dyn AppPhone, i: usize) -> bool {
+    let Some((id, a, _, _)) = st.form.clone() else {
+        return false;
+    };
+    let f = forms::form(&id, &a, &ask_of(st, phone));
+    f.fields
+        .get(i)
+        .is_some_and(|x| x.options.len() == 4 && x.options.first().is_some_and(|o| o.0 == "0"))
+}
+
+/// A day from Android's date picker into form field `i`, as days before today.
+fn pick_form_day(phone: &dyn AppPhone, i: usize) {
+    let zone = health_logic::phone::tz(phone);
+    let today = health::day::day_of(phone.now(), &zone, 0);
+    phone.pick_date(
+        (
+            i32::from(today.year()),
+            today.month() as u32,
+            today.day() as u32,
+        ),
+        Box::new(move |got| {
+            let Some((y, m, d)) = got else { return };
+            later(move |win, st, phone| {
+                let Ok(picked) = jiff::civil::Date::new(y as i16, m as i8, d as i8) else {
+                    return;
+                };
+                let back = health::day::days_between(picked, today).max(0);
+                form_set(win, st, phone, i, Some(back.to_string()), None);
+                show_form(win, st, phone);
+            });
+        }),
+    );
+}
+
+/// A time field moved to the morning or the afternoon (the time picker's am and pm).
+fn form_half(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize, pm: bool) {
+    let Some((id, a, _, _)) = st.form.clone() else {
+        return;
+    };
+    let f = forms::form(&id, &a, &ask_of(st, phone));
+    let Some(field) = f.fields.get(i) else { return };
+    let m: i32 = a
+        .get(&field.key)
+        .and_then(|v| v.parse().ok())
+        .unwrap_or(12 * 60);
+    let next = match (pm, m >= 720) {
+        (true, false) => m + 720,
+        (false, true) => m - 720,
+        _ => m,
+    };
     form_set(win, st, phone, i, Some(next.to_string()), None);
     show_form(win, st, phone);
 }
@@ -1044,6 +1162,10 @@ fn first_open_done(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
     win.set_screen(0);
     refresh(win, st, phone);
     ask_hc(st, phone);
+    // Health Connect isn't ready: say where watches and other apps are connected (first open said nothing)
+    if phone.hc_status() != HcStatus::Ready {
+        say(win, &w("hl_hc_hint"), false);
+    }
     if phone.hc_status() != HcStatus::Ready
         && st.k.settings.bool("move.phone_steps")
         && phone.counts_steps()
@@ -1603,6 +1725,8 @@ fn settings_tapped(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, s: usi
         Tapped::Set(key, v) => set_value(win, st, phone, &key, &v),
         Tapped::Action(id) if more::other_sync_action(win, st, phone, &id, r) => {}
         Tapped::Action(id) => settings_action(win, st, phone, &id),
+        // Transfer between devices' buttons and What's stored (Plenty Core 0.32.0)
+        Tapped::Move(m) => settings_action(win, st, phone, m.id()),
         Tapped::Colour => {
             if let plenty_ui::settings::Row::Colour {
                 title,
@@ -1621,6 +1745,10 @@ fn settings_tapped(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, s: usi
 }
 
 fn set_value(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, key: &str, v: &Value) {
+    if more::export_tick(st, key, matches!(v, Value::Bool(true))) {
+        show_settings(win, st, phone);
+        return;
+    }
     if key == "sync_minutes" {
         if let Value::Int(m) = v {
             if let Some(d) = phone.data_dir() {
@@ -2092,6 +2220,7 @@ pub fn run(win: &HealthWindow, phone: Rc<dyn AppPhone>) {
         menu: Vec::new(),
         asking: String::new(),
         country: phone.country(),
+        export: [true; 3],
     }));
     words(win);
     win.set_tabs(tabs());
@@ -2300,6 +2429,11 @@ fn wire(win: &HealthWindow, st: &St, phone: &Rc<dyn AppPhone>) {
         );
     });
     on!(on_fm_chip, |win, st, phone, i: i32, j: i32| {
+        // a day's fourth chip: any day before, from Android's date picker
+        if j == 3 && is_day_field(st, phone, i.max(0) as usize) {
+            pick_form_day(phone, i.max(0) as usize);
+            return;
+        }
         form_set(
             &win,
             st,
@@ -2315,6 +2449,9 @@ fn wire(win: &HealthWindow, st: &St, phone: &Rc<dyn AppPhone>) {
     });
     on!(on_fm_time, |win, st, phone, i: i32, which: i32, by: i32| {
         form_time(&win, st, phone, i.max(0) as usize, which, by);
+    });
+    on!(on_fm_half, |win, st, phone, i: i32, pm: bool| {
+        form_half(&win, st, phone, i.max(0) as usize, pm);
     });
     on!(on_fm_save_tapped, |win, st, phone| {
         save_form(&win, st, phone);
@@ -2343,7 +2480,8 @@ fn wire(win: &HealthWindow, st: &St, phone: &Rc<dyn AppPhone>) {
         open_form(&win, st, phone, "about", "");
     });
     on!(on_fo_backup, |win, st, phone| {
-        open_settings_at(&win, st, phone, ids::YOUR_DATA);
+        // Bring in a backup: the file picker straight away (it opened Your data), then Today once it's in
+        more::data_action(&win, st, phone, "choose_import");
     });
     on!(on_fo_join, |win, st, phone| {
         let _ = (st, phone);

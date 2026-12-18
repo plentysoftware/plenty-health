@@ -2,7 +2,7 @@
 // Food detail, You, Cycle, Fasting, Edit Today, a record's page, the histories) and the forms, first open, Settings
 // and the bin. Made of plenty-ui pieces only; the app's own drawing is the rings, the bars' goal line and the month
 // grid. What each screen shows comes from health-logic's `view` as a list of items, so every screen draws the same.
-import { PlentyTheme, PlentyWindow, SettingsRowData, SettingsSectionData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, ColourPicker, LockScreen, SwitchRow, QrCode, PlentyMenu, MenuItem, ColumnBars, ProgressBar } from "@plenty/plenty.slint";
+import { PlentyTheme, PlentyWindow, SettingsRowData, SettingsSectionData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, ColourPicker, LockScreen, SwitchRow, QrCode, PlentyMenu, MenuItem, ColumnBars, ProgressBar, TimePicker } from "@plenty/plenty.slint";
 import { ScrollView } from "std-widgets.slint";
 export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab, MenuItem }
 
@@ -352,6 +352,7 @@ export component HealthWindow inherits PlentyWindow {
     callback fm-chip(int, int);
     callback fm-switch(int, bool);
     callback fm-time(int, int, int);
+    callback fm-half(int, bool);
     callback fm-save-tapped();
     callback fm-skip-tapped();
     callback form-back();
@@ -544,13 +545,17 @@ export component HealthWindow inherits PlentyWindow {
                     if f.kind == 3: SwitchRow { label: f.label; on: f.value == "on"; toggled(on) => { root.fm-switch(i, on); } }
                     if f.kind == 4: Text { text: f.label; color: PlentyTheme.quiet; font-size: 0.929rem; wrap: word-wrap; }
                     if f.kind == 5 && f.label != "": Text { text: f.label; color: PlentyTheme.text; font-size: 1.071rem; font-weight: 600; }
-                    if f.kind == 5: HorizontalLayout {
-                        spacing: 8px;
-                        Text { text: f.words; color: PlentyTheme.text; font-size: 1.429rem; font-weight: 700; vertical-alignment: center; horizontal-stretch: 1; }
-                        Button { label: root.w-hour-back; clicked => { root.fm-time(i, 0, -1); } }
-                        Button { label: root.w-earlier; clicked => { root.fm-time(i, 1, -1); } }
-                        Button { label: root.w-later; clicked => { root.fm-time(i, 1, 1); } }
-                        Button { label: root.w-hour-on; clicked => { root.fm-time(i, 0, 1); } }
+                    // Plenty Core's time picker (Standard §6.6: hours and minutes, am and pm), not four step buttons
+                    if f.kind == 5: TimePicker {
+                        hour-text: f.hour;
+                        minute-text: f.minute;
+                        h24: false;
+                        pm: f.pm;
+                        words: f.words;
+                        earlier-label: root.w-earlier;
+                        later-label: root.w-later;
+                        stepped(which, by) => { root.fm-time(i, which, by); }
+                        half(pm) => { root.fm-half(i, pm); }
                     }
                 }
                 if root.fm-problem != "": Text { text: root.fm-problem; color: PlentyTheme.danger; font-size: 0.929rem; wrap: word-wrap; }
@@ -562,7 +567,8 @@ export component HealthWindow inherits PlentyWindow {
             if root.fm-skip != "": Button { label: root.fm-skip; horizontal-stretch: 1; clicked => { root.fm-skip-tapped(); } }
             Button { label: root.fm-save; main: true; horizontal-stretch: 1; clicked => { root.fm-save-tapped(); } }
         }
-        Rectangle { height: PlentyTheme.inset-bottom; }
+        // the keyboard's height when it's up, so Save and the lower boxes stay above it (it covered them)
+        Rectangle { height: max(PlentyTheme.inset-bottom, PlentyTheme.keyboard); }
     }
 
     // ================================================================ first open

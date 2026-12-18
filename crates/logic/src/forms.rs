@@ -102,8 +102,16 @@ fn multi(key: &str, label: &str, options: Vec<(&str, String)>) -> Field {
     }
 }
 
-fn day_choice(key: &str, label: &str) -> Field {
-    choice(
+/// The day: today, yesterday, two days ago, or any day before from Android's date picker (the fourth chip; it
+/// shows the day picked). Older days couldn't be logged (a late weigh-in, an earlier workout).
+fn day_choice_at(key: &str, label: &str, now: &str) -> Field {
+    let back: i64 = now.parse().unwrap_or(0);
+    let pick = if back > 2 {
+        (now.to_string(), fill("hl_days_ago", &[&back.to_string()]))
+    } else {
+        ("pick".to_string(), w("hl_pick_day"))
+    };
+    let mut f = choice(
         key,
         label,
         vec![
@@ -111,7 +119,9 @@ fn day_choice(key: &str, label: &str) -> Field {
             ("1", w("hl_yesterday")),
             ("2", w("hl_two_days_ago")),
         ],
-    )
+    );
+    f.options.push(pick);
+    f
 }
 
 /// A form.
@@ -171,7 +181,7 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
                 number("weight", &w("hl_weight"), "kg"),
                 number("fat", &w("hl_body_fat"), "%"),
                 number("waist", &w("hl_waist"), "cm"),
-                day_choice("day", &w("hl_day")),
+                day_choice_at("day", &w("hl_day"), get("day")),
                 time("time", &w("hl_time")),
                 text("note", &w("hl_note"), ""),
             ];
@@ -189,7 +199,8 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
             if get("kind") == "other" {
                 f.fields.push(text("own", &w("hl_workout_name"), ""));
             }
-            f.fields.push(day_choice("day", &w("hl_started")));
+            f.fields
+                .push(day_choice_at("day", &w("hl_started"), get("day")));
             f.fields.push(time("time", ""));
             f.fields.push(number("minutes", &w("hl_how_long"), "min"));
             if !matches!(get("kind"), "strength" | "yoga" | "pilates") {
@@ -216,9 +227,9 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
         "sleep" => {
             f.title = w("hl_log_sleep");
             f.fields = vec![
-                day_choice("bed_day", &w("hl_went_to_bed")),
+                day_choice_at("bed_day", &w("hl_went_to_bed"), get("bed_day")),
                 time("bed", ""),
-                day_choice("woke_day", &w("hl_woke_up")),
+                day_choice_at("woke_day", &w("hl_woke_up"), get("woke_day")),
                 time("woke", ""),
                 switch("nap", &w("hl_was_nap")),
             ];
@@ -1022,7 +1033,7 @@ fn when(phone: &dyn Phone, day: &str, minute: &str) -> i64 {
     let today = health::day::day_of(phone.now(), &zone, 0);
     let back: i64 = day.parse().unwrap_or(0);
     let m: i32 = minute.parse().unwrap_or(12 * 60);
-    health::day::at_minute(health::day::add_days(today, -back.clamp(0, 30)), m, &zone)
+    health::day::at_minute(health::day::add_days(today, -back.clamp(0, 3650)), m, &zone)
 }
 
 fn num(a: &Answers, key: &str) -> Option<i64> {

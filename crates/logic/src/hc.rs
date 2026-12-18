@@ -219,11 +219,24 @@ pub fn take_in(
     n
 }
 
+/// A read's problem in plain words: Health Connect's own error names (a raw "SecurityException" was shown at every
+/// start) become what to do about them.
+pub fn problem_words(p: &str) -> String {
+    if p.contains("Security") || p.contains("ermission") {
+        w("hl_hc_not_allowed")
+    } else if p.contains("RemoteException") || p.contains("IllegalState") || p.contains("Exception")
+    {
+        w("hl_hc_failed")
+    } else {
+        p.to_string()
+    }
+}
+
 /// After a read: the time it ended, any problem, and the goal reached notification (once a day, when it's on).
 pub fn done(k: &mut Kept, phone: &dyn Phone, problem: Option<&str>) {
     match problem {
         Some(p) => {
-            k.state.hc_problem = p.to_string();
+            k.state.hc_problem = problem_words(p);
             if k.settings.bool("notify.hc_problem") {
                 phone.show(&Notice {
                     id: crate::notes::PROBLEM_NOTE,
@@ -344,5 +357,14 @@ mod tests {
         let snap = crate::snap::Snap::read(&k, "");
         let r = &snap.readings[0].1;
         assert!(r.sessions.len() <= 2);
+    }
+    #[test]
+    fn a_read_problem_is_said_in_plain_words() {
+        assert_eq!(problem_words("SecurityException"), w("hl_hc_not_allowed"));
+        assert_eq!(
+            problem_words("java.lang.IllegalStateException"),
+            w("hl_hc_failed")
+        );
+        assert!(!problem_words("SecurityException").contains("Exception"));
     }
 }

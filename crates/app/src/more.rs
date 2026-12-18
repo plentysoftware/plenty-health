@@ -66,10 +66,148 @@ pub fn widgets() -> Vec<Row> {
     ]
 }
 
+/// Your data's Choose what to export: a tick for your records, cycle data and your settings, then Export.
+pub fn export_page(ticks: [bool; 3]) -> Page {
+    use plenty_ui::settings::make::{action, page, section, toggle};
+    page(
+        EXPORT,
+        &w("plenty_data_choose_export"),
+        &w("hl_export_line"),
+        vec![
+            section(
+                None,
+                vec![
+                    toggle(
+                        &w("hl_export_records"),
+                        None,
+                        "hl_export.records",
+                        ticks[0],
+                        None,
+                    ),
+                    toggle(
+                        &w("hl_export_cycle"),
+                        None,
+                        "hl_export.cycle",
+                        ticks[1],
+                        None,
+                    ),
+                    toggle(
+                        &w("hl_export_settings"),
+                        None,
+                        "hl_export.settings",
+                        ticks[2],
+                        None,
+                    ),
+                ],
+            ),
+            section(
+                None,
+                vec![action(
+                    &w("hl_export_go"),
+                    None,
+                    "hl_export_go",
+                    None,
+                    false,
+                )],
+            ),
+        ],
+    )
+}
+
+/// Choose what to export's page.
+pub const EXPORT: &str = "hl_export";
+
+/// A tick on Choose what to export; false when it isn't one.
+pub fn export_tick(st: &mut Ui, key: &str, on: bool) -> bool {
+    let i = match key {
+        "hl_export.records" => 0,
+        "hl_export.cycle" => 1,
+        "hl_export.settings" => 2,
+        _ => return false,
+    };
+    if let Some(t) = st.export.get_mut(i) {
+        *t = on;
+    }
+    true
+}
+
 /// Your data's and Backups' actions; true when it was one of them.
 pub fn data_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) -> bool {
     match id {
-        "backup_now" | "choose_export" | "move_share" => {
+        // Choose what to export: its ticks first (it went straight to the share sheet with everything)
+        "choose_export" => {
+            st.nav.open(EXPORT);
+            crate::show_settings(win, st, phone);
+            true
+        }
+        "hl_export_go" => {
+            let [records, cycle, settings] = st.export;
+            match data::export(&st.k, records, cycle, settings) {
+                Ok(file) => {
+                    if let Err(e) = phone.share_files(&[(
+                        data::backup_name(phone),
+                        "application/zip".into(),
+                        file,
+                    )]) {
+                        crate::say(win, &e, false);
+                    }
+                }
+                Err(e) => crate::say(win, &e, false),
+            }
+            true
+        }
+        // Transfer between devices (Plenty Core 0.32.0's Tapped::Move): everything to a file where the person
+        // chooses, once over the Wi-Fi to a device nearby, from another device's code, and What's stored
+        "move_save" => {
+            match data::backup(&st.k, false) {
+                Ok(file) => {
+                    let name = data::backup_name(phone);
+                    let shown = name.clone();
+                    phone.save_file(
+                        &name,
+                        "application/zip",
+                        file,
+                        Box::new(move |ok| {
+                            if ok {
+                                crate::later(move |win, _st, _phone| {
+                                    crate::say(win, &fill("plenty_move_saved", &[&shown]), false);
+                                });
+                            }
+                        }),
+                    );
+                }
+                Err(e) => crate::say(win, &e, false),
+            }
+            true
+        }
+        "move_nearby" => {
+            send_nearby(win, st, phone);
+            true
+        }
+        "move_scan" => {
+            phone.scan_code(
+                &w("plenty_move_scan"),
+                Box::new(|code| {
+                    let Some(code) = code else { return };
+                    crate::later(move |win, _st, _phone| receive_nearby(win, &code));
+                }),
+            );
+            true
+        }
+        "whats_stored" => {
+            let n =
+                st.k.store
+                    .list(health::COLLECTION)
+                    .map(|l| l.len())
+                    .unwrap_or(0)
+                    + st.k.store.list(health::CYCLE).map(|l| l.len()).unwrap_or(0);
+            let own = vec![fill("hl_stored_records", &[&n.to_string()])];
+            let (title, body) =
+                plenty_ui::transfer::whats_stored(phone.data_dir().as_deref(), &own);
+            crate::ask(win, st, "", &title, &body, &w("ok"), false);
+            true
+        }
+        "backup_now" | "move_share" => {
             match data::backup(&st.k, false) {
                 Ok(file) => {
                     if let Err(e) = phone.share_files(&[(
@@ -126,7 +264,10 @@ pub fn data_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &s
                         };
                         crate::say(win, &said, false);
                         if !st.k.state.welcomed {
+                            // brought in from first open: on to Today
                             health_logic::act::welcomed(&mut st.k);
+                            win.set_tab(0);
+                            win.set_screen(0);
                         }
                         if win.get_screen() == 1 {
                             crate::show_settings(win, st, phone);
@@ -140,6 +281,73 @@ pub fn data_action(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, id: &s
         }
         _ => false,
     }
+}
+
+/// Send to a device nearby: everything offered once over the Wi-Fi, its code shown for the other device to scan
+/// (Plenty Core's `lan`). The code closes itself once it's been fetched.
+fn send_nearby(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
+    let Some((host, package)) = phone.nearby() else {
+        crate::say(win, &w("plenty_move_no_wifi"), false);
+        return;
+    };
+    let bytes = match data::backup(&st.k, false) {
+        Ok(b) => b,
+        Err(e) => {
+            crate::say(win, &e, false);
+            return;
+        }
+    };
+    let app = w("app_name");
+    match plenty_backup::lan::send(&host, &package, &app, bytes) {
+        Ok((offer, sender)) => {
+            let title = w("plenty_move_nearby");
+            win.set_qr_title(title.clone().into());
+            if let Some((wd, ht, px)) = plenty_ui::qr::rgba(&offer.link(), 6) {
+                let buf =
+                    slint::SharedPixelBuffer::<slint::Rgba8Pixel>::clone_from_slice(&px, wd, ht);
+                win.set_qr_code(slint::Image::from_rgba8(buf));
+            }
+            win.set_qr_hint(fill("plenty_move_nearby_hint", &[&app]).into());
+            win.set_dialog(12);
+            std::thread::spawn(move || {
+                let sent = sender.join().unwrap_or(false);
+                crate::later(move |win, _st, _phone| {
+                    if win.get_dialog() == 12 && win.get_qr_title().as_str() == title {
+                        win.set_dialog(0);
+                    }
+                    if sent {
+                        crate::say(win, &w("plenty_move_nearby_done"), false);
+                    }
+                });
+            });
+        }
+        Err(_) => crate::say(win, &w("plenty_move_no_wifi"), false),
+    }
+}
+
+/// Scan another device's code: what it offers, fetched over the Wi-Fi and brought back as a backup file would be.
+fn receive_nearby(win: &HealthWindow, code: &str) {
+    let Some(offer) = plenty_backup::lan::Offer::parse(code.trim()) else {
+        crate::say(win, &w("plenty_move_failed"), false);
+        return;
+    };
+    crate::say(win, &w("plenty_move_receiving"), false);
+    std::thread::spawn(move || {
+        let mut got = Vec::new();
+        let ok = plenty_backup::lan::receive(&offer, &mut got).is_ok() && !got.is_empty();
+        crate::later(move |win, st, phone| {
+            if !ok {
+                crate::say(win, &w("plenty_move_failed"), false);
+                return;
+            }
+            let said = match data::restore(&mut st.k, phone, &got) {
+                Ok(n) => fill("hl_restored", &[&n.to_string()]),
+                Err(e) => e,
+            };
+            crate::say(win, &said, false);
+            crate::refresh(win, st, phone);
+        });
+    });
 }
 
 /// Picks the folder backups go to (kept on this phone only).

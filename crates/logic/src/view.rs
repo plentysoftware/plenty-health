@@ -748,7 +748,7 @@ pub fn ring_for(cx: &Ctx<'_>, which: &str, d: Date) -> Option<(f64, i32, String)
                 fill(
                     "hl_ring_water",
                     &[
-                        &health::units::litres_text(ml),
+                        &health::units::litres_exact(ml),
                         &health::units::litres_text(goal),
                     ],
                 ),
@@ -1358,10 +1358,12 @@ pub fn nutrient_rows(s: &Settings) -> Vec<NutrientRow> {
 
 /// A nutrient's amount in words.
 pub fn amount_text(v: Option<i64>, unit: &str) -> String {
-    match unit {
-        "g" => g_text(v),
-        "mg" => health::units::mg_text(v),
-        _ => v.map(|x| format!("{x} µg")).unwrap_or_else(|| "–".into()),
+    // with its unit ("Protein, 19. 19" said nothing of grams or milligrams)
+    match (unit, v) {
+        (_, None) => "–".into(),
+        ("g", v) => format!("{} g", g_text(v)),
+        ("mg", v) => format!("{} mg", health::units::mg_text(v)),
+        (_, Some(x)) => format!("{x} µg"),
     }
 }
 
@@ -1409,26 +1411,8 @@ pub fn food(cx: &Ctx<'_>, d: Date) -> Screen {
         )
         .bar(frac(kj, goal) as f32, 5),
     );
-    for (word, key, f) in [
-        ("hl_protein", "goal.protein_g", n.protein_mg),
-        ("hl_carbs", "goal.carb_g", n.carb_mg),
-        ("hl_fat", "goal.fat_g", n.fat_mg),
-    ] {
-        let g = (f.unwrap_or(0) + 500) / 1000;
-        let gg = cx.goal(key, d);
-        items.push(
-            Item::card(&w(word), &format!("{g} / {gg} g"), "", "").bar(frac(g, gg) as f32, 5),
-        );
-    }
-    for (word, read, unit) in nutrient_rows(cx.s)
-        .into_iter()
-        .skip_while(|(k, _, _)| matches!(*k, "hl_n_protein" | "hl_n_fat"))
-    {
-        if matches!(word, "hl_n_carb") {
-            continue;
-        }
-        items.push(Item::row(&w(word), "", &amount_text(read(&n), unit), ""));
-    }
+    // what was eaten first, meal by meal (each opens to change or delete), then the day's nutrients (the meals were
+    // below every nutrient, under the + and the bottom bar on a phone, and looked missing)
     let (a, b) = cx.bounds(d);
     for (i, meal) in cx.s.meals().iter().enumerate() {
         let list: Vec<&(String, health::model::Entry)> = cx
@@ -1460,6 +1444,27 @@ pub fn food(cx: &Ctx<'_>, d: Date) -> Screen {
                 &format!("item:{id}"),
             ));
         }
+    }
+    items.push(Item::label(&w("hl_nutrients")));
+    for (word, key, f) in [
+        ("hl_protein", "goal.protein_g", n.protein_mg),
+        ("hl_carbs", "goal.carb_g", n.carb_mg),
+        ("hl_fat", "goal.fat_g", n.fat_mg),
+    ] {
+        let g = (f.unwrap_or(0) + 500) / 1000;
+        let gg = cx.goal(key, d);
+        items.push(
+            Item::card(&w(word), &format!("{g} / {gg} g"), "", "").bar(frac(g, gg) as f32, 5),
+        );
+    }
+    for (word, read, unit) in nutrient_rows(cx.s)
+        .into_iter()
+        .skip_while(|(k, _, _)| matches!(*k, "hl_n_protein" | "hl_n_fat"))
+    {
+        if matches!(word, "hl_n_carb") {
+            continue;
+        }
+        items.push(Item::row(&w(word), "", &amount_text(read(&n), unit), ""));
     }
     let mut menu = vec![
         ("copy_yesterday".to_string(), w("hl_copy_yesterday")),
@@ -1788,10 +1793,11 @@ pub fn food_detail(
             "",
         ),
     ];
+    // the amount eaten on the right, and what 100 g has under the name, said as that
     for (word, read, u) in nutrient_rows(cx.s) {
         items.push(Item::row(
             &w(word),
-            &amount_text(read(&f.per100), u),
+            &fill("hl_in_100", &[&amount_text(read(&f.per100), u)]),
             &amount_text(read(&n), u),
             "",
         ));
@@ -2200,7 +2206,14 @@ pub fn trends(cx: &Ctx<'_>, range: usize, pick: usize, month: Date) -> Screen {
                             &health::streak::percent(v, g).to_string(),
                         ],
                     ),
-                    id: format!("day:{}", health::day::key(d)),
+                    // a day opens what was picked: its food for energy (it opened Food for every goal,
+                    // Sleep's days too), else that goal's own screen
+                    id: match pick {
+                        4 => format!("day:{}", health::day::key(d)),
+                        2 => "open:water".into(),
+                        3 => "tab:3".into(),
+                        _ => "tab:2".into(),
+                    },
                 });
             }
             items.push(Item {
@@ -2244,7 +2257,12 @@ pub fn trends(cx: &Ctx<'_>, range: usize, pick: usize, month: Date) -> Screen {
                 ),
                 (
                     fill(
-                        "hl_longest_run",
+                        // "1 day", not "1 days"
+                        if health::streak::run(&past) == 1 {
+                            "hl_longest_run_one"
+                        } else {
+                            "hl_longest_run"
+                        },
                         &[
                             &health::streak::run(&past).to_string(),
                             &health::streak::best(&past).to_string(),
