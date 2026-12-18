@@ -1210,6 +1210,10 @@ pub fn water_screen(cx: &Ctx<'_>) -> Screen {
     if run > 1 {
         lines.push(fill("hl_days_in_row", &[&run.to_string()]));
     }
+    // nothing drunk yet today: say how to add some (the page was blank)
+    if ml == 0 {
+        lines.push(w("hl_water_none"));
+    }
     items.push(Item::note(&lines.join(" · ")));
     items.push(Item::label(&w("hl_your_drinks")));
     let mut b: Vec<(String, String)> = cx
@@ -1864,6 +1868,10 @@ pub fn move_screen(cx: &Ctx<'_>, d: Date) -> Screen {
         chosen: -1,
         ..Item::default()
     }];
+    // no steps at all yet: where they come from (it showed zeros and nothing else)
+    if total == 0 {
+        items.push(Item::note(&w("hl_move_none")));
+    }
     let (mm, estimate) = distance(cx, d);
     let km = format!("{:.1} km", mm as f64 / 1_000_000.0);
     items.push(Item::numbers(vec![
@@ -2089,6 +2097,17 @@ pub fn goal_day(cx: &Ctx<'_>, which: usize, d: Date) -> (i64, i64) {
     }
 }
 
+/// A goal's amount in words, by its place in [`goal_names`].
+fn goal_text(cx: &Ctx<'_>, which: usize, v: i64) -> String {
+    match which {
+        1 => format!("{v} min"),
+        2 => format!("{} mL", cx.n(v)),
+        3 => hours_min(v),
+        4 => cx.energy(v),
+        _ => cx.n(v),
+    }
+}
+
 /// The goals Trends' month grid can show.
 pub fn goal_names() -> Vec<String> {
     vec![
@@ -2274,6 +2293,15 @@ pub fn trends(cx: &Ctx<'_>, range: usize, pick: usize, month: Date) -> Screen {
         }
         2 => {
             line = today.year().to_string();
+            // any of the goals, as the month has (the year had steps only)
+            items.push(Item::chips(
+                goal_names()
+                    .into_iter()
+                    .enumerate()
+                    .map(|(i, n)| (n, format!("pick:{i}")))
+                    .collect(),
+                pick,
+            ));
             let mut vals = Vec::new();
             let mut labels = Vec::new();
             for m in 1..=12i8 {
@@ -2287,7 +2315,7 @@ pub fn trends(cx: &Ctx<'_>, range: usize, pick: usize, month: Date) -> Screen {
                     if d > today {
                         break;
                     }
-                    let s = steps(cx, d).1;
+                    let s = goal_day(cx, pick, d).0;
                     if s > 0 {
                         sum += s;
                         n += 1;
@@ -2298,11 +2326,15 @@ pub fn trends(cx: &Ctx<'_>, range: usize, pick: usize, month: Date) -> Screen {
             }
             let most = vals.iter().copied().max().unwrap_or(0).max(1);
             items.push(Item::bars(
-                &w("hl_steps"),
+                goal_names().get(pick).map(String::as_str).unwrap_or(""),
                 &w("hl_year"),
                 vals.iter().map(|v| *v as f32 / most as f32).collect(),
                 labels,
-                &vals.iter().map(|v| cx.n(*v)).collect::<Vec<_>>().join(", "),
+                &vals
+                    .iter()
+                    .map(|v| goal_text(cx, pick, *v))
+                    .collect::<Vec<_>>()
+                    .join(", "),
             ));
         }
         _ => {
@@ -2384,29 +2416,23 @@ pub fn trends(cx: &Ctx<'_>, range: usize, pick: usize, month: Date) -> Screen {
                 &hours_min,
                 Some(cx.goal("goal.sleep_min", today)),
             ));
-            if days
-                .iter()
-                .any(|d| eaten(cx, *d).energy_kj.unwrap_or(0) > 0)
-            {
-                items.push(week_bars(
-                    cx,
-                    &w("hl_energy"),
-                    &days,
-                    &|d| eaten(cx, d).energy_kj.unwrap_or(0),
-                    &|v| cx.energy(v),
-                    Some(cx.goal("goal.energy_kj", today)),
-                ));
-            }
-            if days.iter().any(|d| move_minutes(cx, *d) > 0) {
-                items.push(week_bars(
-                    cx,
-                    &w("hl_move_minutes"),
-                    &days,
-                    &|d| move_minutes(cx, d),
-                    &|v| format!("{v} min"),
-                    Some(cx.goal("goal.move_min", today)),
-                ));
-            }
+            // energy and move minutes always (they only showed once there was something, so a new week had none)
+            items.push(week_bars(
+                cx,
+                &w("hl_energy"),
+                &days,
+                &|d| eaten(cx, d).energy_kj.unwrap_or(0),
+                &|v| cx.energy(v),
+                Some(cx.goal("goal.energy_kj", today)),
+            ));
+            items.push(week_bars(
+                cx,
+                &w("hl_move_minutes"),
+                &days,
+                &|d| move_minutes(cx, d),
+                &|v| format!("{v} min"),
+                Some(cx.goal("goal.move_min", today)),
+            ));
         }
     }
     Screen {
@@ -2572,6 +2598,9 @@ pub fn weights(cx: &Ctx<'_>) -> Screen {
                 .collect::<Vec<_>>()
                 .join(", "),
         ));
+    }
+    if list.is_empty() {
+        items.push(Item::note(&w("hl_weights_none")));
     }
     for (id, x) in list.iter().rev() {
         let d = health::day::day_of(x.time, cx.tz, cx.s.day_start());

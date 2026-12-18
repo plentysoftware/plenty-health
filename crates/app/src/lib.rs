@@ -782,6 +782,12 @@ fn page_back(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
         }
     }
     st.pages.pop();
+    // opened from Settings (Settings › Today › Edit Today): Back goes back there, not to the tabs
+    if st.pages.is_empty() && st.nav.depth() > 0 {
+        win.set_screen(1);
+        show_settings(win, st, phone);
+        return;
+    }
     show_page(win, st, phone);
 }
 
@@ -2107,7 +2113,12 @@ fn asked(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone, answer: i32) {
         ("edit_today", 2) => {
             st.draft = None;
             st.pages.pop();
-            show_page(win, st, phone);
+            if st.pages.is_empty() && st.nav.depth() > 0 {
+                win.set_screen(1);
+                show_settings(win, st, phone);
+            } else {
+                show_page(win, st, phone);
+            }
         }
         ("fasting", 1) => {
             act::set(&mut st.k, phone, "fast.asked", serde_json::json!(true));
