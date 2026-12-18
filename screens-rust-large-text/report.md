@@ -48,7 +48,7 @@ Made-up content: tools/screens-before.sh (done).
 - `021.png` large-text: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
-  - Share: opened another app or Android's own screen
+  - Share: did nothing on screen
 - `022.png` large-text: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
@@ -65,7 +65,7 @@ Made-up content: tools/screens-before.sh (done).
 - `025.png` large-text: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 12 minutes ago: opened another app or Android's own screen
+  - Back up now, 11 minutes ago: opened another app or Android's own screen
 - `026.png` large-text: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `027.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
@@ -128,31 +128,27 @@ Made-up content: tools/screens-before.sh (done).
 - `053.png` large-text: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
   - Save: closed Energy, back to Goals
   - (opened Energy again to carry on)
-- `054.png` large-text: Settings › Goals › Protein, 110 g
-  - Protein, 110 g: opened Protein
-- `055.png` large-text: Settings › Goals › Protein, 110 g › Save (back to Goals)
-  - Save: closed Protein, back to Goals
-  - (opened Protein again to carry on)
-- `056.png` large-text: Settings › Goals › Carbs, 230 g
+  - Protein, 110 g: did nothing on screen
+- `054.png` large-text: Settings › Goals › Carbs, 230 g
   - Carbs, 230 g: opened Carbs
-- `057.png` large-text: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+- `055.png` large-text: Settings › Goals › Carbs, 230 g › Save (back to Goals)
   - Save: closed Carbs, back to Goals
   - (opened Carbs again to carry on)
-- `058.png` large-text: Settings › Goals › Fat, 70 g
+- `056.png` large-text: Settings › Goals › Fat, 70 g
   - Fat, 70 g: opened Fat
-- `059.png` large-text: Settings › Goals › Fat, 70 g › Save (back to Goals)
+- `057.png` large-text: Settings › Goals › Fat, 70 g › Save (back to Goals)
   - Save: closed Fat, back to Goals
   - (opened Fat again to carry on)
-- `060.png` large-text: Settings › Goals › Dietary fibre, 30 g
+- `058.png` large-text: Settings › Goals › Dietary fibre, 30 g
   - Dietary fibre, 30 g: opened Dietary fibre
-- `061.png` large-text: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+- `059.png` large-text: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
   - Save: closed Dietary fibre, back to Goals
   - (opened Dietary fibre again to carry on)
-- `062.png` large-text: Settings › Goals › Different goals on weekends (switched)
+- `060.png` large-text: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched on, then back
-- `063.png` large-text: Settings › Goals › Weight you're aiming for, –
+- `061.png` large-text: Settings › Goals › Weight you're aiming for, –
   - Weight you're aiming for, –: opened Weight you're aiming for
-- `064.png` large-text: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+- `062.png` large-text: Settings › Goals › Weight you're aiming for, – › Save (over the page)
   - Save: changed the page
   - Australia's movement guidelines: opened another app or Android's own screen
   - Australia's eating guidelines: opened another app or Android's own screen

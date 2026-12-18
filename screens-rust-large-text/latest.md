@@ -1,18 +1,18 @@
 # screens-rust-large-text: failure
 
-- commit: 6e436589187c745f7ffe35d9b83fa556983ae4cb
+- commit: 58f24f7d6ee98ff7ae54b490b82dec37ae12cad1
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50250129776
-- time: 2026-12-18T08:58:13Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50268439172
+- time: 2026-12-18T10:20:49Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-   Compiling plenty-shell v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
    Compiling plenty-backup v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-backup)
-    Finished `release` profile [optimized] target(s) in 1m 36s
+   Compiling plenty-shell v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
+    Finished `release` profile [optimized] target(s) in 1m 50s
      Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
@@ -28,17 +28,17 @@ Daemon will be stopped at the end of the build
 > Task :shell:generateDebugResources
 > Task :shell:packageDebugResources
 > Task :shell:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
-> Task :app:javaPreCompileDebug
 > Task :shell:mergeDebugAssets
-> Task :shell:parseDebugLocalResources
-> Task :app:parseDebugLocalResources
 > Task :app:mergeDebugAssets
+> Task :shell:parseDebugLocalResources
 > Task :app:compressDebugAssets
+> Task :app:parseDebugLocalResources
 > Task :shell:generateDebugRFile
-> Task :app:generateDebugRFile
 > Task :app:generateDebugGlobalSynthetics
+> Task :app:generateDebugRFile
 > Task :shell:compileDebugKotlin NO-SOURCE
 
 > Task :shell:compileDebugJavaWithJavac
@@ -61,12 +61,14 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :shell:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :shell:mapDebugSourceSetPaths
 
 > Task :shell:processDebugManifest
 /home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
 	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
 
-> Task :app:mergeDebugResources
+> Task :shell:compileDebugLibraryResources
 
 > Task :app:processDebugMainManifest
 /home/runner/work/plenty-health/plenty-health/android/app/src/main/AndroidManifest.xml:51:37-70 Warning:
@@ -76,12 +78,10 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
 > Task :app:processDebugManifest
-> Task :shell:mapDebugSourceSetPaths
-> Task :app:processDebugManifestForPackage
-> Task :shell:compileDebugLibraryResources
 > Task :app:mergeDebugJniLibFolders
 > Task :shell:mergeDebugJniLibFolders
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :app:processDebugManifestForPackage
 > Task :shell:copyDebugJniLibsProjectOnly
 > Task :app:mergeDebugNativeLibs
 
@@ -89,34 +89,34 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 Unable to strip the following libraries, packaging them as they are: libplenty_health.so. Run with --info option to learn more.
 
 > Task :app:processDebugResources
-> Task :app:mergeExtDexDebug
 > Task :app:validateSigningDebug
 > Task :app:dexBuilderDebug
-> Task :app:writeDebugAppMetadata
+> Task :app:mergeLibDexDebug
 > Task :app:mergeProjectDexDebug
+> Task :app:mergeExtDexDebug
+> Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:checkDebugAarMetadata
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:extractDebugAnnotations
 > Task :shell:extractDeepLinksForAarDebug
 > Task :shell:mergeDebugGeneratedProguardFiles
 > Task :shell:mergeDebugConsumerProguardFiles
 > Task :shell:prepareDebugArtProfile
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :shell:prepareLintJarForPublish
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
-> Task :app:mergeLibDexDebug
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
 
 > Task :app:packageDebug
-There are no .so files available to package in the APK for armeabi-v7a.
 There are no .so files available to package in the APK for arm64-v8a.
+There are no .so files available to package in the APK for armeabi-v7a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797580724428.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797587030818.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
 
@@ -126,8 +126,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 20s
+BUILD SUCCESSFUL in 22s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-64 screenshots, 1 problems: out/report.md
+62 screenshots, 1 problems: out/report.md
 ```
