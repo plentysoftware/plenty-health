@@ -1,17 +1,18 @@
-# screens-rust-sideways: success
+# screens-rust-sideways: failure
 
-- commit: 0738606b5c4b8e6c430e192c96416f911b963cd9
+- commit: 6e436589187c745f7ffe35d9b83fa556983ae4cb
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50074875046
-- time: 2026-12-17T15:03:29Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50250129776
+- time: 2026-12-18T09:28:21Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-   Compiling health-logic v0.1.0 (/home/runner/work/plenty-health/plenty-health/crates/logic)
-    Finished `release` profile [optimized] target(s) in 1m 33s
+   Compiling plenty-shell v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
+   Compiling plenty-backup v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-backup)
+    Finished `release` profile [optimized] target(s) in 1m 36s
      Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
@@ -35,8 +36,8 @@ Daemon will be stopped at the end of the build
 > Task :app:parseDebugLocalResources
 > Task :app:mergeDebugAssets
 > Task :app:compressDebugAssets
-> Task :app:generateDebugRFile
 > Task :shell:generateDebugRFile
+> Task :app:generateDebugRFile
 > Task :app:generateDebugGlobalSynthetics
 > Task :shell:compileDebugKotlin NO-SOURCE
 
@@ -90,7 +91,6 @@ Unable to strip the following libraries, packaging them as they are: libplenty_h
 > Task :app:processDebugResources
 > Task :app:mergeExtDexDebug
 > Task :app:validateSigningDebug
-> Task :app:mergeLibDexDebug
 > Task :app:dexBuilderDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:mergeProjectDexDebug
@@ -106,6 +106,7 @@ Unable to strip the following libraries, packaging them as they are: libplenty_h
 > Task :shell:prepareLintJarForPublish
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
+> Task :app:mergeLibDexDebug
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
 
@@ -115,7 +116,7 @@ There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797517537421.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797580724428.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
 
@@ -125,9 +126,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 21s
+BUILD SUCCESSFUL in 20s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-made-up person seeded and screenshots allowed (files/rust: 2 files)
-72 screenshots, 0 problems: out/report.md
+70 screenshots, 3 problems: out/report.md
 ```
