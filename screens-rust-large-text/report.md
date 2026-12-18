@@ -2,84 +2,158 @@
 
 ## Problems
 
-None.
+- large-text: the walk didn't come back to Settings (it ended on another app)
+
+The app's language: en-AU.
+Made-up content: tools/screens-before.sh (done).
 
 ## large-text
 
 - `001.png` large-text: first open 1
 - `002.png` large-text: first open 2
 - `003.png` large-text: first open 3
-- `004.png` large-text: main screen
-- `005.png` large-text: Settings
-- `006.png` large-text: Settings › Plenty Connect
+- `004.png` large-text: first open 4
+- `005.png` large-text: main screen
+- `006.png` large-text: the Food tab
+  - Food tab: pictured
+- `007.png` large-text: the Move tab
+  - Move tab: pictured
+- `008.png` large-text: the Sleep tab
+  - Sleep tab: pictured
+- `009.png` large-text: the Trends tab
+  - Trends tab: pictured
+- `010.png` large-text: Settings
+- `011.png` large-text: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `007.png` large-text: Settings › Plenty Connect › Paste a join link (over the page)
+- `012.png` large-text: Settings › Plenty Connect › Paste a join link (over the page)
   - Paste a join link: opened a dialog
-- `008.png` large-text: Settings › Other ways to sync
+- `013.png` large-text: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-  - Sync with another device, Off: did nothing on screen
-- `009.png` large-text: Settings › Your data
+- `014.png` large-text: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `015.png` large-text: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `016.png` large-text: Settings › Your data
   - Your data: opened Your data
-  - Choose what to export: opened another app or Android's own screen
+- `017.png` large-text: Settings › Your data › Choose what to export
+  - Choose what to export: opened Choose what to export
+- `018.png` large-text: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
+  - Your food, water, weight, sleep and workouts: switched on, then back
+- `019.png` large-text: Settings › Your data › Choose what to export › Cycle data (switched)
+  - Cycle data: switched on, then back
+- `020.png` large-text: Settings › Your data › Choose what to export › Your settings (switched)
+  - Your settings: switched on, then back
+  - Export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `010.png` large-text: Settings › Your data › Transfer between devices
+- `021.png` large-text: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
-  - Save to a folder: did nothing on screen
+  - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-  - Send to a device nearby: did nothing on screen
+- `022.png` large-text: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: did nothing on screen
+  - Scan another device's code: opened another app or Android's own screen
+- `023.png` large-text: Settings › Your data › Transfer between devices › OK (over the page)
+  - OK: changed the page
   - Bring in an Apple Health export: did nothing on screen
   - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
-  - Bring in weights (CSV): did nothing on screen
+  - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
-  - What's stored: did nothing on screen
-- `011.png` large-text: Settings › Backups
+- `024.png` large-text: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `025.png` large-text: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 6 minutes ago: opened another app or Android's own screen
-- `012.png` large-text: Settings › Recycle bin
+  - Back up now, 12 minutes ago: opened another app or Android's own screen
+- `026.png` large-text: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `013.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
+- `027.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `014.png` large-text: Settings › You
+- `028.png` large-text: Settings › You
   - You: opened You
-- `015.png` large-text: Settings › You › Your name, –
+- `029.png` large-text: Settings › You › Your name, –
   - Your name, –: opened About you
-- `016.png` large-text: Settings › You › Your name, – › Female (switched)
+- `030.png` large-text: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `017.png` large-text: Settings › You › Your name, – › Male (switched)
+- `031.png` large-text: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `018.png` large-text: Settings › You › Your name, – › Intersex (switched)
+- `032.png` large-text: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `019.png` large-text: Settings › You › Your name, – › Woman (switched)
+- `033.png` large-text: Settings › You › Your name, – › Woman (switched)
   - Woman: switched on, then back
-- `020.png` large-text: Settings › You › Your name, – › Man (switched)
+- `034.png` large-text: Settings › You › Your name, – › Man (switched)
   - Man: switched on, then back
-- `021.png` large-text: Settings › You › Your name, – › Non-binary (switched)
+- `035.png` large-text: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
-- `022.png` large-text: Settings › You › Your name, – › Save (back to You)
+- `036.png` large-text: Settings › You › Your name, – › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `023.png` large-text: Settings › You › Birthday, –
+- `037.png` large-text: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `024.png` large-text: Settings › You › Sex, Female
+- `038.png` large-text: Settings › You › Sex, Female
   - Sex, Female: opened About you
-- `025.png` large-text: Settings › You › Gender, Woman
+- `039.png` large-text: Settings › You › Gender, Woman
   - Gender, Woman: opened About you
-- `026.png` large-text: Settings › You › Height, –
+- `040.png` large-text: Settings › You › Height, –
   - Height, –: opened About you
-- `027.png` large-text: Settings › You › Step length, –
+- `041.png` large-text: Settings › You › Step length, –
   - Step length, –: opened About you
-- `028.png` large-text: Settings › Goals
+- `042.png` large-text: Settings › Goals
   - Goals: opened Goals
-- `029.png` large-text: Settings › Goals › Day starts at, 12:00 am (a list of 9)
+- `043.png` large-text: Settings › Goals › Day starts at, 12:00 am (a list of 9)
   - Day starts at, 12:00 am: opened a list of 9 choices
-- `030.png` large-text: Settings › Goals › Steps, 8000
+- `044.png` large-text: Settings › Goals › Steps, 8000
   - Steps, 8000: opened Steps
-- `031.png` large-text: Settings › Goals › Steps, 8000 › Save (back to Goals)
+- `045.png` large-text: Settings › Goals › Steps, 8000 › Save (back to Goals)
   - Save: closed Steps, back to Goals
   - (opened Steps again to carry on)
-  - (came back to Steps, not Goals)
-  - (came back to Steps, not Settings)
+- `046.png` large-text: Settings › Goals › Move minutes, 30 min
+  - Move minutes, 30 min: opened Move minutes
+- `047.png` large-text: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+  - Save: closed Move minutes, back to Goals
+  - (opened Move minutes again to carry on)
+- `048.png` large-text: Settings › Goals › Water, 2.5 L
+  - Water, 2.5 L: opened Water
+- `049.png` large-text: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+  - Save: closed Water, back to Goals
+  - (opened Water again to carry on)
+- `050.png` large-text: Settings › Goals › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep
+- `051.png` large-text: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+  - Save: closed Sleep, back to Goals
+  - (opened Sleep again to carry on)
+- `052.png` large-text: Settings › Goals › Energy, 8700 kJ
+  - Energy, 8700 kJ: opened Energy
+- `053.png` large-text: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
+  - Save: closed Energy, back to Goals
+  - (opened Energy again to carry on)
+- `054.png` large-text: Settings › Goals › Protein, 110 g
+  - Protein, 110 g: opened Protein
+- `055.png` large-text: Settings › Goals › Protein, 110 g › Save (back to Goals)
+  - Save: closed Protein, back to Goals
+  - (opened Protein again to carry on)
+- `056.png` large-text: Settings › Goals › Carbs, 230 g
+  - Carbs, 230 g: opened Carbs
+- `057.png` large-text: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+  - Save: closed Carbs, back to Goals
+  - (opened Carbs again to carry on)
+- `058.png` large-text: Settings › Goals › Fat, 70 g
+  - Fat, 70 g: opened Fat
+- `059.png` large-text: Settings › Goals › Fat, 70 g › Save (back to Goals)
+  - Save: closed Fat, back to Goals
+  - (opened Fat again to carry on)
+- `060.png` large-text: Settings › Goals › Dietary fibre, 30 g
+  - Dietary fibre, 30 g: opened Dietary fibre
+- `061.png` large-text: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+  - Save: closed Dietary fibre, back to Goals
+  - (opened Dietary fibre again to carry on)
+- `062.png` large-text: Settings › Goals › Different goals on weekends (switched)
+  - Different goals on weekends: switched on, then back
+- `063.png` large-text: Settings › Goals › Weight you're aiming for, –
+  - Weight you're aiming for, –: opened Weight you're aiming for
+- `064.png` large-text: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+  - Save: changed the page
+  - Australia's movement guidelines: opened another app or Android's own screen
+  - Australia's eating guidelines: opened another app or Android's own screen
+  - (came back to , not Settings)
