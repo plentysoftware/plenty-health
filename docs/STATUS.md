@@ -2,6 +2,27 @@
 
 _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Outline: `docs/outlines/20261217 Plenty Health Rust outline 1.0.0.md`. Design: `docs/handovers/20261214 Plenty Health design handover 1.0.0.md`._
 
+**0.22.0 (beta), branch `rust`, not released** (the main session releases). Released before: 0.1.0 (17 Dec). VERSION_CODE 22 (221 armv7, 222 x86_64, 223 arm64).
+
+## 0.22.0 (18 Dec, the alignment round)
+- **Plenty Core 0.32.0** (`origin/main` 43bf3ad): `Tapped::Move` answered (Save to a folder, Share, Send to a device nearby and Scan another device's code over Plenty Core's `lan`, From a file, What's stored); Other ways to sync's rows open their pages (Core's `Nav::tap`); `sync_restoring` with `plenty_store::StoreRestore` (cycle data only while it syncs); `rekey.rs` gone for `plenty_store::rekey` and `Engine::ready_to_push`; Slint from `tools/slint.sh`; Screens with `PLENTY_SCREENS_BEFORE=tools/screens-before.sh`, 180 minutes.
+- **The Pixel's findings (1.2.0 §1):** 1 Search foods keeps the keyboard (a page drawn again over itself is filled in place, `refill`); 2 the food day lists the meals first (they were below every nutrient); 3 Health Connect's problems in plain words (`hc::problem_words`); 4 Sync with another device (Core 0.32.0); 5 Choose what to export's ticks (`data::export`, `more::export_page`); 6 a month's day opens the goal picked; 7 forms keep Save above the keyboard (`PlentyTheme.keyboard`); 8 Bring in a backup opens the file picker and goes on to Today, and first open says where to connect a watch; 11 Plenty Core's `TimePicker` and a date-picker chip for any earlier day; 12 empty Water, Weight history and Move say what to do; 13 units and "In 100 g"; 14 "per cent", "1 day"; 16 Back from Edit Today to Settings; 17 water to two places; 18 Trends' year by any goal, week always with energy and move.
+- **Not changed, with the reason:** 9 Hide from screenshots on to start (family answer 23); 10 the + over the last rows (Today's and Food's lists end with 96 px to scroll them clear of it; check on the Pixel); 13's saturated fat above total fat for "Cheese, brie" is the food list's own figure (Plenty Core's `plenty-nutrition` AFCD reader, reported for Core); 15 Help and Send feedback are Plenty Core's rows (the same in every app); 19 joining by QR or the Plenty Connect on the phone waits for Plenty Core 0.33.0 (brief step 5); 20 fasting and cycle stay off until turned on (handover, Declan's answers).
+- **Alignment findings part 3 §6:** 2 Back from Settings › Water › Your drinks goes back to Settings; 3 the TimePicker; 1 and 4 (large text, the +) wait for the Pixel; 6 a lock-screen notification wording is for Plenty Core.
+- Runs: see the end.
+
+## Feature parity (0.22.0)
+Plenty Health had no Kotlin app; this is the design handover 1.0.0 and everything agreed since. ✓ built and tested; ◐ built, waits for the Pixel with Declan (Health Connect holds his data).
+- ✓ First open (About you, Your goals), Today with up to three rings and chosen cards, Edit Today
+- ✓ Food: the Australian food list, Open Food Facts by name and barcode, your own foods and meals, Quick add, copy yesterday, kJ or Cal; a day's meals first (0.22.0)
+- ✓ Water and drinks, reminders · ✓ Move (steps by priority, move minutes, workouts, streaks; the phone's own step counter on Android 8 to 13) · ✓ Sleep with naps · ✓ Weight history with its chart
+- ✓ Trends: week (every goal, 0.22.0), month grid by goal (a day opens that goal, 0.22.0), year by goal (0.22.0)
+- ◐ Health Connect reads and writes (plain-words problems, 0.22.0) · ✓ Fasting and Cycle (off until turned on), the cycle lock and report
+- ✓ Bring in Apple Health, OpenNutriTracker, openScale, weights CSV; take out the Health file and food CSV; Choose what to export (0.22.0); Backups with the bin; Transfer between devices (0.22.0)
+- ◐ Plenty Connect, Sync with another device · ✓ widgets, tile, shortcuts · ✓ App lock, Make it yours, Notifications, Permissions, About
+- ✓ Time picker and date picker in forms (0.22.0)
+- Left out, with the reason: Samsung Health CSV (no published format: held); Health Connect's changes token (Plenty Core's `hconnect`, held); a Household check (its walk joins by a join link, which Health takes only from Plenty Core 0.33.0's Join flow; added then); tablets' two columns (Plenty Core's two-column list piece).
+
 ## Alignment round (18 Dec, on `rust`, goes out with 0.22.0)
 
 - Today: a card's buttons are two to a row, so Water's + 250 mL and + Other aren't cut off at large text (at large text "+ 250 mL" still wraps inside its button: Plenty Core's Button keeps its fixed height, for Core).
@@ -78,3 +99,5 @@ _Branch `rust`. Plenty Health 0.1.0 (beta), a new app in Rust on Plenty Core. Ou
 ## Open questions
 
 None open. Declan answered both on 17 Dec ("all yes"; see Decisions).
+
+## Runs
