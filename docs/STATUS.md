@@ -101,3 +101,5 @@ Plenty Health had no Kotlin app; this is the design handover 1.0.0 and everythin
 None open. Declan answered both on 17 Dec ("all yes"; see Decisions).
 
 ## Runs
+
+Paused 18 Dec, 18:50 (laptop drive at 63°C), watching the 0.22.0 runs. Build 50250129870 green; Screens 50250129776 (6e43658) queued; Household waits for Core 0.33.0's Join flow. Next: watch them to the end, fix anything red, then fill this section with the final ids.
