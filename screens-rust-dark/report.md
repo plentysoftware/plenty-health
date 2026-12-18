@@ -2,9 +2,7 @@
 
 ## Problems
 
-- dark: Settings › About was never opened
-- dark: Settings › Privacy and security was never opened
-- dark: the walk ended before Settings' last row: never reached Move and workouts, Sleep, Cycle, Watches and Health Connect, Notifications and 9 more
+- dark: the walk didn't come back to Settings (it ended on another app)
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
@@ -186,16 +184,54 @@ Made-up content: tools/screens-before.sh (done).
 - `077.png` dark: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-  - Food: did nothing on screen
-- `078.png` dark: Settings › Water
-  - Water: opened Water
-- `079.png` dark: Settings › Water › Your drinks
-  - Your drinks: opened Edit drinks
-- `080.png` dark: Settings › Water › Your drinks › Glass, 250 mL (over the page)
-  - Glass, 250 mL: changed the page
-- `081.png` dark: Settings › Water › Your drinks › Save (over the page)
-  - Save: changed the page
-- `082.png` dark: Settings › Water › Your drinks › Bottle, 600 mL (over the page)
-  - Bottle, 600 mL: changed the page
-  - (came back to Edit drinks, not Water)
-  - (came back to Water, not Settings)
+- `078.png` dark: Settings › Food
+  - Food: opened Food
+- `079.png` dark: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
+  - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
+- `080.png` dark: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
+  - Save: closed Meals, back to Food
+  - (opened Meals again to carry on)
+- `081.png` dark: Settings › Food › Split energy across meals, Evenly (over the page)
+  - Split energy across meals, Evenly: opened a dialog
+- `082.png` dark: Settings › Food › Show amounts in grams first (switched)
+  - Show amounts in grams first: switched on, then back
+- `083.png` dark: Settings › Food › Energy, kJ · from Format
+  - Energy, kJ · from Format: opened Format
+- `084.png` dark: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `085.png` dark: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `086.png` dark: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (a list of 9)
+  - Currency, Region default: AUD: opened a list of 9 choices
+- `087.png` dark: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `088.png` dark: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `089.png` dark: Settings › Food › Energy, kJ · from Format › Date format, Region default: 18/12/2026 (a list of 9)
+  - Date format, Region default: 18/12/2026: opened a list of 9 choices
+- `090.png` dark: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `091.png` dark: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `092.png` dark: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
+  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched (no change shown), then back
+- `093.png` dark: Settings › Food › Saturated fat (switched)
+  - Saturated fat: switched on, then back
+- `094.png` dark: Settings › Food › Calcium (switched)
+  - Calcium: switched on, then back
+- `095.png` dark: Settings › Food › Iron (switched)
+  - Iron: switched on, then back
+- `096.png` dark: Settings › Food › Potassium (switched)
+  - Potassium: switched on, then back
+- `097.png` dark: Settings › Food › Magnesium (switched)
+  - Magnesium: switched on, then back
+- `098.png` dark: Settings › Food › Vitamin D (switched)
+  - Vitamin D: switched on, then back
+- `099.png` dark: Settings › Food › Vitamin B12 (switched)
+  - Vitamin B12: switched on, then back
+- `100.png` dark: Settings › Food › Caffeine (switched)
+  - Caffeine: switched on, then back
+- `101.png` dark: Settings › Food › Fasting (switched)
+  - Fasting: switched on, then back
+  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
+  - (came back to , not Settings)
