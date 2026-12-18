@@ -224,7 +224,7 @@ Made-up content: tools/screens-before.sh (done).
 - `096.png` normal: Settings › Food › Vitamin D (switched)
   - Vitamin D: switched on, then back
 - `097.png` normal: Settings › Food › Vitamin B12 (switched)
-  - Vitamin B12: switched (no change shown), then back
+  - Vitamin B12: switched on, then back
 - `098.png` normal: Settings › Food › Caffeine (switched)
   - Caffeine: switched on, then back
 - `099.png` normal: Settings › Food › Fasting (switched)
