@@ -102,4 +102,9 @@ None open. Declan answered both on 17 Dec ("all yes"; see Decisions).
 
 ## Runs
 
-Paused 18 Dec, 18:50 (laptop drive at 63°C), watching the 0.22.0 runs. Build 50250129870 green; Screens 50250129776 (6e43658) queued; Household waits for Core 0.33.0's Join flow. Next: watch them to the end, fix anything red, then fill this section with the final ids.
+0.22.0 on `rust` at 58f24f7 (18 Dec):
+- Build 50268439070: green.
+- Screens 50268439172: red on Plenty Core's screens walker, not on Health. Sideways is green. Normal, dark, tablet, small-phone and large-text end the same way: a link that opens another app (Settings › Food's "Need to talk to someone? Butterfly Foundation · 1800 33 4673", or Settings › Goals' "Australia's movement guidelines" and "Australia's eating guidelines") opens the dialer or browser, and the walker doesn't get back into Health ("came back to , not Settings"). That's the walker's return-to-app fault, fixed on Core branch `core-0320` (d47e84f) and coming with v0.32.0. It isn't worked around in the app; the submodule stays at 43bf3ad until v0.32.0 is out, then moves and Screens runs again.
+- Fixed on the way (58f24f7): a drink's form is called Drink, not Edit drinks (it shared the list's name, so the walk took the form for the list and stopped; dark and sideways in Screens 50250129776).
+- Earlier: Build 50250129870 green and Screens 50250129776 red (same walker fault, plus the drink form) at 6e43658.
+- Household: none yet; waits for Core 0.33.0's Join flow (PR #15).
