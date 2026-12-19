@@ -1,24 +1,22 @@
-# screens-rust: success
+# screens-rust: failure
 
-- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
+- commit: 88f0588b19a402375184f11b069b54983fbf3a25
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
-- time: 2026-12-19T04:09:23Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
+- time: 2026-12-19T07:48:35Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: normal: Settings › Move and workouts › Count steps on this phone
-walk: normal: Settings › Move and workouts › Move minutes count
-walk: normal: Settings › Move and workouts › Goal reached notification
-walk: normal: Settings › Sleep
-walk: normal: Settings › Sleep › Sleep, 8 h
-walk: normal: Settings › Sleep › Naps count towards sleep
-walk: normal: Settings › Sleep › Show sleep stages
-walk: normal: Settings › Sleep › Bedtime reminder
-walk: normal: Settings › Sleep › Time, 10:15 pm
+walk: normal: Settings › Sleep › Time, 10:15 pm › −5 min: Hour
+walk: normal: Settings › Sleep › Time, 10:15 pm › −5 min: Minute
+walk: normal: Settings › Sleep › Time, 10:15 pm › Cancel
+walk: normal: Settings › Sleep › Time, 10:15 pm › OK
+walk: normal: Settings › Sleep › Time, 10:15 pm › Save
+PROBLEM: normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 136.png)
+RECOVERED: normal: back on Settings › Sleep, Time, 10:15 pm skipped, carrying on
 walk: normal: Settings › Sleep › Remind me on, Every night
 walk: normal: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: normal: Settings › Cycle
@@ -129,5 +127,7 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-212 screenshots, 0 problems: out/report.md
+219 screenshots, 1 problems: out/report.md
+Every problem found (1, each printed as PROBLEM when found):
+  1. normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 136.png)
 ```
