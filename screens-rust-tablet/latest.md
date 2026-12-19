@@ -1,28 +1,20 @@
 # screens-rust-tablet: success
 
-- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
+- commit: 88f0588b19a402375184f11b069b54983fbf3a25
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
-- time: 2026-12-19T03:59:16Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
+- time: 2026-12-19T07:40:03Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: tablet: Settings › Water › Until, 8:00 pm
-walk: tablet: Settings › Water › Not while asleep
-walk: tablet: Settings › Water › Stop once I reach my goal
-walk: tablet: Settings › Move and workouts
-walk: tablet: Settings › Move and workouts › Count steps on this phone
-walk: tablet: Settings › Move and workouts › Move minutes count
-walk: tablet: Settings › Move and workouts › Goal reached notification
-walk: tablet: Settings › Sleep
-walk: tablet: Settings › Sleep › Sleep, 8 h
-walk: tablet: Settings › Sleep › Naps count towards sleep
-walk: tablet: Settings › Sleep › Show sleep stages
-walk: tablet: Settings › Sleep › Bedtime reminder
-walk: tablet: Settings › Sleep › Time, 10:15 pm
+walk: tablet: Settings › Sleep › Time, 10:15 pm › −5 min: Hour
+walk: tablet: Settings › Sleep › Time, 10:15 pm › −5 min: Minute
+walk: tablet: Settings › Sleep › Time, 10:15 pm › Cancel
+walk: tablet: Settings › Sleep › Time, 10:15 pm › OK
+walk: tablet: Settings › Sleep › Time, 10:15 pm › Save
 walk: tablet: Settings › Sleep › Remind me on, Every night
 walk: tablet: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: tablet: Settings › Cycle
@@ -111,6 +103,14 @@ walk: tablet: Settings › Language and region › Region, As the phone: Austral
 walk: tablet: Settings › Language and region › Format
 walk: tablet: Settings › Format
 walk: tablet: Settings › Privacy and security
+walk: tablet: Settings › Privacy and security › App lock, Off
+walk: tablet: Settings › Privacy and security › Hide from screenshots
+walk: tablet: Settings › Privacy and security › Open Food Facts
+walk: tablet: Settings › Privacy and security › Offline mode
+walk: tablet: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: tablet: Settings › Privacy and security › What this app sent. Nothing this month
+walk: tablet: Settings › Privacy and security › Share privately
+walk: tablet: Settings › Privacy and security › Plain file names
 walk: tablet: Settings › Help
 walk: tablet: Settings › Help › How do I get my watch's steps and sleep in?
 walk: tablet: Settings › Help › How do I log a food?
@@ -129,5 +129,5 @@ walk: tablet: Settings › About › What's new
 walk: tablet: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: tablet: Settings › About › Privacy
 walk: tablet: Settings › Plenty Software
-204 screenshots, 0 problems: out/report.md
+221 screenshots, 0 problems: out/report.md
 ```
