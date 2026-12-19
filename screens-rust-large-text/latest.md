@@ -1,22 +1,23 @@
 # screens-rust-large-text: failure
 
-- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
+- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484009
-- time: 2026-12-19T01:58:19Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
+- time: 2026-12-19T04:20:24Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: large-text: Settings › Move and workouts › Count steps on this phone
-walk: large-text: Settings › Move and workouts › Move minutes count
-walk: large-text: Settings › Move and workouts › Goal reached notification
 walk: large-text: Settings › Sleep
 walk: large-text: Settings › Sleep › Sleep, 8 h
-PROBLEM: large-text: Settings › Sleep: the walk lost its place: it was on another app, not Settings (picture 125.png)
-RECOVERED: large-text: back on Settings, Sleep skipped, carrying on
+walk: large-text: Settings › Sleep › Naps count towards sleep
+walk: large-text: Settings › Sleep › Show sleep stages
+walk: large-text: Settings › Sleep › Bedtime reminder
+walk: large-text: Settings › Sleep › Time, 10:15 pm
+walk: large-text: Settings › Sleep › Remind me on, Every night
+walk: large-text: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: large-text: Settings › Cycle
 walk: large-text: Settings › Cycle › Track my cycle
 walk: large-text: Settings › Cycle › Cancel
@@ -126,8 +127,7 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-195 screenshots, 2 problems: out/report.md
-Every problem found (2, each printed as PROBLEM when found):
+201 screenshots, 1 problems: out/report.md
+Every problem found (1, each printed as PROBLEM when found):
   1. large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 067.png)
-  2. large-text: Settings › Sleep: the walk lost its place: it was on another app, not Settings (picture 125.png)
 ```
