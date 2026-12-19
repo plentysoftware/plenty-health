@@ -3,21 +3,13 @@
 - commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
 - ref: rust
 - run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
-- time: 2026-12-19T04:20:24Z
+- time: 2026-12-19T06:08:51Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: large-text: Settings › Sleep
-walk: large-text: Settings › Sleep › Sleep, 8 h
-walk: large-text: Settings › Sleep › Naps count towards sleep
-walk: large-text: Settings › Sleep › Show sleep stages
-walk: large-text: Settings › Sleep › Bedtime reminder
-walk: large-text: Settings › Sleep › Time, 10:15 pm
-walk: large-text: Settings › Sleep › Remind me on, Every night
-walk: large-text: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: large-text: Settings › Cycle
 walk: large-text: Settings › Cycle › Track my cycle
 walk: large-text: Settings › Cycle › Cancel
@@ -109,6 +101,14 @@ walk: large-text: Settings › Language and region › Region, As the phone: Aus
 walk: large-text: Settings › Language and region › Format
 walk: large-text: Settings › Format
 walk: large-text: Settings › Privacy and security
+walk: large-text: Settings › Privacy and security › App lock, Off
+walk: large-text: Settings › Privacy and security › Hide from screenshots
+walk: large-text: Settings › Privacy and security › Open Food Facts
+walk: large-text: Settings › Privacy and security › Offline mode
+walk: large-text: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: large-text: Settings › Privacy and security › What this app sent. Nothing this month
+walk: large-text: Settings › Privacy and security › Share privately
+walk: large-text: Settings › Privacy and security › Plain file names
 walk: large-text: Settings › Help
 walk: large-text: Settings › Help › How do I get my watch's steps and sleep in?
 walk: large-text: Settings › Help › How do I log a food?
@@ -127,7 +127,7 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-201 screenshots, 1 problems: out/report.md
+196 screenshots, 1 problems: out/report.md
 Every problem found (1, each printed as PROBLEM when found):
   1. large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 067.png)
 ```
