@@ -1,17 +1,17 @@
 # screens-rust-dark: success
 
-- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
+- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484009
-- time: 2026-12-19T01:06:41Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
+- time: 2026-12-19T04:11:15Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: dark: Settings › Sleep
-walk: dark: Settings › Sleep › Sleep, 8 h
+walk: dark: Settings › Sleep › Remind me on, Every night
+walk: dark: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: dark: Settings › Cycle
 walk: dark: Settings › Cycle › Track my cycle
 walk: dark: Settings › Cycle › Cancel
@@ -129,5 +129,5 @@ walk: dark: Settings › About › What's new
 walk: dark: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: dark: Settings › About › Privacy
 walk: dark: Settings › Plenty Software
-207 screenshots, 0 problems: out/report.md
+213 screenshots, 0 problems: out/report.md
 ```
