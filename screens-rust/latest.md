@@ -1,17 +1,26 @@
 # screens-rust: success
 
-- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
+- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484009
-- time: 2026-12-19T01:32:05Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
+- time: 2026-12-19T04:09:23Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: normal: Settings › Move and workouts › Count steps on this phone
+walk: normal: Settings › Move and workouts › Move minutes count
+walk: normal: Settings › Move and workouts › Goal reached notification
 walk: normal: Settings › Sleep
 walk: normal: Settings › Sleep › Sleep, 8 h
+walk: normal: Settings › Sleep › Naps count towards sleep
+walk: normal: Settings › Sleep › Show sleep stages
+walk: normal: Settings › Sleep › Bedtime reminder
+walk: normal: Settings › Sleep › Time, 10:15 pm
+walk: normal: Settings › Sleep › Remind me on, Every night
+walk: normal: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: normal: Settings › Cycle
 walk: normal: Settings › Cycle › Track my cycle
 walk: normal: Settings › Cycle › Cancel
@@ -112,15 +121,6 @@ walk: normal: Settings › Privacy and security › What this app sent. Nothing 
 walk: normal: Settings › Privacy and security › Share privately
 walk: normal: Settings › Privacy and security › Plain file names
 walk: normal: Settings › Help
-walk: normal: Settings › Help › How do I get my watch's steps and sleep in?
-walk: normal: Settings › Help › How do I log a food?
-walk: normal: Settings › Help › Who can see my health records?
-walk: normal: Settings › Help › Where's cycle tracking?
-walk: normal: Settings › Help › Is it really free? What's the catch?
-walk: normal: Settings › Help › Do I need a server or an account?
-walk: normal: Settings › Help › How do I keep my things safe?
-walk: normal: Settings › Help › How do I get updates?
-walk: normal: Settings › Help › More help on the web
 walk: normal: Settings › About
 walk: normal: Settings › About › App version, 0.22.0
 walk: normal: Settings › About › Core version, 0.33.0
@@ -129,5 +129,5 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-206 screenshots, 0 problems: out/report.md
+212 screenshots, 0 problems: out/report.md
 ```
