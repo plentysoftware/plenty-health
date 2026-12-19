@@ -436,14 +436,16 @@ pub fn connect_page(phone: &dyn AppPhone) -> Page {
             )
         })
         .unwrap_or((false, false));
+    // (kind, its words, on): the words went in the kind's place, so the switches showed no words once joined
+    // (Household 50432355280)
     let mut kinds = vec![
-        (w("hl_sends_1"), String::new(), true),
-        (w("hl_sends_2"), String::new(), true),
-        (w("hl_sends_goals"), String::new(), true),
-        (w("hl_sends_readings"), String::new(), true),
+        ("records".to_string(), w("hl_sends_1"), true),
+        ("foods".to_string(), w("hl_sends_2"), true),
+        ("goals".to_string(), w("hl_sends_goals"), true),
+        ("readings".to_string(), w("hl_sends_readings"), true),
     ];
     if cycle_on && !cycle_here {
-        kinds.push((w("hl_sends_cycle"), String::new(), true));
+        kinds.push(("cycle".to_string(), w("hl_sends_cycle"), true));
     }
     let mut stays = vec![w("hl_stays")];
     if cycle_here {

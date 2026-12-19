@@ -466,15 +466,16 @@ pub fn own_page(id: &str, s: &Settings, x: &Extra) -> Option<Page> {
                     Some(&w("hl_bedtime_reminder")),
                     vec![
                         t(s, "hl_bedtime_reminder", "sleep.bed_remind", None),
-                        choice(
+                        // the time picker (a 49-choice list ran past the screen sideways, Screens 50432355336)
+                        action(
                             &w("hl_time"),
                             None,
-                            "sleep.bed_time",
-                            half_hours()
-                                .into_iter()
-                                .chain([(Value::Int(1335), clock_of(1335))])
-                                .collect(),
-                            int(s, "sleep.bed_time", 1335),
+                            "form:clock:sleep.bed_time",
+                            Some(&clock_of(
+                                s.int("sleep.bed_time")
+                                    .map_or(1335, |m| i32::try_from(m).unwrap_or(1335)),
+                            )),
+                            false,
                         ),
                         choice(
                             &w("hl_remind_on"),
