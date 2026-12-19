@@ -1,25 +1,15 @@
-# screens-rust-sideways: failure
+# screens-rust-sideways: success
 
-- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
+- commit: 88f0588b19a402375184f11b069b54983fbf3a25
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
-- time: 2026-12-19T05:31:28Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
+- time: 2026-12-19T07:45:41Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: sideways: Settings › Sleep › Naps count towards sleep
-walk: sideways: Settings › Sleep › Show sleep stages
-walk: sideways: Settings › Sleep › Bedtime reminder
-walk: sideways: Settings › Sleep › Time, 10:15 pm
-PROBLEM: sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 075.png)
-RECOVERED: sideways: back on Settings › Sleep, Time, 10:15 pm skipped, carrying on
-walk: sideways: Settings › Sleep › Remind me on, Every night
-walk: sideways: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
-walk: sideways: Settings › Cycle
-walk: sideways: Settings › Cycle › Track my cycle
 walk: sideways: Settings › Cycle › Cancel
 walk: sideways: Settings › Cycle › What it's for, Know when my period's due
 walk: sideways: Settings › Cycle › Show fertile days
@@ -100,15 +90,18 @@ walk: sideways: Settings › Accessibility › Messages stay longer. Short messa
 walk: sideways: Settings › Accessibility › Messages stay longer
 walk: sideways: Settings › Accessibility › Phone's accessibility settings
 walk: sideways: Settings › Language and region
+walk: sideways: Settings › Language and region › Language, English
+walk: sideways: Settings › Language and region › Region, As the phone: Australia
+walk: sideways: Settings › Language and region › Format
+walk: sideways: Settings › Language and region › Format › Units, Region default: Metric
+walk: sideways: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: sideways: Settings › Language and region › Format › Currency, Region default: AUD
+walk: sideways: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: sideways: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: sideways: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: sideways: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: sideways: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Format
-walk: sideways: Settings › Format › Units, Region default: Metric
-walk: sideways: Settings › Format › Temperature, Region default: Celsius (°C)
-walk: sideways: Settings › Format › Currency, Region default: AUD
-walk: sideways: Settings › Format › Thousands marks, $1,234.00
-walk: sideways: Settings › Format › Energy, Region default: Kilojoules (kJ)
-walk: sideways: Settings › Format › Date format, Region default: 19/12/2026
-walk: sideways: Settings › Format › Time format, Region default: 12-hour
-walk: sideways: Settings › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Privacy and security
 walk: sideways: Settings › Privacy and security › App lock, Off
 walk: sideways: Settings › Privacy and security › Hide from screenshots
@@ -119,6 +112,15 @@ walk: sideways: Settings › Privacy and security › What this app sent. Nothin
 walk: sideways: Settings › Privacy and security › Share privately
 walk: sideways: Settings › Privacy and security › Plain file names
 walk: sideways: Settings › Help
+walk: sideways: Settings › Help › How do I get my watch's steps and sleep in?
+walk: sideways: Settings › Help › How do I log a food?
+walk: sideways: Settings › Help › Who can see my health records?
+walk: sideways: Settings › Help › Where's cycle tracking?
+walk: sideways: Settings › Help › Is it really free? What's the catch?
+walk: sideways: Settings › Help › Do I need a server or an account?
+walk: sideways: Settings › Help › How do I keep my things safe?
+walk: sideways: Settings › Help › How do I get updates?
+walk: sideways: Settings › Help › More help on the web
 walk: sideways: Settings › About
 walk: sideways: Settings › About › App version, 0.22.0
 walk: sideways: Settings › About › Core version, 0.33.0
@@ -127,7 +129,5 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-154 screenshots, 1 problems: out/report.md
-Every problem found (1, each printed as PROBLEM when found):
-  1. sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 075.png)
+174 screenshots, 0 problems: out/report.md
 ```
