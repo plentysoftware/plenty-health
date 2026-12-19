@@ -1,133 +1,133 @@
-# screens-rust-dark: failure
+# screens-rust-dark: success
 
-- commit: 58f24f7d6ee98ff7ae54b490b82dec37ae12cad1
+- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50268439172
-- time: 2026-12-18T10:26:34Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484009
+- time: 2026-12-19T01:06:41Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-   Compiling plenty-backup v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-backup)
-   Compiling plenty-shell v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
-    Finished `release` profile [optimized] target(s) in 1m 50s
-     Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-> Task :app:preBuild UP-TO-DATE
-> Task :app:preDebugBuild UP-TO-DATE
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:generateDebugResources
-> Task :app:packageDebugResources
-> Task :shell:preBuild UP-TO-DATE
-> Task :shell:preDebugBuild UP-TO-DATE
-> Task :shell:processDebugNavigationResources
-> Task :app:processDebugNavigationResources
-> Task :shell:generateDebugResources
-> Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
-> Task :app:javaPreCompileDebug
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :shell:generateDebugAssets UP-TO-DATE
-> Task :shell:mergeDebugAssets
-> Task :app:mergeDebugAssets
-> Task :shell:parseDebugLocalResources
-> Task :app:compressDebugAssets
-> Task :app:parseDebugLocalResources
-> Task :shell:generateDebugRFile
-> Task :app:generateDebugGlobalSynthetics
-> Task :app:generateDebugRFile
-> Task :shell:compileDebugKotlin NO-SOURCE
-
-> Task :shell:compileDebugJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :shell:compressDebugJavaRes NO-SOURCE
-> Task :shell:bundleLibCompileToJarDebug
-> Task :app:compileDebugKotlin NO-SOURCE
-> Task :app:checkDebugDuplicateClasses
-> Task :app:compileDebugJavaWithJavac
-> Task :app:compressDebugJavaRes NO-SOURCE
-> Task :app:desugarDebugFileDependencies
-> Task :app:mergeDebugJavaResource
-> Task :shell:writeDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
-> Task :shell:bundleLibRuntimeToDirDebug
-> Task :app:checkDebugAarMetadata
-> Task :app:compileDebugNavigationResources
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug
-> Task :shell:extractDeepLinksDebug
-> Task :app:mergeDebugResources
-> Task :shell:mapDebugSourceSetPaths
-
-> Task :shell:processDebugManifest
-/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
-
-> Task :shell:compileDebugLibraryResources
-
-> Task :app:processDebugMainManifest
-/home/runner/work/plenty-health/plenty-health/android/app/src/main/AndroidManifest.xml:51:37-70 Warning:
-	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
-The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
-/home/runner/work/plenty-health/plenty-health/android/app/src/debug/AndroidManifest.xml Warning:
-	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-
-> Task :app:processDebugManifest
-> Task :app:mergeDebugJniLibFolders
-> Task :shell:mergeDebugJniLibFolders
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
-> Task :app:processDebugManifestForPackage
-> Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:mergeDebugNativeLibs
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libplenty_health.so. Run with --info option to learn more.
-
-> Task :app:processDebugResources
-> Task :app:validateSigningDebug
-> Task :app:dexBuilderDebug
-> Task :app:mergeLibDexDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:mergeExtDexDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :shell:checkDebugAarMetadata
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
-> Task :shell:prepareLintJarForPublish
-> Task :shell:mergeDebugJavaResource
-> Task :shell:syncDebugLibJars
-> Task :shell:bundleDebugAar
-> Task :shell:assembleDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
-There are no .so files available to package in the APK for armeabi-v7a.
-
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797587030818.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 22s
-63 actionable tasks: 63 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-101 screenshots, 1 problems: out/report.md
+walk: dark: Settings › Sleep
+walk: dark: Settings › Sleep › Sleep, 8 h
+walk: dark: Settings › Cycle
+walk: dark: Settings › Cycle › Track my cycle
+walk: dark: Settings › Cycle › Cancel
+walk: dark: Settings › Cycle › What it's for, Know when my period's due
+walk: dark: Settings › Cycle › Show fertile days
+walk: dark: Settings › Cycle › Usual period length, 5 days
+walk: dark: Settings › Cycle › Usual cycle length, 28 days
+walk: dark: Settings › Cycle › Pause estimates, Off
+walk: dark: Settings › Cycle › Log sex
+walk: dark: Settings › Cycle › Period's due, 2 days before
+walk: dark: Settings › Cycle › Pill reminder, Off
+walk: dark: Settings › Cycle › Log your cycle, Off
+walk: dark: Settings › Cycle › Keep cycle data on this phone only
+walk: dark: Settings › Cycle › Lock Cycle with fingerprint or PIN
+walk: dark: Settings › Cycle › Show on Today
+walk: dark: Settings › Cycle › Read and write Health Connect
+walk: dark: Settings › Cycle › Make a cycle report
+walk: dark: Settings › Cycle › Make a cycle report › The last 3 cycles
+walk: dark: Settings › Cycle › Make a cycle report › The last 6 cycles
+walk: dark: Settings › Cycle › Make a cycle report › Include notes
+walk: dark: Settings › Cycle › Make a cycle report › Make PDF
+walk: dark: Settings › Watches and Health Connect
+walk: dark: Settings › Watches and Health Connect › Read now
+walk: dark: Settings › Watches and Health Connect › Open Health Connect
+walk: dark: Settings › Watches and Health Connect › Steps, distance and floors
+walk: dark: Settings › Watches and Health Connect › Workouts
+walk: dark: Settings › Watches and Health Connect › Sleep
+walk: dark: Settings › Watches and Health Connect › Weight and body fat
+walk: dark: Settings › Watches and Health Connect › Blood oxygen and blood pressure
+walk: dark: Settings › Watches and Health Connect › Water and food from other apps
+walk: dark: Settings › Watches and Health Connect › Food and water
+walk: dark: Settings › Watches and Health Connect › Weight
+walk: dark: Settings › Watches and Health Connect › Workouts you log
+walk: dark: Settings › Watches and Health Connect › Steps, Watch apps, then this phone, then you
+walk: dark: Settings › Watches and Health Connect › Sleep, Watch apps, then this phone, then you
+walk: dark: Settings › Watches and Health Connect › Weight, Watch apps, then this phone, then you
+walk: dark: Settings › Watches and Health Connect › Read in the background
+walk: dark: Settings › Watches and Health Connect › Read further back than 30 days, Not allowed
+walk: dark: Settings › Notifications
+walk: dark: Settings › Notifications › Water reminders
+walk: dark: Settings › Notifications › Bedtime reminder
+walk: dark: Settings › Notifications › Fasting done
+walk: dark: Settings › Notifications › Goal reached
+walk: dark: Settings › Notifications › Watch data problem
+walk: dark: Settings › Notifications › On the lock screen, Just “Health reminder”
+walk: dark: Settings › Notifications › Cycle reminders
+walk: dark: Settings › Notifications › Notification settings
+walk: dark: Settings › Permissions
+walk: dark: Settings › Permissions › Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log
+walk: dark: Settings › Permissions › Read further back than 30 days, Not allowed. Shows your watch's older days in Trends
+walk: dark: Settings › Permissions › Physical activity, Not allowed. Counts steps on this phone when no watch does
+walk: dark: Settings › Permissions › Camera, Not allowed. Scans barcodes on food
+walk: dark: Settings › Permissions › Notifications, Allowed. Reminders and a fast's end, when you turn them on
+walk: dark: Settings › Permissions › Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time
+walk: dark: Settings › Permissions › App permissions
+walk: dark: Settings › Make it yours
+walk: dark: Settings › Make it yours › Add the Today widget
+walk: dark: Settings › Make it yours › Add the Water widget
+walk: dark: Settings › Make it yours › Add the Steps widget
+walk: dark: Settings › Make it yours › Add the Quick Settings tile
+walk: dark: Settings › Make it yours › Widget style, Match the app
+walk: dark: Settings › Make it yours › Theme, True black
+walk: dark: Settings › Make it yours › App colour
+walk: dark: Settings › Make it yours › Accent
+walk: dark: Settings › Make it yours › Same colours in every Plenty app
+walk: dark: Settings › Make it yours › Style, Plenty
+walk: dark: Settings › Make it yours › Corners, Round
+walk: dark: Settings › Make it yours › Spacing, Normal
+walk: dark: Settings › Make it yours › Names under the tabs, Always
+walk: dark: Settings › Accessibility
+walk: dark: Settings › Accessibility › Text size, Normal
+walk: dark: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: dark: Settings › Accessibility › Bold text
+walk: dark: Settings › Accessibility › High contrast
+walk: dark: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: dark: Settings › Accessibility › Easier reading spacing
+walk: dark: Settings › Accessibility › Show ticks on switches
+walk: dark: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: dark: Settings › Accessibility › Bigger buttons
+walk: dark: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: dark: Settings › Accessibility › No swiping
+walk: dark: Settings › Accessibility › Less motion
+walk: dark: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: dark: Settings › Accessibility › Messages stay longer
+walk: dark: Settings › Accessibility › Phone's accessibility settings
+walk: dark: Settings › Language and region
+walk: dark: Settings › Language and region › Language, English
+walk: dark: Settings › Language and region › Region, As the phone: Australia
+walk: dark: Settings › Language and region › Format
+walk: dark: Settings › Format
+walk: dark: Settings › Privacy and security
+walk: dark: Settings › Privacy and security › App lock, Off
+walk: dark: Settings › Privacy and security › Hide from screenshots
+walk: dark: Settings › Privacy and security › Open Food Facts
+walk: dark: Settings › Privacy and security › Offline mode
+walk: dark: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: dark: Settings › Privacy and security › What this app sent. Nothing this month
+walk: dark: Settings › Privacy and security › Share privately
+walk: dark: Settings › Privacy and security › Plain file names
+walk: dark: Settings › Help
+walk: dark: Settings › Help › How do I get my watch's steps and sleep in?
+walk: dark: Settings › Help › How do I log a food?
+walk: dark: Settings › Help › Who can see my health records?
+walk: dark: Settings › Help › Where's cycle tracking?
+walk: dark: Settings › Help › Is it really free? What's the catch?
+walk: dark: Settings › Help › Do I need a server or an account?
+walk: dark: Settings › Help › How do I keep my things safe?
+walk: dark: Settings › Help › How do I get updates?
+walk: dark: Settings › Help › More help on the web
+walk: dark: Settings › About
+walk: dark: Settings › About › App version, 0.22.0
+walk: dark: Settings › About › Core version, 0.33.0
+walk: dark: Settings › About › Made by, Plenty Software
+walk: dark: Settings › About › What's new
+walk: dark: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: dark: Settings › About › Privacy
+walk: dark: Settings › Plenty Software
+207 screenshots, 0 problems: out/report.md
 ```
