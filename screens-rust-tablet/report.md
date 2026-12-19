@@ -2,7 +2,7 @@
 
 ## Problems
 
-- tablet: the walk didn't come back to Settings (it ended on another app)
+None.
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
@@ -13,231 +13,465 @@ Made-up content: tools/screens-before.sh (done).
 - `002.png` tablet: first open 2
 - `003.png` tablet: first open 3
 - `004.png` tablet: first open 4
-- `005.png` tablet: main screen
-- `006.png` tablet: the Food tab
+- `005.png` tablet: Join Plenty Connect
+- `006.png` tablet: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `007.png` tablet: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `008.png` tablet: main screen
+- `009.png` tablet: the Food tab
   - Food tab: pictured
-- `007.png` tablet: the Move tab
+- `010.png` tablet: the Move tab
   - Move tab: pictured
-- `008.png` tablet: the Sleep tab
+- `011.png` tablet: the Sleep tab
   - Sleep tab: pictured
-- `009.png` tablet: the Trends tab
+- `012.png` tablet: the Trends tab
   - Trends tab: pictured
-- `010.png` tablet: Settings
-- `011.png` tablet: Settings › Plenty Connect
+- `013.png` tablet: Settings
+- `014.png` tablet: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `012.png` tablet: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `013.png` tablet: Settings › Other ways to sync
+- `015.png` tablet: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `016.png` tablet: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `014.png` tablet: Settings › Other ways to sync › Sync with another device, Off
+- `017.png` tablet: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `015.png` tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `018.png` tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `016.png` tablet: Settings › Your data
+- `019.png` tablet: Settings › Your data
   - Your data: opened Your data
-- `017.png` tablet: Settings › Your data › Choose what to export
+- `020.png` tablet: Settings › Your data › Choose what to export
   - Choose what to export: opened Choose what to export
-- `018.png` tablet: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
+- `021.png` tablet: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
   - Your food, water, weight, sleep and workouts: switched on, then back
-- `019.png` tablet: Settings › Your data › Choose what to export › Cycle data (switched)
+- `022.png` tablet: Settings › Your data › Choose what to export › Cycle data (switched)
   - Cycle data: switched on, then back
-- `020.png` tablet: Settings › Your data › Choose what to export › Your settings (switched)
+- `023.png` tablet: Settings › Your data › Choose what to export › Your settings (switched)
   - Your settings: switched on, then back
   - Export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `021.png` tablet: Settings › Your data › Transfer between devices
+- `024.png` tablet: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `022.png` tablet: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `025.png` tablet: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: opened another app or Android's own screen
-- `023.png` tablet: Settings › Your data › Transfer between devices › OK (over the page)
-  - OK: changed the page
   - Bring in an Apple Health export: opened another app or Android's own screen
   - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
   - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `024.png` tablet: Settings › Backups
+- `026.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 9 minutes ago: opened another app or Android's own screen
-- `025.png` tablet: Settings › Recycle bin
+  - Back up now, 11 minutes ago: opened another app or Android's own screen
+- `027.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `026.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
+- `028.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `027.png` tablet: Settings › You
+- `029.png` tablet: Settings › You
   - You: opened You
-- `028.png` tablet: Settings › You › Your name, –
+- `030.png` tablet: Settings › You › Your name, –
   - Your name, –: opened About you
-- `029.png` tablet: Settings › You › Your name, – › Female (switched)
+- `031.png` tablet: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `030.png` tablet: Settings › You › Your name, – › Male (switched)
+- `032.png` tablet: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `031.png` tablet: Settings › You › Your name, – › Intersex (switched)
+- `033.png` tablet: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `032.png` tablet: Settings › You › Your name, – › Write your own (switched)
+- `034.png` tablet: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `033.png` tablet: Settings › You › Your name, – › Skip (switched)
+- `035.png` tablet: Settings › You › Your name, – › Skip (switched)
   - Skip: switched on, then back
-- `034.png` tablet: Settings › You › Your name, – › Woman (switched)
+- `036.png` tablet: Settings › You › Your name, – › Woman (switched)
   - Woman: switched on, then back
-- `035.png` tablet: Settings › You › Your name, – › Man (switched)
+- `037.png` tablet: Settings › You › Your name, – › Man (switched)
   - Man: switched on, then back
-- `036.png` tablet: Settings › You › Your name, – › Non-binary (switched)
+- `038.png` tablet: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
-- `037.png` tablet: Settings › You › Your name, – › Save (back to You)
+- `039.png` tablet: Settings › You › Your name, – › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `038.png` tablet: Settings › You › Birthday, –
+- `040.png` tablet: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `039.png` tablet: Settings › You › Sex, –
+- `041.png` tablet: Settings › You › Sex, –
   - Sex, –: opened About you
-- `040.png` tablet: Settings › You › Gender, Woman
+- `042.png` tablet: Settings › You › Gender, Woman
   - Gender, Woman: opened About you
-- `041.png` tablet: Settings › You › Height, –
+- `043.png` tablet: Settings › You › Height, –
   - Height, –: opened About you
-- `042.png` tablet: Settings › You › Step length, –
+- `044.png` tablet: Settings › You › Step length, –
   - Step length, –: opened About you
-- `043.png` tablet: Settings › Goals
+- `045.png` tablet: Settings › Goals
   - Goals: opened Goals
-- `044.png` tablet: Settings › Goals › Day starts at, 12:00 am (a list of 14)
-  - Day starts at, 12:00 am: opened a list of 14 choices
-- `045.png` tablet: Settings › Goals › Steps, 8000
+- `046.png` tablet: Settings › Goals › Day starts at, 12:00 am (a list of 13)
+  - Day starts at, 12:00 am: opened a list of 13 choices
+- `047.png` tablet: Settings › Goals › Steps, 8000
   - Steps, 8000: opened Steps
-- `046.png` tablet: Settings › Goals › Steps, 8000 › Save (back to Goals)
+- `048.png` tablet: Settings › Goals › Steps, 8000 › Save (back to Goals)
   - Save: closed Steps, back to Goals
   - (opened Steps again to carry on)
-- `047.png` tablet: Settings › Goals › Move minutes, 30 min
+- `049.png` tablet: Settings › Goals › Move minutes, 30 min
   - Move minutes, 30 min: opened Move minutes
-- `048.png` tablet: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+- `050.png` tablet: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
   - Save: closed Move minutes, back to Goals
   - (opened Move minutes again to carry on)
-- `049.png` tablet: Settings › Goals › Water, 2.5 L
+- `051.png` tablet: Settings › Goals › Water, 2.5 L
   - Water, 2.5 L: opened Water
-- `050.png` tablet: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+- `052.png` tablet: Settings › Goals › Water, 2.5 L › Save (back to Goals)
   - Save: closed Water, back to Goals
   - (opened Water again to carry on)
-- `051.png` tablet: Settings › Goals › Sleep, 8 h
+- `053.png` tablet: Settings › Goals › Sleep, 8 h
   - Sleep, 8 h: opened Sleep
-- `052.png` tablet: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+- `054.png` tablet: Settings › Goals › Sleep, 8 h › Save (back to Goals)
   - Save: closed Sleep, back to Goals
   - (opened Sleep again to carry on)
-- `053.png` tablet: Settings › Goals › Energy, 8700 kJ
+- `055.png` tablet: Settings › Goals › Energy, 8700 kJ
   - Energy, 8700 kJ: opened Energy
-- `054.png` tablet: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
+- `056.png` tablet: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
   - Save: closed Energy, back to Goals
   - (opened Energy again to carry on)
-- `055.png` tablet: Settings › Goals › Protein, 110 g
+- `057.png` tablet: Settings › Goals › Protein, 110 g
   - Protein, 110 g: opened Protein
-- `056.png` tablet: Settings › Goals › Protein, 110 g › Save (back to Goals)
+- `058.png` tablet: Settings › Goals › Protein, 110 g › Save (back to Goals)
   - Save: closed Protein, back to Goals
   - (opened Protein again to carry on)
-- `057.png` tablet: Settings › Goals › Carbs, 230 g
+- `059.png` tablet: Settings › Goals › Carbs, 230 g
   - Carbs, 230 g: opened Carbs
-- `058.png` tablet: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+- `060.png` tablet: Settings › Goals › Carbs, 230 g › Save (back to Goals)
   - Save: closed Carbs, back to Goals
   - (opened Carbs again to carry on)
-- `059.png` tablet: Settings › Goals › Fat, 70 g
+- `061.png` tablet: Settings › Goals › Fat, 70 g
   - Fat, 70 g: opened Fat
-- `060.png` tablet: Settings › Goals › Fat, 70 g › Save (back to Goals)
+- `062.png` tablet: Settings › Goals › Fat, 70 g › Save (back to Goals)
   - Save: closed Fat, back to Goals
   - (opened Fat again to carry on)
-- `061.png` tablet: Settings › Goals › Dietary fibre, 30 g
+- `063.png` tablet: Settings › Goals › Dietary fibre, 30 g
   - Dietary fibre, 30 g: opened Dietary fibre
-- `062.png` tablet: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+- `064.png` tablet: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
   - Save: closed Dietary fibre, back to Goals
   - (opened Dietary fibre again to carry on)
-- `063.png` tablet: Settings › Goals › Different goals on weekends (switched)
+- `065.png` tablet: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched (no change shown), then back
-- `064.png` tablet: Settings › Goals › Weight you're aiming for, –
+- `066.png` tablet: Settings › Goals › Weight you're aiming for, –
   - Weight you're aiming for, –: opened Weight you're aiming for
-- `065.png` tablet: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+- `067.png` tablet: Settings › Goals › Weight you're aiming for, – › Save (over the page)
   - Save: changed the page
   - Australia's movement guidelines: opened another app or Android's own screen
   - Australia's eating guidelines: opened another app or Android's own screen
-- `066.png` tablet: Settings › Today
+- `068.png` tablet: Settings › Today
   - Today: opened Today
-- `067.png` tablet: Settings › Today › Edit Today
+- `069.png` tablet: Settings › Today › Edit Today
   - Edit Today: opened Edit Today
-- `068.png` tablet: Settings › Today › Edit Today › Steps (switched)
+- `070.png` tablet: Settings › Today › Edit Today › Steps (switched)
   - Steps: switched on, then back
-- `069.png` tablet: Settings › Today › Edit Today › Move minutes (switched)
+- `071.png` tablet: Settings › Today › Edit Today › Move minutes (switched)
   - Move minutes: switched on, then back
-- `070.png` tablet: Settings › Today › Edit Today › Water (switched)
+- `072.png` tablet: Settings › Today › Edit Today › Water (switched)
   - Water: switched on, then back
-- `071.png` tablet: Settings › Today › Edit Today › Energy (switched)
+- `073.png` tablet: Settings › Today › Edit Today › Energy (switched)
   - Energy: switched on, then back
-- `072.png` tablet: Settings › Today › Edit Today › Sleep (switched)
+- `074.png` tablet: Settings › Today › Edit Today › Sleep (switched)
   - Sleep: switched on, then back
-- `073.png` tablet: Settings › Today › Edit Today › Active energy (switched)
+- `075.png` tablet: Settings › Today › Edit Today › Active energy (switched)
   - Active energy: switched on, then back
-- `074.png` tablet: Settings › Today › Edit Today › Large (over the page)
+- `076.png` tablet: Settings › Today › Edit Today › Large (over the page)
   - Large: changed the page
-- `075.png` tablet: Settings › Today › Edit Today › Small (over the page)
+- `077.png` tablet: Settings › Today › Edit Today › Small (over the page)
   - Small: changed the page
   - Move earlier: did nothing on screen
-- `076.png` tablet: Settings › Today › Edit Today › Move later (over the page)
+- `078.png` tablet: Settings › Today › Edit Today › Move later (over the page)
   - Move later: changed the page
-- `077.png` tablet: Settings › Today › Edit Today › Food (switched)
+- `079.png` tablet: Settings › Today › Edit Today › Food (switched)
   - Food: switched on, then back
-- `078.png` tablet: Settings › Today › Edit Today › Weight (switched)
+- `080.png` tablet: Settings › Today › Edit Today › Weight (switched)
   - Weight: switched on, then back
-- `079.png` tablet: Settings › Today › Edit Today › Save (back to Today)
+- `081.png` tablet: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-- `080.png` tablet: Settings › Food
+- `082.png` tablet: Settings › Food
   - Food: opened Food
-- `081.png` tablet: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
+- `083.png` tablet: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
   - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
-- `082.png` tablet: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
+- `084.png` tablet: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
   - Save: closed Meals, back to Food
   - (opened Meals again to carry on)
   - (asked whether to save the changes: left without saving)
-- `083.png` tablet: Settings › Food › Split energy across meals, Evenly (over the page)
+- `085.png` tablet: Settings › Food › Split energy across meals, Evenly (over the page)
   - Split energy across meals, Evenly: opened a dialog
-- `084.png` tablet: Settings › Food › Show amounts in grams first (switched)
+- `086.png` tablet: Settings › Food › Show amounts in grams first (switched)
   - Show amounts in grams first: switched on, then back
-- `085.png` tablet: Settings › Food › Energy, kJ · from Format
+- `087.png` tablet: Settings › Food › Energy, kJ · from Format
   - Energy, kJ · from Format: opened Format
-- `086.png` tablet: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
+- `088.png` tablet: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
-- `087.png` tablet: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
+- `089.png` tablet: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `088.png` tablet: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (a list of 14)
-  - Currency, Region default: AUD: opened a list of 14 choices
-- `089.png` tablet: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
+- `090.png` tablet: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (a list of 13)
+  - Currency, Region default: AUD: opened a list of 13 choices
+- `091.png` tablet: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `090.png` tablet: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `092.png` tablet: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `091.png` tablet: Settings › Food › Energy, kJ · from Format › Date format, Region default: 18/12/2026 (a list of 10)
-  - Date format, Region default: 18/12/2026: opened a list of 10 choices
-- `092.png` tablet: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
+- `093.png` tablet: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (a list of 9)
+  - Date format, Region default: 19/12/2026: opened a list of 9 choices
+- `094.png` tablet: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `093.png` tablet: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
+- `095.png` tablet: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `094.png` tablet: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
+- `096.png` tablet: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
   - Protein, fat, carbohydrate, sugars, fibre, sodium: switched on, then back
-- `095.png` tablet: Settings › Food › Saturated fat (switched)
+- `097.png` tablet: Settings › Food › Saturated fat (switched)
   - Saturated fat: switched on, then back
-- `096.png` tablet: Settings › Food › Calcium (switched)
+- `098.png` tablet: Settings › Food › Calcium (switched)
   - Calcium: switched on, then back
-- `097.png` tablet: Settings › Food › Iron (switched)
+- `099.png` tablet: Settings › Food › Iron (switched)
   - Iron: switched on, then back
-- `098.png` tablet: Settings › Food › Potassium (switched)
+- `100.png` tablet: Settings › Food › Potassium (switched)
   - Potassium: switched on, then back
-- `099.png` tablet: Settings › Food › Magnesium (switched)
+- `101.png` tablet: Settings › Food › Magnesium (switched)
   - Magnesium: switched on, then back
-- `100.png` tablet: Settings › Food › Vitamin D (switched)
+- `102.png` tablet: Settings › Food › Vitamin D (switched)
   - Vitamin D: switched on, then back
-- `101.png` tablet: Settings › Food › Vitamin B12 (switched)
+- `103.png` tablet: Settings › Food › Vitamin B12 (switched)
   - Vitamin B12: switched on, then back
-- `102.png` tablet: Settings › Food › Caffeine (switched)
+- `104.png` tablet: Settings › Food › Caffeine (switched)
   - Caffeine: switched on, then back
-- `103.png` tablet: Settings › Food › Fasting (switched)
+- `105.png` tablet: Settings › Food › Fasting (switched)
   - Fasting: switched on, then back
   - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
-  - (came back to , not Settings)
+- `106.png` tablet: Settings › Food › Not for me (over the page)
+  - Not for me: changed the page
+- `107.png` tablet: Settings › Food › Plan, 16:8 (over the page)
+  - Plan, 16:8: opened a dialog
+- `108.png` tablet: Settings › Food › Australian food list, Built in (over the page)
+  - Australian food list, Built in: changed the page
+- `109.png` tablet: Settings › Food › Open Food Facts (switched)
+  - Open Food Facts: switched on, then back
+- `110.png` tablet: Settings › Water
+  - Water: opened Water
+- `111.png` tablet: Settings › Water › Your drinks
+  - Your drinks: opened Edit drinks
+- `112.png` tablet: Settings › Water › Your drinks › Glass, 250 mL
+  - Glass, 250 mL: opened Drink
+- `113.png` tablet: Settings › Water › Your drinks › Bottle, 600 mL
+  - Bottle, 600 mL: opened Drink
+- `114.png` tablet: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
+  - Coffee, 200 mL. 80 mg: opened Drink
+- `115.png` tablet: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
+  - Tea, 350 mL. 45 mg: opened Drink
+- `116.png` tablet: Settings › Water › Your drinks › Add
+  - Add: opened Drink
+- `117.png` tablet: Settings › Water › Reminders (switched)
+  - Reminders: switched on, then back
+- `118.png` tablet: Settings › Water › Every, 2 h (over the page)
+  - Every, 2 h: opened a dialog
+- `119.png` tablet: Settings › Water › From, 8:00 am (a list of 13)
+  - From, 8:00 am: opened a list of 13 choices
+- `120.png` tablet: Settings › Water › Until, 8:00 pm (a list of 13)
+  - Until, 8:00 pm: opened a list of 13 choices
+- `121.png` tablet: Settings › Water › Not while asleep (switched)
+  - Not while asleep: switched on, then back
+- `122.png` tablet: Settings › Water › Stop once I reach my goal (switched)
+  - Stop once I reach my goal: switched on, then back
+- `123.png` tablet: Settings › Move and workouts
+  - Move and workouts: opened Move and workouts
+- `124.png` tablet: Settings › Move and workouts › Count steps on this phone (switched)
+  - Count steps on this phone: switched on, then back
+- `125.png` tablet: Settings › Move and workouts › Move minutes count (over the page)
+  - Move minutes count: changed the page
+- `126.png` tablet: Settings › Move and workouts › Goal reached notification (switched)
+  - Goal reached notification: switched on, then back
+- `127.png` tablet: Settings › Sleep
+  - Sleep: opened Sleep
+- `128.png` tablet: Settings › Sleep › Sleep, 8 h (over the page)
+  - Sleep, 8 h: changed the page
+  - (came back to Sleep, not Settings)
+  - (Back brought the walk to Settings again: carrying on)
+- `129.png` tablet: Settings › Cycle
+  - Cycle: opened Cycle
+- `130.png` tablet: Settings › Cycle › Track my cycle (switched)
+  - Track my cycle: switched on, then back
+  - What it's for, Know when my period's due: did nothing on screen
+- `131.png` tablet: Settings › Cycle › Show fertile days (switched)
+  - Show fertile days: switched (no change shown), then back
+  - Usual period length, 5 days: did nothing on screen
+- `132.png` tablet: Settings › Cycle › Cancel (over the page)
+  - Cancel: changed the page
+- `133.png` tablet: Settings › Cycle › Usual cycle length, 28 days (a list of 13)
+  - Usual cycle length, 28 days: opened a list of 13 choices
+- `134.png` tablet: Settings › Cycle › Pause estimates, Off (over the page)
+  - Pause estimates, Off: opened a dialog
+- `135.png` tablet: Settings › Cycle › Log sex (switched)
+  - Log sex: switched on, then back
+- `136.png` tablet: Settings › Cycle › Period's due, 2 days before (over the page)
+  - Period's due, 2 days before: opened a dialog
+- `137.png` tablet: Settings › Cycle › Pill reminder, Off (a list of 13)
+  - Pill reminder, Off: opened a list of 13 choices
+- `138.png` tablet: Settings › Cycle › Log your cycle, Off (a list of 13)
+  - Log your cycle, Off: opened a list of 13 choices
+- `139.png` tablet: Settings › Cycle › Keep cycle data on this phone only (switched)
+  - Keep cycle data on this phone only: switched on, then back
+- `140.png` tablet: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
+  - Lock Cycle with fingerprint or PIN: switched on, then back
+- `141.png` tablet: Settings › Cycle › Show on Today (switched)
+  - Show on Today: switched on, then back
+- `142.png` tablet: Settings › Cycle › Read and write Health Connect (switched)
+  - Read and write Health Connect: switched on, then back
+- `143.png` tablet: Settings › Cycle › Make a cycle report
+  - Make a cycle report: opened Make a cycle report
+- `144.png` tablet: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
+  - The last 3 cycles: switched on, then back
+- `145.png` tablet: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
+  - The last 6 cycles: switched (no change shown), then back
+- `146.png` tablet: Settings › Cycle › Make a cycle report › The last 12 cycles (switched)
+  - The last 12 cycles: switched on, then back
+- `147.png` tablet: Settings › Cycle › Make a cycle report › Include notes (switched)
+  - Include notes: switched on, then back
+- `148.png` tablet: Settings › Cycle › Make a cycle report › Make PDF (over the page)
+  - Make PDF: changed the page
+  - (asked whether to save the changes: left without saving)
+- `149.png` tablet: Settings › Watches and Health Connect
+  - Watches and Health Connect: opened Watches and Health Connect
+- `150.png` tablet: Settings › Watches and Health Connect › Read now (over the page)
+  - Read now: changed the page
+  - Open Health Connect: did nothing on screen
+- `151.png` tablet: Settings › Watches and Health Connect › Steps, distance and floors (switched)
+  - Steps, distance and floors: switched on, then back
+- `152.png` tablet: Settings › Watches and Health Connect › Workouts (switched)
+  - Workouts: switched on, then back
+- `153.png` tablet: Settings › Watches and Health Connect › Sleep (switched)
+  - Sleep: switched on, then back
+- `154.png` tablet: Settings › Watches and Health Connect › Weight and body fat (switched)
+  - Weight and body fat: switched on, then back
+- `155.png` tablet: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
+  - Blood oxygen and blood pressure: switched on, then back
+- `156.png` tablet: Settings › Watches and Health Connect › Water and food from other apps (switched)
+  - Water and food from other apps: switched (no change shown), then back
+- `157.png` tablet: Settings › Watches and Health Connect › Food and water (switched)
+  - Food and water: switched on, then back
+- `158.png` tablet: Settings › Watches and Health Connect › Weight (switched)
+  - Weight: switched on, then back
+- `159.png` tablet: Settings › Watches and Health Connect › Workouts you log (switched)
+  - Workouts you log: switched on, then back
+  - Steps, Watch apps, then this phone, then you: did nothing on screen
+  - Sleep, Watch apps, then this phone, then you: did nothing on screen
+  - Weight, Watch apps, then this phone, then you: did nothing on screen
+- `160.png` tablet: Settings › Watches and Health Connect › Read in the background (switched)
+  - Read in the background: switched on, then back
+  - Read further back than 30 days, Not allowed: did nothing on screen
+- `161.png` tablet: Settings › Notifications
+  - Notifications: opened Notifications
+- `162.png` tablet: Settings › Notifications › Water reminders (switched)
+  - Water reminders: switched on, then back
+- `163.png` tablet: Settings › Notifications › Bedtime reminder (switched)
+  - Bedtime reminder: switched on, then back
+- `164.png` tablet: Settings › Notifications › Fasting done (switched)
+  - Fasting done: switched on, then back
+- `165.png` tablet: Settings › Notifications › Goal reached (switched)
+  - Goal reached: switched on, then back
+- `166.png` tablet: Settings › Notifications › Watch data problem (switched)
+  - Watch data problem: switched on, then back
+- `167.png` tablet: Settings › Notifications › On the lock screen, Just “Health reminder” (over the page)
+  - On the lock screen, Just “Health reminder”: opened a dialog
+- `168.png` tablet: Settings › Notifications › Cycle reminders
+  - Cycle reminders: opened Cycle
+  - Notification settings: opened another app or Android's own screen
+  - Permissions: did nothing on screen
+- `169.png` tablet: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Today widget: opened another app or Android's own screen
+  - Add the Water widget: opened another app or Android's own screen
+  - Add the Steps widget: opened another app or Android's own screen
+- `170.png` tablet: Settings › Make it yours › Add the Quick Settings tile
+  - Add the Quick Settings tile: opened 
+  - Add the Today widget: opened another app or Android's own screen
+  - (came back to Make it yours, not )
+- `171.png` tablet: Settings › Make it yours › Widget style, Match the app (over the page)
+  - Widget style, Match the app: opened a dialog
+- `172.png` tablet: Settings › Make it yours › Theme, True black (over the page)
+  - Theme, True black: opened a dialog
+- `173.png` tablet: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `174.png` tablet: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `175.png` tablet: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `176.png` tablet: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+  - Corners, Round: did nothing on screen
+- `177.png` tablet: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `178.png` tablet: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `179.png` tablet: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `180.png` tablet: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `181.png` tablet: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `182.png` tablet: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `183.png` tablet: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `184.png` tablet: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `185.png` tablet: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `186.png` tablet: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `187.png` tablet: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `188.png` tablet: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `189.png` tablet: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `190.png` tablet: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `191.png` tablet: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `192.png` tablet: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `193.png` tablet: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+- `194.png` tablet: Settings › Language and region
+  - Language and region: opened Language and region
+- `195.png` tablet: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `196.png` tablet: Settings › Language and region › Region, As the phone: Australia (a list of 13)
+  - Region, As the phone: Australia: opened a list of 13 choices
+- `197.png` tablet: Settings › Language and region › Format
+  - Format: opened Format
+- `198.png` tablet: Settings › Format
+  - Format: opened Format
+- `199.png` tablet: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `200.png` tablet: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `201.png` tablet: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `202.png` tablet: Settings › Privacy and security › Open Food Facts (switched)
+  - Open Food Facts: switched on, then back
+- `203.png` tablet: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `204.png` tablet: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `205.png` tablet: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `206.png` tablet: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `207.png` tablet: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+  - Help: did nothing on screen
+- `208.png` tablet: Settings › About
+  - About: opened About
+  - App version, 0.22.0: did nothing on screen
+  - Core version, 0.33.0: did nothing on screen
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: did nothing on screen
