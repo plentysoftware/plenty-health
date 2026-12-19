@@ -1,9 +1,9 @@
 # screens-rust-dark: failure
 
-- commit: 88f0588b19a402375184f11b069b54983fbf3a25
+- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
-- time: 2026-12-19T07:52:12Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
+- time: 2026-12-19T10:58:54Z
 
 ## Errors
 ```
@@ -127,7 +127,7 @@ walk: dark: Settings › About › What's new
 walk: dark: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: dark: Settings › About › Privacy
 walk: dark: Settings › Plenty Software
-222 screenshots, 1 problems: out/report.md
+219 screenshots, 1 problems: out/report.md
 Every problem found (1, each printed as PROBLEM when found):
-  1. dark: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
+  1. dark: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 136.png)
 ```
