@@ -2,7 +2,7 @@
 
 ## Problems
 
-- sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 102.png)
+- sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 075.png)
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
@@ -44,324 +44,318 @@ Made-up content: tools/screens-before.sh (done).
   - Your data: opened Your data
   - Choose what to export: did nothing on screen
   - Choose what to import: opened another app or Android's own screen
-- `020.png` sideways: Settings › Your data › Transfer between devices
-  - Transfer between devices: opened Move your data
-  - Save to a folder: opened another app or Android's own screen
-  - Share: opened another app or Android's own screen
-- `021.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
-  - Send to a device nearby: opened a dialog
-  - From a file: opened another app or Android's own screen
+  - Transfer between devices: did nothing on screen
   - Bring in an Apple Health export: opened another app or Android's own screen
-  - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
+  - Bring in from OpenNutriTracker (its export .zip): did nothing on screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
   - Bring in weights (CSV): opened another app or Android's own screen
-  - Export food diary as CSV: did nothing on screen
-- `022.png` sideways: Settings › Your data › What's stored (over the page)
+  - Export food diary as CSV: opened another app or Android's own screen
+- `020.png` sideways: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `023.png` sideways: Settings › Backups
+- `021.png` sideways: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 10 minutes ago: opened another app or Android's own screen
-- `024.png` sideways: Settings › Recycle bin
+  - Back up now, 8 minutes ago: opened another app or Android's own screen
+- `022.png` sideways: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `025.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
+- `023.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `026.png` sideways: Settings › You
+- `024.png` sideways: Settings › You
   - You: opened You
-- `027.png` sideways: Settings › You › Your name, –
+- `025.png` sideways: Settings › You › Your name, –
   - Your name, –: opened About you
-- `028.png` sideways: Settings › You › Your name, – › Save (back to You)
+- `026.png` sideways: Settings › You › Your name, – › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `029.png` sideways: Settings › You › Your name, – › Female (switched)
+- `027.png` sideways: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `030.png` sideways: Settings › You › Your name, – › Male (switched)
+- `028.png` sideways: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `031.png` sideways: Settings › You › Your name, – › Intersex (switched)
+- `029.png` sideways: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `032.png` sideways: Settings › You › Your name, – › Write your own (switched)
+- `030.png` sideways: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `033.png` sideways: Settings › You › Your name, – › Skip (switched)
-  - Skip: switched on, then back
-- `034.png` sideways: Settings › You › Your name, – › Woman (switched)
+- `031.png` sideways: Settings › You › Your name, – › Skip (switched)
+  - Skip: switched (no change shown), then back
+- `032.png` sideways: Settings › You › Your name, – › Woman (switched)
   - Woman: switched on, then back
-- `035.png` sideways: Settings › You › Your name, – › Man (switched)
+- `033.png` sideways: Settings › You › Your name, – › Man (switched)
   - Man: switched on, then back
-- `036.png` sideways: Settings › You › Your name, – › Non-binary (switched)
+- `034.png` sideways: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
   - (asked whether to save the changes: left without saving)
-- `037.png` sideways: Settings › You › Birthday, –
+- `035.png` sideways: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `038.png` sideways: Settings › You › Sex, –
+- `036.png` sideways: Settings › You › Sex, –
   - Sex, –: opened About you
-- `039.png` sideways: Settings › You › Gender, –
+- `037.png` sideways: Settings › You › Gender, –
   - Gender, –: opened About you
   - Height, –: did nothing on screen
-- `040.png` sideways: Settings › You › Step length, –
+- `038.png` sideways: Settings › You › Step length, –
   - Step length, –: opened About you
   - Goals: did nothing on screen
-- `041.png` sideways: Settings › Today
+- `039.png` sideways: Settings › Today
   - Today: opened Today
-- `042.png` sideways: Settings › Today › Edit Today
+- `040.png` sideways: Settings › Today › Edit Today
   - Edit Today: opened Edit Today
-- `043.png` sideways: Settings › Today › Edit Today › Steps (switched)
+- `041.png` sideways: Settings › Today › Edit Today › Steps (switched)
   - Steps: switched on, then back
-- `044.png` sideways: Settings › Today › Edit Today › Move minutes (switched)
+- `042.png` sideways: Settings › Today › Edit Today › Move minutes (switched)
   - Move minutes: switched on, then back
-- `045.png` sideways: Settings › Today › Edit Today › Water (switched)
+- `043.png` sideways: Settings › Today › Edit Today › Water (switched)
   - Water: switched on, then back
-- `046.png` sideways: Settings › Today › Edit Today › Energy (switched)
+- `044.png` sideways: Settings › Today › Edit Today › Energy (switched)
   - Energy: switched on, then back
-- `047.png` sideways: Settings › Today › Edit Today › Sleep (switched)
+- `045.png` sideways: Settings › Today › Edit Today › Sleep (switched)
   - Sleep: switched on, then back
-- `048.png` sideways: Settings › Today › Edit Today › Active energy (switched)
+- `046.png` sideways: Settings › Today › Edit Today › Active energy (switched)
   - Active energy: switched on, then back
-- `049.png` sideways: Settings › Today › Edit Today › Large (over the page)
+- `047.png` sideways: Settings › Today › Edit Today › Large (over the page)
   - Large: changed the page
-- `050.png` sideways: Settings › Today › Edit Today › Small (over the page)
+- `048.png` sideways: Settings › Today › Edit Today › Small (over the page)
   - Small: changed the page
   - Move earlier: did nothing on screen
-- `051.png` sideways: Settings › Today › Edit Today › Move later (over the page)
+- `049.png` sideways: Settings › Today › Edit Today › Move later (over the page)
   - Move later: changed the page
-- `052.png` sideways: Settings › Today › Edit Today › Food (switched)
+- `050.png` sideways: Settings › Today › Edit Today › Food (switched)
   - Food: switched on, then back
-- `053.png` sideways: Settings › Today › Edit Today › Save (back to Today)
+- `051.png` sideways: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-- `054.png` sideways: Settings › Food
-  - Food: opened Food
-- `055.png` sideways: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
-  - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
-- `056.png` sideways: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
-  - Save: closed Meals, back to Food
-  - (opened Meals again to carry on)
-  - Split energy across meals, Evenly: did nothing on screen
-- `057.png` sideways: Settings › Food › Show amounts in grams first (switched)
-  - Show amounts in grams first: switched on, then back
-- `058.png` sideways: Settings › Food › Energy, kJ · from Format
-  - Energy, kJ · from Format: opened Format
-- `059.png` sideways: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
-  - Units, Region default: Metric: opened a dialog
-  - Temperature, Region default: Celsius (°C): did nothing on screen
-- `060.png` sideways: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (over the page)
-  - Currency, Region default: AUD: opened a dialog
-- `061.png` sideways: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
-  - Thousands marks, $1,234.00: opened a dialog
-- `062.png` sideways: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
-  - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `063.png` sideways: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (over the page)
-  - Date format, Region default: 19/12/2026: opened a dialog
-  - Time format, Region default: 12-hour: did nothing on screen
-- `064.png` sideways: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
-  - First day of the week, Region default: Monday: opened a dialog
-- `065.png` sideways: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
-  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched on, then back
-- `066.png` sideways: Settings › Food › Saturated fat (switched)
-  - Saturated fat: switched on, then back
-- `067.png` sideways: Settings › Food › Calcium (switched)
-  - Calcium: switched on, then back
-- `068.png` sideways: Settings › Food › Iron (switched)
-  - Iron: switched on, then back
-- `069.png` sideways: Settings › Food › Potassium (switched)
-  - Potassium: switched on, then back
-- `070.png` sideways: Settings › Food › Magnesium (switched)
-  - Magnesium: switched on, then back
-- `071.png` sideways: Settings › Food › Vitamin D (switched)
-  - Vitamin D: switched on, then back
-- `072.png` sideways: Settings › Food › Vitamin B12 (switched)
-  - Vitamin B12: switched on, then back
-- `073.png` sideways: Settings › Food › Caffeine (switched)
-  - Caffeine: switched (no change shown), then back
-- `074.png` sideways: Settings › Food › Fasting (switched)
-  - Fasting: switched on, then back
-  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
-- `075.png` sideways: Settings › Food › Not for me (over the page)
-  - Not for me: changed the page
-- `076.png` sideways: Settings › Food › Plan, 16:8 (over the page)
-  - Plan, 16:8: opened a dialog
-- `077.png` sideways: Settings › Food › Australian food list, Built in (over the page)
-  - Australian food list, Built in: changed the page
-- `078.png` sideways: Settings › Food › Open Food Facts (switched)
-  - Open Food Facts: switched (no change shown), then back
-- `079.png` sideways: Settings › Water
+  - Food: did nothing on screen
+- `052.png` sideways: Settings › Water
   - Water: opened Water
-- `080.png` sideways: Settings › Water › Your drinks
+- `053.png` sideways: Settings › Water › Your drinks
   - Your drinks: opened Edit drinks
-- `081.png` sideways: Settings › Water › Your drinks › Glass, 250 mL
+- `054.png` sideways: Settings › Water › Your drinks › Glass, 250 mL
   - Glass, 250 mL: opened Drink
-- `082.png` sideways: Settings › Water › Your drinks › Bottle, 600 mL
+- `055.png` sideways: Settings › Water › Your drinks › Bottle, 600 mL
   - Bottle, 600 mL: opened Drink
-- `083.png` sideways: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
+- `056.png` sideways: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
   - Coffee, 200 mL. 80 mg: opened Drink
-- `084.png` sideways: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
+- `057.png` sideways: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
   - Tea, 350 mL. 45 mg: opened Drink
-- `085.png` sideways: Settings › Water › Your drinks › Add
+- `058.png` sideways: Settings › Water › Your drinks › Add
   - Add: opened Drink
-- `086.png` sideways: Settings › Water › Reminders (switched)
+- `059.png` sideways: Settings › Water › Reminders (switched)
   - Reminders: switched (no change shown), then back
-- `087.png` sideways: Settings › Water › Every, 2 h (over the page)
+- `060.png` sideways: Settings › Water › Every, 2 h (over the page)
   - Every, 2 h: opened a dialog
-- `088.png` sideways: Settings › Water › From, 8:00 am (over the page)
+- `061.png` sideways: Settings › Water › From, 8:00 am (over the page)
   - From, 8:00 am: opened a dialog
-- `089.png` sideways: Settings › Water › Until, 8:00 pm (over the page)
+- `062.png` sideways: Settings › Water › Until, 8:00 pm (over the page)
   - Until, 8:00 pm: opened a dialog
-- `090.png` sideways: Settings › Water › Not while asleep (switched)
+- `063.png` sideways: Settings › Water › Not while asleep (switched)
   - Not while asleep: switched on, then back
-- `091.png` sideways: Settings › Water › Stop once I reach my goal (switched)
-  - Stop once I reach my goal: switched (no change shown), then back
-- `092.png` sideways: Settings › Move and workouts
+- `064.png` sideways: Settings › Water › Stop once I reach my goal (switched)
+  - Stop once I reach my goal: switched on, then back
+- `065.png` sideways: Settings › Move and workouts
   - Move and workouts: opened Move and workouts
-- `093.png` sideways: Settings › Move and workouts › Count steps on this phone (switched)
+- `066.png` sideways: Settings › Move and workouts › Count steps on this phone (switched)
   - Count steps on this phone: switched on, then back
   - Move minutes count: did nothing on screen
-- `094.png` sideways: Settings › Move and workouts › Goal reached notification (switched)
+- `067.png` sideways: Settings › Move and workouts › Goal reached notification (switched)
   - Goal reached notification: switched on, then back
-- `095.png` sideways: Settings › Sleep
+- `068.png` sideways: Settings › Sleep
   - Sleep: opened Sleep
-- `096.png` sideways: Settings › Sleep › Sleep, 8 h
+- `069.png` sideways: Settings › Sleep › Sleep, 8 h
   - Sleep, 8 h: opened Sleep goal
-- `097.png` sideways: Settings › Sleep › Sleep, 8 h › Save (back to Sleep)
+- `070.png` sideways: Settings › Sleep › Sleep, 8 h › Save (back to Sleep)
   - Save: closed Sleep goal, back to Sleep
   - (opened Sleep goal again to carry on)
-- `098.png` sideways: Settings › Sleep › Naps count towards sleep (switched)
+- `071.png` sideways: Settings › Sleep › Naps count towards sleep (switched)
   - Naps count towards sleep: switched on, then back
-- `099.png` sideways: Settings › Sleep › Show sleep stages (switched)
+- `072.png` sideways: Settings › Sleep › Show sleep stages (switched)
   - Show sleep stages: switched on, then back
-- `100.png` sideways: Settings › Sleep › Bedtime reminder (switched)
+- `073.png` sideways: Settings › Sleep › Bedtime reminder (switched)
   - Bedtime reminder: switched on, then back
-- `101.png` sideways: Settings › Sleep › Time, 10:15 pm (over the page)
+- `074.png` sideways: Settings › Sleep › Time, 10:15 pm (over the page)
   - Time, 10:15 pm: opened a dialog
   - (came back to another app, not Sleep)
-  - PROBLEM: sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 102.png)
+  - PROBLEM: sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 075.png)
   - (brought the app back to Sleep, Time, 10:15 pm skipped: carrying on)
-- `103.png` sideways: Settings › Sleep › Remind me on, Every night (over the page)
+- `076.png` sideways: Settings › Sleep › Remind me on, Every night (over the page)
   - Remind me on, Every night: opened a dialog
   - Where sleep comes from, Watch apps, then this phone, then you: did nothing on screen
-  - Cycle: did nothing on screen
-- `104.png` sideways: Settings › Watches and Health Connect
+- `077.png` sideways: Settings › Cycle
+  - Cycle: opened Cycle
+- `078.png` sideways: Settings › Cycle › Track my cycle (switched)
+  - Track my cycle: switched on, then back
+- `079.png` sideways: Settings › Cycle › Cancel (over the page)
+  - Cancel: changed the page
+- `080.png` sideways: Settings › Cycle › What it's for, Know when my period's due (over the page)
+  - What it's for, Know when my period's due: opened a dialog
+- `081.png` sideways: Settings › Cycle › Show fertile days (switched)
+  - Show fertile days: switched on, then back
+- `082.png` sideways: Settings › Cycle › Usual period length, 5 days (over the page)
+  - Usual period length, 5 days: opened a dialog
+  - Usual cycle length, 28 days: did nothing on screen
+- `083.png` sideways: Settings › Cycle › Pause estimates, Off (over the page)
+  - Pause estimates, Off: opened a dialog
+- `084.png` sideways: Settings › Cycle › Log sex (switched)
+  - Log sex: switched on, then back
+- `085.png` sideways: Settings › Cycle › Period's due, 2 days before (over the page)
+  - Period's due, 2 days before: opened a dialog
+- `086.png` sideways: Settings › Cycle › Pill reminder, Off (over the page)
+  - Pill reminder, Off: opened a dialog
+  - Log your cycle, Off: did nothing on screen
+- `087.png` sideways: Settings › Cycle › Keep cycle data on this phone only (switched)
+  - Keep cycle data on this phone only: switched on, then back
+- `088.png` sideways: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
+  - Lock Cycle with fingerprint or PIN: switched on, then back
+- `089.png` sideways: Settings › Cycle › Show on Today (switched)
+  - Show on Today: switched on, then back
+- `090.png` sideways: Settings › Cycle › Read and write Health Connect (switched)
+  - Read and write Health Connect: switched on, then back
+  - Make a cycle report: did nothing on screen
+- `091.png` sideways: Settings › Watches and Health Connect
   - Watches and Health Connect: opened Watches and Health Connect
-- `105.png` sideways: Settings › Watches and Health Connect › Read now (over the page)
+- `092.png` sideways: Settings › Watches and Health Connect › Read now (over the page)
   - Read now: changed the page
   - Open Health Connect: did nothing on screen
-- `106.png` sideways: Settings › Watches and Health Connect › Steps, distance and floors (switched)
+- `093.png` sideways: Settings › Watches and Health Connect › Steps, distance and floors (switched)
   - Steps, distance and floors: switched on, then back
-- `107.png` sideways: Settings › Watches and Health Connect › Workouts (switched)
+- `094.png` sideways: Settings › Watches and Health Connect › Workouts (switched)
   - Workouts: switched on, then back
-- `108.png` sideways: Settings › Watches and Health Connect › Sleep (switched)
+- `095.png` sideways: Settings › Watches and Health Connect › Sleep (switched)
   - Sleep: switched on, then back
-- `109.png` sideways: Settings › Watches and Health Connect › Weight and body fat (switched)
+- `096.png` sideways: Settings › Watches and Health Connect › Weight and body fat (switched)
   - Weight and body fat: switched on, then back
-- `110.png` sideways: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
+- `097.png` sideways: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
   - Blood oxygen and blood pressure: switched on, then back
-- `111.png` sideways: Settings › Watches and Health Connect › Water and food from other apps (switched)
+- `098.png` sideways: Settings › Watches and Health Connect › Water and food from other apps (switched)
   - Water and food from other apps: switched on, then back
-- `112.png` sideways: Settings › Watches and Health Connect › Food and water (switched)
+- `099.png` sideways: Settings › Watches and Health Connect › Food and water (switched)
   - Food and water: switched on, then back
-- `113.png` sideways: Settings › Watches and Health Connect › Weight (switched)
+- `100.png` sideways: Settings › Watches and Health Connect › Weight (switched)
   - Weight: switched on, then back
-- `114.png` sideways: Settings › Watches and Health Connect › Workouts you log (switched)
+- `101.png` sideways: Settings › Watches and Health Connect › Workouts you log (switched)
   - Workouts you log: switched on, then back
   - Steps, Watch apps, then this phone, then you: did nothing on screen
   - Sleep, Watch apps, then this phone, then you: did nothing on screen
   - Weight, Watch apps, then this phone, then you: did nothing on screen
-- `115.png` sideways: Settings › Watches and Health Connect › Read in the background (switched)
+- `102.png` sideways: Settings › Watches and Health Connect › Read in the background (switched)
   - Read in the background: switched on, then back
   - Read further back than 30 days, Not allowed: did nothing on screen
-  - Notifications: did nothing on screen
-- `116.png` sideways: Settings › Permissions
+- `103.png` sideways: Settings › Notifications
+  - Notifications: opened Notifications
+- `104.png` sideways: Settings › Notifications › Water reminders (switched)
+  - Water reminders: switched on, then back
+- `105.png` sideways: Settings › Notifications › Bedtime reminder (switched)
+  - Bedtime reminder: switched on, then back
+- `106.png` sideways: Settings › Notifications › Fasting done (switched)
+  - Fasting done: switched on, then back
+- `107.png` sideways: Settings › Notifications › Goal reached (switched)
+  - Goal reached: switched on, then back
+- `108.png` sideways: Settings › Notifications › Watch data problem (switched)
+  - Watch data problem: switched on, then back
+- `109.png` sideways: Settings › Notifications › On the lock screen, Just “Health reminder” (over the page)
+  - On the lock screen, Just “Health reminder”: opened a dialog
+- `110.png` sideways: Settings › Notifications › Cycle reminders
+  - Cycle reminders: opened Cycle
+  - Notification settings: opened another app or Android's own screen
+- `111.png` sideways: Settings › Permissions
   - Permissions: opened Permissions
   - Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log: did nothing on screen
   - Read further back than 30 days, Not allowed. Shows your watch's older days in Trends: did nothing on screen
   - Physical activity, Not allowed. Counts steps on this phone when no watch does: opened another app or Android's own screen
-  - Camera, Not allowed. Scans barcodes on food: opened another app or Android's own screen
+  - Camera, Not allowed. Scans barcodes on food: did nothing on screen
   - Notifications, Allowed. Reminders and a fast's end, when you turn them on: opened another app or Android's own screen
   - Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time: opened another app or Android's own screen
   - App permissions: opened another app or Android's own screen
-- `117.png` sideways: Settings › Make it yours
+- `112.png` sideways: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Add the Today widget: opened another app or Android's own screen
   - Add the Water widget: did nothing on screen
   - Add the Steps widget: opened another app or Android's own screen
-- `118.png` sideways: Settings › Make it yours › Add the Quick Settings tile
+- `113.png` sideways: Settings › Make it yours › Add the Quick Settings tile
   - Add the Quick Settings tile: opened 
-- `119.png` sideways: Settings › Make it yours › Widget style, Match the app (over the page)
+- `114.png` sideways: Settings › Make it yours › Widget style, Match the app (over the page)
   - Widget style, Match the app: opened a dialog
-- `120.png` sideways: Settings › Make it yours › Theme, True black (over the page)
+- `115.png` sideways: Settings › Make it yours › Theme, True black (over the page)
   - Theme, True black: opened a dialog
-- `121.png` sideways: Settings › Make it yours › App colour (a list of 10)
+- `116.png` sideways: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `122.png` sideways: Settings › Make it yours › Accent (a list of 10)
+- `117.png` sideways: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `123.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
+- `118.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched on, then back
-- `124.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
+- `119.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `125.png` sideways: Settings › Make it yours › Corners, Round (over the page)
+- `120.png` sideways: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `126.png` sideways: Settings › Make it yours › Spacing, Normal (over the page)
+- `121.png` sideways: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
-- `127.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `122.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
-- `128.png` sideways: Settings › Accessibility
+- `123.png` sideways: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `129.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
+- `124.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `130.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `125.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched (no change shown), then back
-- `131.png` sideways: Settings › Accessibility › Bold text (switched)
+- `126.png` sideways: Settings › Accessibility › Bold text (switched)
   - Bold text: switched (no change shown), then back
-- `132.png` sideways: Settings › Accessibility › High contrast (switched)
+- `127.png` sideways: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `133.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `128.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `134.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
+- `129.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `135.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
+- `130.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `136.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `131.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `137.png` sideways: Settings › Accessibility › Bigger buttons (switched)
+- `132.png` sideways: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `138.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `133.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `139.png` sideways: Settings › Accessibility › No swiping (switched)
+- `134.png` sideways: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `140.png` sideways: Settings › Accessibility › Less motion (switched)
+- `135.png` sideways: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `141.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `136.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `142.png` sideways: Settings › Accessibility › Messages stay longer (switched)
+- `137.png` sideways: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `143.png` sideways: Settings › Language and region
-  - Language and region: opened Language and region
-- `144.png` sideways: Settings › Language and region › Language, English (over the page)
-  - Language, English: opened a dialog
-- `145.png` sideways: Settings › Language and region › Region, As the phone: Australia (over the page)
-  - Region, As the phone: Australia: opened a dialog
-- `146.png` sideways: Settings › Language and region › Format
+  - Language and region: did nothing on screen
+- `138.png` sideways: Settings › Format
   - Format: opened Format
-- `147.png` sideways: Settings › Format
-  - Format: opened Format
-- `148.png` sideways: Settings › Privacy and security
+- `139.png` sideways: Settings › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+  - Temperature, Region default: Celsius (°C): did nothing on screen
+- `140.png` sideways: Settings › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `141.png` sideways: Settings › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `142.png` sideways: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `143.png` sideways: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
+- `144.png` sideways: Settings › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `145.png` sideways: Settings › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `146.png` sideways: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `149.png` sideways: Settings › Privacy and security › App lock, Off (a list of 12)
+- `147.png` sideways: Settings › Privacy and security › App lock, Off (a list of 12)
   - App lock, Off: opened a list of 12 choices
-- `150.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
+- `148.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `151.png` sideways: Settings › Privacy and security › Open Food Facts (switched)
+- `149.png` sideways: Settings › Privacy and security › Open Food Facts (switched)
   - Open Food Facts: switched on, then back
-- `152.png` sideways: Settings › Privacy and security › Offline mode (switched)
+- `150.png` sideways: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
   - Use a proxy or Tor, Off: did nothing on screen
-- `153.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
+- `151.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `154.png` sideways: Settings › Privacy and security › Share privately (switched)
+- `152.png` sideways: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
-- `155.png` sideways: Settings › Privacy and security › Plain file names (switched)
+- `153.png` sideways: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
   - Help: did nothing on screen
-- `156.png` sideways: Settings › About
+- `154.png` sideways: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
