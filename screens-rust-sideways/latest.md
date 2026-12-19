@@ -1,39 +1,48 @@
-# screens-rust-sideways: success
+# screens-rust-sideways: failure
 
-- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
+- commit: 49048c964899b0703589c7c24c8dfea248edd85a
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
-- time: 2026-12-19T10:37:30Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50488619689
+- time: 2026-12-19T13:47:39Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: sideways: Settings › Today › Edit Today › Move later
+walk: sideways: Settings › Today › Edit Today › Food
+walk: sideways: Settings › Today › Edit Today › Save
+walk: sideways: Settings › Food
+walk: sideways: Settings › Water
+walk: sideways: Settings › Water › Your drinks
+walk: sideways: Settings › Water › Your drinks › Glass, 250 mL
+walk: sideways: Settings › Water › Your drinks › Bottle, 600 mL
+walk: sideways: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
+walk: sideways: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
+walk: sideways: Settings › Water › Your drinks › Add
+walk: sideways: Settings › Water › Reminders
+walk: sideways: Settings › Water › Every, 2 h
+walk: sideways: Settings › Water › From, 8:00 am
+walk: sideways: Settings › Water › Until, 8:00 pm
+walk: sideways: Settings › Water › Not while asleep
+walk: sideways: Settings › Water › Stop once I reach my goal
+walk: sideways: Settings › Move and workouts
+walk: sideways: Settings › Move and workouts › Count steps on this phone
+walk: sideways: Settings › Move and workouts › Move minutes count
+walk: sideways: Settings › Move and workouts › Goal reached notification
+walk: sideways: Settings › Sleep
+walk: sideways: Settings › Sleep › Sleep, 8 h
+walk: sideways: Settings › Sleep › Sleep, 8 h › Save
+walk: sideways: Settings › Sleep › Naps count towards sleep
+walk: sideways: Settings › Sleep › Show sleep stages
 walk: sideways: Settings › Sleep › Bedtime reminder
 walk: sideways: Settings › Sleep › Time, 10:15 pm
-walk: sideways: Settings › Sleep › Time, 10:15 pm › Cancel
-walk: sideways: Settings › Sleep › Time, 10:15 pm › OK
-walk: sideways: Settings › Sleep › Time, 10:15 pm › Save
+PROBLEM: sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 077.png)
+RECOVERED: sideways: back on Settings › Sleep, Time, 10:15 pm skipped, carrying on
 walk: sideways: Settings › Sleep › Remind me on, Every night
 walk: sideways: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: sideways: Settings › Cycle
-walk: sideways: Settings › Cycle › Track my cycle
-walk: sideways: Settings › Cycle › Cancel
-walk: sideways: Settings › Cycle › What it's for, Know when my period's due
-walk: sideways: Settings › Cycle › Show fertile days
-walk: sideways: Settings › Cycle › Usual period length, 5 days
-walk: sideways: Settings › Cycle › Usual cycle length, 28 days
-walk: sideways: Settings › Cycle › Pause estimates, Off
-walk: sideways: Settings › Cycle › Log sex
-walk: sideways: Settings › Cycle › Period's due, 2 days before
-walk: sideways: Settings › Cycle › Pill reminder, Off
-walk: sideways: Settings › Cycle › Log your cycle, Off
-walk: sideways: Settings › Cycle › Keep cycle data on this phone only
-walk: sideways: Settings › Cycle › Lock Cycle with fingerprint or PIN
-walk: sideways: Settings › Cycle › Show on Today
-walk: sideways: Settings › Cycle › Read and write Health Connect
-walk: sideways: Settings › Cycle › Make a cycle report
 walk: sideways: Settings › Watches and Health Connect
 walk: sideways: Settings › Watches and Health Connect › Read now
 walk: sideways: Settings › Watches and Health Connect › Open Health Connect
@@ -52,14 +61,6 @@ walk: sideways: Settings › Watches and Health Connect › Weight, Watch apps, 
 walk: sideways: Settings › Watches and Health Connect › Read in the background
 walk: sideways: Settings › Watches and Health Connect › Read further back than 30 days, Not allowed
 walk: sideways: Settings › Notifications
-walk: sideways: Settings › Notifications › Water reminders
-walk: sideways: Settings › Notifications › Bedtime reminder
-walk: sideways: Settings › Notifications › Fasting done
-walk: sideways: Settings › Notifications › Goal reached
-walk: sideways: Settings › Notifications › Watch data problem
-walk: sideways: Settings › Notifications › On the lock screen, Just “Health reminder”
-walk: sideways: Settings › Notifications › Cycle reminders
-walk: sideways: Settings › Notifications › Notification settings
 walk: sideways: Settings › Permissions
 walk: sideways: Settings › Permissions › Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log
 walk: sideways: Settings › Permissions › Read further back than 30 days, Not allowed. Shows your watch's older days in Trends
@@ -99,18 +100,15 @@ walk: sideways: Settings › Accessibility › Messages stay longer. Short messa
 walk: sideways: Settings › Accessibility › Messages stay longer
 walk: sideways: Settings › Accessibility › Phone's accessibility settings
 walk: sideways: Settings › Language and region
-walk: sideways: Settings › Language and region › Language, English
-walk: sideways: Settings › Language and region › Region, As the phone: Australia
-walk: sideways: Settings › Language and region › Format
-walk: sideways: Settings › Language and region › Format › Units, Region default: Metric
-walk: sideways: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
-walk: sideways: Settings › Language and region › Format › Currency, Region default: AUD
-walk: sideways: Settings › Language and region › Format › Thousands marks, $1,234.00
-walk: sideways: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: sideways: Settings › Language and region › Format › Date format, Region default: 19/12/2026
-walk: sideways: Settings › Language and region › Format › Time format, Region default: 12-hour
-walk: sideways: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Format
+walk: sideways: Settings › Format › Units, Region default: Metric
+walk: sideways: Settings › Format › Temperature, Region default: Celsius (°C)
+walk: sideways: Settings › Format › Currency, Region default: AUD
+walk: sideways: Settings › Format › Thousands marks, $1,234.00
+walk: sideways: Settings › Format › Energy, Region default: Kilojoules (kJ)
+walk: sideways: Settings › Format › Date format, Region default: 19/12/2026
+walk: sideways: Settings › Format › Time format, Region default: 12-hour
+walk: sideways: Settings › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Privacy and security
 walk: sideways: Settings › Privacy and security › App lock, Off
 walk: sideways: Settings › Privacy and security › Hide from screenshots
@@ -129,5 +127,7 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-156 screenshots, 0 problems: out/report.md
+132 screenshots, 1 problems: out/report.md
+Every problem found (1, each printed as PROBLEM when found):
+  1. sideways: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 077.png)
 ```
