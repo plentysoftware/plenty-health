@@ -1,9 +1,9 @@
 # screens-rust-tablet: success
 
-- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
+- commit: 49048c964899b0703589c7c24c8dfea248edd85a
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
-- time: 2026-12-19T10:51:16Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50488619689
+- time: 2026-12-19T14:13:00Z
 
 ## Errors
 ```
@@ -129,5 +129,5 @@ walk: tablet: Settings › About › What's new
 walk: tablet: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: tablet: Settings › About › Privacy
 walk: tablet: Settings › Plenty Software
-223 screenshots, 0 problems: out/report.md
+216 screenshots, 0 problems: out/report.md
 ```
