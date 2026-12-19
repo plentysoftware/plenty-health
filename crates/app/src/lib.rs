@@ -2451,7 +2451,11 @@ pub fn run(win: &HealthWindow, phone: Rc<dyn AppPhone>) {
             opened(win, &mut s, phone.as_ref(), &place);
         }
         // opened with a plentyconnect://join link (the server's QR code): Join asked first
-        if let Some(link) = phone.join_link_opened() {
+        // (not once joined: the same opening is read again if Android starts the screen afresh)
+        if let Some(link) = phone
+            .join_link_opened()
+            .filter(|_| joined(phone.as_ref()).is_none())
+        {
             join_link_asked(win, &mut s, &link);
         }
         if s.k.state.welcomed && phone.hc_status() == HcStatus::Ready {

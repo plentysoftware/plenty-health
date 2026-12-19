@@ -574,6 +574,7 @@
     "hl_lock_everything": "Everything",
     "hl_lock_words": "Just “Health reminder”",
     "hl_lock_nothing": "Nothing on the lock screen",
+    "hl_goal_title": "%1$s goal",
     "hl_your_drinks_set": "Your drinks"
   }
 }
