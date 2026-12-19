@@ -1157,6 +1157,11 @@ fn save_form(win: &HealthWindow, st: &mut Ui, phone: &dyn AppPhone) {
                     return;
                 }
             }
+            // a setting's own form (a goal, the bedtime reminder's time): its row shows the new value, so no
+            // "Saved" over the page's lower rows (it covered the row the screens walk tapped next)
+            if back == "settings" && (id.starts_with("num:") || id.starts_with("clock:")) {
+                return;
+            }
             match made {
                 Some(nid) => saved(win, st, nid, &w("hl_saved")),
                 None => say(win, &w("hl_saved"), false),
