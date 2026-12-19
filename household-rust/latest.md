@@ -1,49 +1,15 @@
 # household-rust: failure
 
-- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
+- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484154
-- time: 2026-12-19T02:32:07Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355280
+- time: 2026-12-19T05:37:27Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: normal: Settings › Cycle
-walk: normal: Settings › Cycle › Track my cycle
-walk: normal: Settings › Cycle › Cancel
-walk: normal: Settings › Cycle › What it's for, Know when my period's due
-walk: normal: Settings › Cycle › Show fertile days
-walk: normal: Settings › Cycle › Usual period length, 5 days
-walk: normal: Settings › Cycle › Usual cycle length, 28 days
-walk: normal: Settings › Cycle › Pause estimates, Off
-walk: normal: Settings › Cycle › Log sex
-walk: normal: Settings › Cycle › Period's due, 2 days before
-walk: normal: Settings › Cycle › Pill reminder, Off
-walk: normal: Settings › Cycle › Log your cycle, Off
-walk: normal: Settings › Cycle › Keep cycle data on this phone only
-walk: normal: Settings › Cycle › Lock Cycle with fingerprint or PIN
-walk: normal: Settings › Cycle › Show on Today
-walk: normal: Settings › Cycle › Read and write Health Connect
-walk: normal: Settings › Cycle › Make a cycle report
-walk: normal: Settings › Cycle › Make a cycle report › The last 3 cycles
-walk: normal: Settings › Cycle › Make a cycle report › The last 6 cycles
-walk: normal: Settings › Cycle › Make a cycle report › Include notes
-walk: normal: Settings › Cycle › Make a cycle report › Make PDF
-walk: normal: Settings › Watches and Health Connect
-walk: normal: Settings › Watches and Health Connect › Read now
-walk: normal: Settings › Watches and Health Connect › Open Health Connect
-walk: normal: Settings › Watches and Health Connect › Steps, distance and floors
-walk: normal: Settings › Watches and Health Connect › Workouts
-walk: normal: Settings › Watches and Health Connect › Sleep
-walk: normal: Settings › Watches and Health Connect › Weight and body fat
-walk: normal: Settings › Watches and Health Connect › Blood oxygen and blood pressure
-walk: normal: Settings › Watches and Health Connect › Water and food from other apps
-walk: normal: Settings › Watches and Health Connect › Food and water
-walk: normal: Settings › Watches and Health Connect › Weight
-walk: normal: Settings › Watches and Health Connect › Workouts you log
-walk: normal: Settings › Watches and Health Connect › Steps, Watch apps, then this phone, then you
 walk: normal: Settings › Watches and Health Connect › Sleep, Watch apps, then this phone, then you
 walk: normal: Settings › Watches and Health Connect › Weight, Watch apps, then this phone, then you
 walk: normal: Settings › Watches and Health Connect › Read in the background
@@ -99,6 +65,14 @@ walk: normal: Settings › Language and region
 walk: normal: Settings › Language and region › Language, English
 walk: normal: Settings › Language and region › Region, As the phone: Australia
 walk: normal: Settings › Language and region › Format
+walk: normal: Settings › Language and region › Format › Units, Region default: Metric
+walk: normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
+walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Format
 walk: normal: Settings › Privacy and security
 walk: normal: Settings › Privacy and security › App lock, Off
@@ -127,7 +101,33 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-207 screenshots, 1 problems: out-reinstall/report.md
-Every problem found (1, each printed as PROBLEM when found):
-  1. normal: the join link didn't show a Join button (picture 001.png)
+217 screenshots, 27 problems: out-reinstall/report.md
+Every problem found (27, each printed as PROBLEM when found):
+  1. normal: Plenty Connect: a button with no words at (12, 603, 308, 640) (a screen reader can't name it) (picture 014.png)
+  2. normal: Plenty Connect: a button with no words at (240, 611, 296, 640) (a screen reader can't name it) (picture 015.png)
+  3. normal: Plenty Connect: a button with no words at (12, 355, 308, 419) (a screen reader can't name it) (picture 016.png)
+  4. normal: Plenty Connect: a button with no words at (240, 363, 296, 411) (a screen reader can't name it) (picture 017.png)
+  5. normal: Plenty Connect: a button with no words at (12, 419, 308, 483) (a screen reader can't name it) (picture 018.png)
+  6. normal: Plenty Connect: a button with no words at (240, 427, 296, 475) (a screen reader can't name it) (picture 019.png)
+  7. normal: Plenty Connect: a button with no words at (12, 483, 308, 547) (a screen reader can't name it) (picture 020.png)
+  8. normal: Plenty Connect: a button with no words at (240, 491, 296, 539) (a screen reader can't name it) (picture 021.png)
+  9. normal: Plenty Connect: a button with no words at (12, 547, 308, 611) (a screen reader can't name it) (picture 022.png)
+  10. normal: Plenty Connect: a button with no words at (240, 555, 296, 603) (a screen reader can't name it) (picture 023.png)
+  11. normal: Plenty Connect: a button with no words at (12, 109, 308, 173) (a screen reader can't name it) (picture 024.png)
+  12. normal: Plenty Connect: a button with no words at (240, 117, 296, 165) (a screen reader can't name it) (picture 025.png)
+  13. normal: Plenty Connect: a button with no words at (12, 173, 308, 237) (a screen reader can't name it) (picture 026.png)
+  14. normal: Plenty Connect: a button with no words at (240, 181, 296, 229) (a screen reader can't name it) (picture 027.png)
+  15. normal: Plenty Connect: a button with no words at (12, 237, 308, 301) (a screen reader can't name it) (picture 028.png)
+  16. normal: Plenty Connect: a button with no words at (240, 245, 296, 293) (a screen reader can't name it) (picture 029.png)
+  17. normal: Plenty Connect: a button with no words at (12, 301, 308, 365) (a screen reader can't name it) (picture 030.png)
+  18. normal: Plenty Connect: a button with no words at (240, 309, 296, 357) (a screen reader can't name it) (picture 031.png)
+  19. normal: Plenty Connect: a button with no words at (12, 613, 308, 640) (a screen reader can't name it) (picture 032.png)
+  20. normal: Plenty Connect: a button with no words at (12, 358, 308, 422) (a screen reader can't name it) (picture 033.png)
+  21. normal: Plenty Connect: a button with no words at (240, 366, 296, 414) (a screen reader can't name it) (picture 034.png)
+  22. normal: Plenty Connect: a button with no words at (12, 422, 308, 486) (a screen reader can't name it) (picture 035.png)
+  23. normal: Plenty Connect: a button with no words at (240, 430, 296, 478) (a screen reader can't name it) (picture 036.png)
+  24. normal: Plenty Connect: a button with no words at (12, 486, 308, 550) (a screen reader can't name it) (picture 037.png)
+  25. normal: Plenty Connect: a button with no words at (240, 494, 296, 542) (a screen reader can't name it) (picture 038.png)
+  26. normal: Plenty Connect: a button with no words at (12, 550, 308, 614) (a screen reader can't name it) (picture 039.png)
+  27. normal: Plenty Connect: a button with no words at (240, 558, 296, 606) (a screen reader can't name it) (picture 040.png)
 ```

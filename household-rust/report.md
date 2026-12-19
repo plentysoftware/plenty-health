@@ -2,55 +2,140 @@
 
 ## Problems
 
-- normal: the join link didn't show a Join button (picture 001.png)
+- normal: Plenty Connect: a button with no words at (12, 613, 308, 640) (a screen reader can't name it) (picture 014.png)
+- normal: Plenty Connect: a button with no words at (12, 369, 308, 433) (a screen reader can't name it) (picture 015.png)
+- normal: Plenty Connect: a button with no words at (240, 377, 296, 425) (a screen reader can't name it) (picture 016.png)
+- normal: Plenty Connect: a button with no words at (12, 433, 308, 497) (a screen reader can't name it) (picture 017.png)
+- normal: Plenty Connect: a button with no words at (240, 441, 296, 489) (a screen reader can't name it) (picture 018.png)
+- normal: Plenty Connect: a button with no words at (12, 497, 308, 561) (a screen reader can't name it) (picture 019.png)
+- normal: Plenty Connect: a button with no words at (240, 505, 296, 553) (a screen reader can't name it) (picture 020.png)
+- normal: Plenty Connect: a button with no words at (12, 561, 308, 625) (a screen reader can't name it) (picture 021.png)
+- normal: Plenty Connect: a button with no words at (240, 569, 296, 617) (a screen reader can't name it) (picture 022.png)
+- normal: Plenty Connect: a button with no words at (12, 117, 308, 181) (a screen reader can't name it) (picture 023.png)
+- normal: Plenty Connect: a button with no words at (240, 125, 296, 173) (a screen reader can't name it) (picture 024.png)
+- normal: Plenty Connect: a button with no words at (12, 181, 308, 245) (a screen reader can't name it) (picture 025.png)
+- normal: Plenty Connect: a button with no words at (240, 189, 296, 237) (a screen reader can't name it) (picture 026.png)
+- normal: Plenty Connect: a button with no words at (12, 245, 308, 309) (a screen reader can't name it) (picture 027.png)
+- normal: Plenty Connect: a button with no words at (240, 253, 296, 301) (a screen reader can't name it) (picture 028.png)
+- normal: Plenty Connect: a button with no words at (12, 309, 308, 373) (a screen reader can't name it) (picture 029.png)
+- normal: Plenty Connect: a button with no words at (240, 317, 296, 365) (a screen reader can't name it) (picture 030.png)
+- normal: Plenty Connect: a button with no words at (12, 612, 308, 640) (a screen reader can't name it) (picture 031.png)
+- normal: Plenty Connect: a button with no words at (12, 357, 308, 421) (a screen reader can't name it) (picture 032.png)
+- normal: Plenty Connect: a button with no words at (240, 365, 296, 413) (a screen reader can't name it) (picture 033.png)
+- normal: Plenty Connect: a button with no words at (12, 421, 308, 485) (a screen reader can't name it) (picture 034.png)
+- normal: Plenty Connect: a button with no words at (240, 429, 296, 477) (a screen reader can't name it) (picture 035.png)
+- normal: Plenty Connect: a button with no words at (12, 485, 308, 549) (a screen reader can't name it) (picture 036.png)
+- normal: Plenty Connect: a button with no words at (240, 493, 296, 541) (a screen reader can't name it) (picture 037.png)
+- normal: Plenty Connect: a button with no words at (12, 549, 308, 613) (a screen reader can't name it) (picture 038.png)
+- normal: Plenty Connect: a button with no words at (240, 557, 296, 605) (a screen reader can't name it) (picture 039.png)
+- normal: Plenty Connect: a button with no words at (12, 111, 308, 175) (a screen reader can't name it) (picture 040.png)
+- normal: Plenty Connect: a button with no words at (240, 119, 296, 167) (a screen reader can't name it) (picture 041.png)
+- normal: Plenty Connect: a button with no words at (12, 175, 308, 239) (a screen reader can't name it) (picture 042.png)
+- normal: Plenty Connect: a button with no words at (240, 183, 296, 231) (a screen reader can't name it) (picture 043.png)
+- normal: Plenty Connect: a button with no words at (12, 239, 308, 303) (a screen reader can't name it) (picture 044.png)
+- normal: Plenty Connect: a button with no words at (240, 247, 296, 295) (a screen reader can't name it) (picture 045.png)
+- normal: Plenty Connect: a button with no words at (12, 303, 308, 367) (a screen reader can't name it) (picture 046.png)
+- normal: Plenty Connect: a button with no words at (240, 311, 296, 359) (a screen reader can't name it) (picture 047.png)
+- normal: Plenty Connect: a button with no words at (12, 109, 308, 173) (a screen reader can't name it) (picture 048.png)
+- normal: Plenty Connect: a button with no words at (240, 117, 296, 165) (a screen reader can't name it) (picture 049.png)
+- normal: Plenty Connect: a button with no words at (12, 173, 308, 237) (a screen reader can't name it) (picture 050.png)
+- normal: Plenty Connect: a button with no words at (240, 181, 296, 229) (a screen reader can't name it) (picture 051.png)
+- normal: Plenty Connect: a button with no words at (12, 237, 308, 301) (a screen reader can't name it) (picture 052.png)
+- normal: Plenty Connect: a button with no words at (240, 245, 296, 293) (a screen reader can't name it) (picture 053.png)
+- normal: Plenty Connect: a button with no words at (12, 301, 308, 365) (a screen reader can't name it) (picture 054.png)
+- normal: Plenty Connect: a button with no words at (240, 309, 296, 357) (a screen reader can't name it) (picture 055.png)
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
 
 ## normal
 
-  - PROBLEM: normal: the join link didn't show a Join button (picture 001.png)
+- `001.png` normal: joining
 - `002.png` normal: first open 1
 - `003.png` normal: first open 2
 - `004.png` normal: first open 3
-- `005.png` normal: first open 4
-- `006.png` normal: main screen
-- `007.png` normal: the Food tab
+- `005.png` normal: main screen
+- `006.png` normal: the Food tab
   - Food tab: pictured
-- `008.png` normal: the Move tab
+- `007.png` normal: the Move tab
   - Move tab: pictured
-- `009.png` normal: the Sleep tab
+- `008.png` normal: the Sleep tab
   - Sleep tab: pictured
-- `010.png` normal: the Trends tab
+- `009.png` normal: the Trends tab
   - Trends tab: pictured
-- `011.png` normal: Settings
-- `012.png` normal: Settings › Plenty Connect
+- `010.png` normal: Settings
+- `011.png` normal: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `013.png` normal: Settings › Plenty Connect › Join Plenty Connect
-  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
-- `014.png` normal: Settings › Other ways to sync
+- `012.png` normal: Settings › Plenty Connect › Sync now (over the page)
+  - Sync now: changed the page
+- `013.png` normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes (over the page)
+  - Sync in the background, Every 15 minutes: opened a dialog
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 613, 308, 640) (a screen reader can't name it) (picture 014.png)
+  - Encrypted link, On: did nothing on screen
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 369, 308, 433) (a screen reader can't name it) (picture 015.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 377, 296, 425) (a screen reader can't name it) (picture 016.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 433, 308, 497) (a screen reader can't name it) (picture 017.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 441, 296, 489) (a screen reader can't name it) (picture 018.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 497, 308, 561) (a screen reader can't name it) (picture 019.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 505, 296, 553) (a screen reader can't name it) (picture 020.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 561, 308, 625) (a screen reader can't name it) (picture 021.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 569, 296, 617) (a screen reader can't name it) (picture 022.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 117, 308, 181) (a screen reader can't name it) (picture 023.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 125, 296, 173) (a screen reader can't name it) (picture 024.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 181, 308, 245) (a screen reader can't name it) (picture 025.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 189, 296, 237) (a screen reader can't name it) (picture 026.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 245, 308, 309) (a screen reader can't name it) (picture 027.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 253, 296, 301) (a screen reader can't name it) (picture 028.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 309, 308, 373) (a screen reader can't name it) (picture 029.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 317, 296, 365) (a screen reader can't name it) (picture 030.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 612, 308, 640) (a screen reader can't name it) (picture 031.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 357, 308, 421) (a screen reader can't name it) (picture 032.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 365, 296, 413) (a screen reader can't name it) (picture 033.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 421, 308, 485) (a screen reader can't name it) (picture 034.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 429, 296, 477) (a screen reader can't name it) (picture 035.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 485, 308, 549) (a screen reader can't name it) (picture 036.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 493, 296, 541) (a screen reader can't name it) (picture 037.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 549, 308, 613) (a screen reader can't name it) (picture 038.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 557, 296, 605) (a screen reader can't name it) (picture 039.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 111, 308, 175) (a screen reader can't name it) (picture 040.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 119, 296, 167) (a screen reader can't name it) (picture 041.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 175, 308, 239) (a screen reader can't name it) (picture 042.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 183, 296, 231) (a screen reader can't name it) (picture 043.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 239, 308, 303) (a screen reader can't name it) (picture 044.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 247, 296, 295) (a screen reader can't name it) (picture 045.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 303, 308, 367) (a screen reader can't name it) (picture 046.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 311, 296, 359) (a screen reader can't name it) (picture 047.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 109, 308, 173) (a screen reader can't name it) (picture 048.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 117, 296, 165) (a screen reader can't name it) (picture 049.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 173, 308, 237) (a screen reader can't name it) (picture 050.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 181, 296, 229) (a screen reader can't name it) (picture 051.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 237, 308, 301) (a screen reader can't name it) (picture 052.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 245, 296, 293) (a screen reader can't name it) (picture 053.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 301, 308, 365) (a screen reader can't name it) (picture 054.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 309, 296, 357) (a screen reader can't name it) (picture 055.png)
+- `056.png` normal: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `015.png` normal: Settings › Other ways to sync › Sync with another device, Off
+- `057.png` normal: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `016.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `058.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `017.png` normal: Settings › Your data
+- `059.png` normal: Settings › Your data
   - Your data: opened Your data
-- `018.png` normal: Settings › Your data › Choose what to export
+- `060.png` normal: Settings › Your data › Choose what to export
   - Choose what to export: opened Choose what to export
-- `019.png` normal: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
+- `061.png` normal: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
   - Your food, water, weight, sleep and workouts: switched on, then back
-- `020.png` normal: Settings › Your data › Choose what to export › Cycle data (switched)
+- `062.png` normal: Settings › Your data › Choose what to export › Cycle data (switched)
   - Cycle data: switched on, then back
-- `021.png` normal: Settings › Your data › Choose what to export › Your settings (switched)
+- `063.png` normal: Settings › Your data › Choose what to export › Your settings (switched)
   - Your settings: switched on, then back
   - Export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `022.png` normal: Settings › Your data › Transfer between devices
+- `064.png` normal: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `023.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `065.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
   - Bring in an Apple Health export: opened another app or Android's own screen
@@ -58,260 +143,326 @@ Made-up content: tools/screens-before.sh (done).
   - Bring in from openScale (CSV): opened another app or Android's own screen
   - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
-- `024.png` normal: Settings › Your data › What's stored (over the page)
+- `066.png` normal: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `025.png` normal: Settings › Backups
+- `067.png` normal: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
   - Back up now, 11 minutes ago: opened another app or Android's own screen
-- `026.png` normal: Settings › Recycle bin
+- `068.png` normal: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `027.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
+- `069.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `028.png` normal: Settings › You
+- `070.png` normal: Settings › You
   - You: opened You
-- `029.png` normal: Settings › You › Your name, –
-  - Your name, –: opened About you
-- `030.png` normal: Settings › You › Your name, – › Female (switched)
+- `071.png` normal: Settings › You › Your name, Alex
+  - Your name, Alex: opened About you
+- `072.png` normal: Settings › You › Your name, Alex › Female (switched)
   - Female: switched on, then back
-- `031.png` normal: Settings › You › Your name, – › Male (switched)
+- `073.png` normal: Settings › You › Your name, Alex › Male (switched)
   - Male: switched on, then back
-- `032.png` normal: Settings › You › Your name, – › Intersex (switched)
+- `074.png` normal: Settings › You › Your name, Alex › Intersex (switched)
   - Intersex: switched on, then back
-- `033.png` normal: Settings › You › Your name, – › Write your own (switched)
+- `075.png` normal: Settings › You › Your name, Alex › Write your own (switched)
   - Write your own: switched on, then back
-- `034.png` normal: Settings › You › Your name, – › Woman (switched)
+- `076.png` normal: Settings › You › Your name, Alex › Woman (switched)
   - Woman: switched on, then back
-- `035.png` normal: Settings › You › Your name, – › Man (switched)
+- `077.png` normal: Settings › You › Your name, Alex › Man (switched)
   - Man: switched on, then back
-- `036.png` normal: Settings › You › Your name, – › Non-binary (switched)
+- `078.png` normal: Settings › You › Your name, Alex › Non-binary (switched)
   - Non-binary: switched on, then back
-- `037.png` normal: Settings › You › Your name, – › Save (back to You)
+- `079.png` normal: Settings › You › Your name, Alex › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `038.png` normal: Settings › You › Birthday, –
+- `080.png` normal: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `039.png` normal: Settings › You › Sex, Female
+- `081.png` normal: Settings › You › Sex, Female
   - Sex, Female: opened About you
-- `040.png` normal: Settings › You › Gender, Woman
+- `082.png` normal: Settings › You › Gender, Woman
   - Gender, Woman: opened About you
-- `041.png` normal: Settings › You › Height, –
+- `083.png` normal: Settings › You › Height, –
   - Height, –: opened About you
-- `042.png` normal: Settings › You › Step length, –
+- `084.png` normal: Settings › You › Step length, –
   - Step length, –: opened About you
-- `043.png` normal: Settings › Goals
+- `085.png` normal: Settings › Goals
   - Goals: opened Goals
-- `044.png` normal: Settings › Goals › Day starts at, 12:00 am (over the page)
+- `086.png` normal: Settings › Goals › Day starts at, 12:00 am (over the page)
   - Day starts at, 12:00 am: opened a dialog
-- `045.png` normal: Settings › Goals › Steps, 8000
-  - Steps, 8000: opened Steps
-- `046.png` normal: Settings › Goals › Steps, 8000 › Save (back to Goals)
-  - Save: closed Steps, back to Goals
-  - (opened Steps again to carry on)
-- `047.png` normal: Settings › Goals › Move minutes, 30 min
-  - Move minutes, 30 min: opened Move minutes
-- `048.png` normal: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
-  - Save: closed Move minutes, back to Goals
-  - (opened Move minutes again to carry on)
-- `049.png` normal: Settings › Goals › Water, 2.5 L
-  - Water, 2.5 L: opened Water
-- `050.png` normal: Settings › Goals › Water, 2.5 L › Save (back to Goals)
-  - Save: closed Water, back to Goals
-  - (opened Water again to carry on)
-- `051.png` normal: Settings › Goals › Sleep, 8 h
-  - Sleep, 8 h: opened Sleep
-- `052.png` normal: Settings › Goals › Sleep, 8 h › Save (back to Goals)
-  - Save: closed Sleep, back to Goals
-  - (opened Sleep again to carry on)
-- `053.png` normal: Settings › Goals › Energy, 8700 kJ
-  - Energy, 8700 kJ: opened Energy
-- `054.png` normal: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
-  - Save: closed Energy, back to Goals
-  - (opened Energy again to carry on)
-- `055.png` normal: Settings › Goals › Protein, 110 g
-  - Protein, 110 g: opened Protein
-- `056.png` normal: Settings › Goals › Protein, 110 g › Save (back to Goals)
-  - Save: closed Protein, back to Goals
-  - (opened Protein again to carry on)
-- `057.png` normal: Settings › Goals › Carbs, 230 g
-  - Carbs, 230 g: opened Carbs
-- `058.png` normal: Settings › Goals › Carbs, 230 g › Save (back to Goals)
-  - Save: closed Carbs, back to Goals
-  - (opened Carbs again to carry on)
-- `059.png` normal: Settings › Goals › Fat, 70 g
-  - Fat, 70 g: opened Fat
-- `060.png` normal: Settings › Goals › Fat, 70 g › Save (back to Goals)
-  - Save: closed Fat, back to Goals
-  - (opened Fat again to carry on)
-- `061.png` normal: Settings › Goals › Dietary fibre, 30 g
-  - Dietary fibre, 30 g: opened Dietary fibre
-- `062.png` normal: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
-  - Save: closed Dietary fibre, back to Goals
-  - (opened Dietary fibre again to carry on)
-- `063.png` normal: Settings › Goals › Different goals on weekends (switched)
+- `087.png` normal: Settings › Goals › Steps, 8000
+  - Steps, 8000: opened Steps goal
+- `088.png` normal: Settings › Goals › Steps, 8000 › Save (back to Goals)
+  - Save: closed Steps goal, back to Goals
+  - (opened Steps goal again to carry on)
+- `089.png` normal: Settings › Goals › Move minutes, 30 min
+  - Move minutes, 30 min: opened Move minutes goal
+- `090.png` normal: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+  - Save: closed Move minutes goal, back to Goals
+  - (opened Move minutes goal again to carry on)
+- `091.png` normal: Settings › Goals › Water, 2.5 L
+  - Water, 2.5 L: opened Water goal
+- `092.png` normal: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+  - Save: closed Water goal, back to Goals
+  - (opened Water goal again to carry on)
+- `093.png` normal: Settings › Goals › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep goal
+- `094.png` normal: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+  - Save: closed Sleep goal, back to Goals
+  - (opened Sleep goal again to carry on)
+- `095.png` normal: Settings › Goals › Energy, 8700 kJ
+  - Energy, 8700 kJ: opened Energy goal
+- `096.png` normal: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
+  - Save: closed Energy goal, back to Goals
+  - (opened Energy goal again to carry on)
+- `097.png` normal: Settings › Goals › Protein, 110 g
+  - Protein, 110 g: opened Protein goal
+- `098.png` normal: Settings › Goals › Protein, 110 g › Save (back to Goals)
+  - Save: closed Protein goal, back to Goals
+  - (opened Protein goal again to carry on)
+- `099.png` normal: Settings › Goals › Carbs, 230 g
+  - Carbs, 230 g: opened Carbs goal
+- `100.png` normal: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+  - Save: closed Carbs goal, back to Goals
+  - (opened Carbs goal again to carry on)
+- `101.png` normal: Settings › Goals › Fat, 70 g
+  - Fat, 70 g: opened Fat goal
+- `102.png` normal: Settings › Goals › Fat, 70 g › Save (back to Goals)
+  - Save: closed Fat goal, back to Goals
+  - (opened Fat goal again to carry on)
+- `103.png` normal: Settings › Goals › Dietary fibre, 30 g
+  - Dietary fibre, 30 g: opened Dietary fibre goal
+- `104.png` normal: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+  - Save: closed Dietary fibre goal, back to Goals
+  - (opened Dietary fibre goal again to carry on)
+- `105.png` normal: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched on, then back
-- `064.png` normal: Settings › Goals › Weight you're aiming for, –
+- `106.png` normal: Settings › Goals › Weight you're aiming for, –
   - Weight you're aiming for, –: opened Weight you're aiming for
-- `065.png` normal: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+- `107.png` normal: Settings › Goals › Weight you're aiming for, – › Save (over the page)
   - Save: changed the page
   - Australia's movement guidelines: opened another app or Android's own screen
   - Australia's eating guidelines: opened another app or Android's own screen
-- `066.png` normal: Settings › Today
+- `108.png` normal: Settings › Today
   - Today: opened Today
-- `067.png` normal: Settings › Today › Edit Today
+- `109.png` normal: Settings › Today › Edit Today
   - Edit Today: opened Edit Today
-- `068.png` normal: Settings › Today › Edit Today › Steps (switched)
+- `110.png` normal: Settings › Today › Edit Today › Steps (switched)
   - Steps: switched on, then back
-- `069.png` normal: Settings › Today › Edit Today › Move minutes (switched)
+- `111.png` normal: Settings › Today › Edit Today › Move minutes (switched)
   - Move minutes: switched on, then back
-- `070.png` normal: Settings › Today › Edit Today › Water (switched)
+- `112.png` normal: Settings › Today › Edit Today › Water (switched)
   - Water: switched on, then back
-- `071.png` normal: Settings › Today › Edit Today › Energy (switched)
+- `113.png` normal: Settings › Today › Edit Today › Energy (switched)
   - Energy: switched (no change shown), then back
-- `072.png` normal: Settings › Today › Edit Today › Large (over the page)
+- `114.png` normal: Settings › Today › Edit Today › Large (over the page)
   - Large: changed the page
-- `073.png` normal: Settings › Today › Edit Today › Small (over the page)
+- `115.png` normal: Settings › Today › Edit Today › Small (over the page)
   - Small: changed the page
   - Move earlier: did nothing on screen
-- `074.png` normal: Settings › Today › Edit Today › Move later (over the page)
+- `116.png` normal: Settings › Today › Edit Today › Move later (over the page)
   - Move later: changed the page
-- `075.png` normal: Settings › Today › Edit Today › Food (switched)
+- `117.png` normal: Settings › Today › Edit Today › Food (switched)
   - Food: switched on, then back
-- `076.png` normal: Settings › Today › Edit Today › Sleep (switched)
+- `118.png` normal: Settings › Today › Edit Today › Sleep (switched)
   - Sleep: switched on, then back
-- `077.png` normal: Settings › Today › Edit Today › Save (back to Today)
+- `119.png` normal: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-  - Food: did nothing on screen
-- `078.png` normal: Settings › Water
+- `120.png` normal: Settings › Food
+  - Food: opened Food
+- `121.png` normal: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
+  - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
+- `122.png` normal: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
+  - Save: closed Meals, back to Food
+  - (opened Meals again to carry on)
+- `123.png` normal: Settings › Food › Split energy across meals, Evenly (over the page)
+  - Split energy across meals, Evenly: opened a dialog
+- `124.png` normal: Settings › Food › Show amounts in grams first (switched)
+  - Show amounts in grams first: switched on, then back
+- `125.png` normal: Settings › Food › Energy, kJ · from Format
+  - Energy, kJ · from Format: opened Format
+- `126.png` normal: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `127.png` normal: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `128.png` normal: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `129.png` normal: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `130.png` normal: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `131.png` normal: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
+- `132.png` normal: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `133.png` normal: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `134.png` normal: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
+  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched (no change shown), then back
+- `135.png` normal: Settings › Food › Saturated fat (switched)
+  - Saturated fat: switched on, then back
+- `136.png` normal: Settings › Food › Calcium (switched)
+  - Calcium: switched on, then back
+- `137.png` normal: Settings › Food › Iron (switched)
+  - Iron: switched on, then back
+- `138.png` normal: Settings › Food › Potassium (switched)
+  - Potassium: switched on, then back
+- `139.png` normal: Settings › Food › Magnesium (switched)
+  - Magnesium: switched on, then back
+- `140.png` normal: Settings › Food › Vitamin D (switched)
+  - Vitamin D: switched on, then back
+- `141.png` normal: Settings › Food › Vitamin B12 (switched)
+  - Vitamin B12: switched on, then back
+- `142.png` normal: Settings › Food › Caffeine (switched)
+  - Caffeine: switched on, then back
+- `143.png` normal: Settings › Food › Fasting (switched)
+  - Fasting: switched on, then back
+  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
+- `144.png` normal: Settings › Food › Not for me (over the page)
+  - Not for me: changed the page
+- `145.png` normal: Settings › Food › Plan, 16:8 (over the page)
+  - Plan, 16:8: opened a dialog
+- `146.png` normal: Settings › Food › Australian food list, Built in (over the page)
+  - Australian food list, Built in: changed the page
+- `147.png` normal: Settings › Food › Open Food Facts (switched)
+  - Open Food Facts: switched on, then back
+- `148.png` normal: Settings › Water
   - Water: opened Water
-- `079.png` normal: Settings › Water › Your drinks
+- `149.png` normal: Settings › Water › Your drinks
   - Your drinks: opened Edit drinks
-- `080.png` normal: Settings › Water › Your drinks › Glass, 250 mL
+- `150.png` normal: Settings › Water › Your drinks › Glass, 250 mL
   - Glass, 250 mL: opened Drink
-- `081.png` normal: Settings › Water › Your drinks › Bottle, 600 mL
+- `151.png` normal: Settings › Water › Your drinks › Bottle, 600 mL
   - Bottle, 600 mL: opened Drink
-- `082.png` normal: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
+- `152.png` normal: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
   - Coffee, 200 mL. 80 mg: opened Drink
-- `083.png` normal: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
+- `153.png` normal: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
   - Tea, 350 mL. 45 mg: opened Drink
-- `084.png` normal: Settings › Water › Your drinks › Add
+- `154.png` normal: Settings › Water › Your drinks › Add
   - Add: opened Drink
-- `085.png` normal: Settings › Water › Reminders (switched)
+- `155.png` normal: Settings › Water › Reminders (switched)
   - Reminders: switched on, then back
-- `086.png` normal: Settings › Water › Every, 2 h (over the page)
+- `156.png` normal: Settings › Water › Every, 2 h (over the page)
   - Every, 2 h: opened a dialog
-- `087.png` normal: Settings › Water › From, 8:00 am (over the page)
+- `157.png` normal: Settings › Water › From, 8:00 am (over the page)
   - From, 8:00 am: opened a dialog
-- `088.png` normal: Settings › Water › Until, 8:00 pm (over the page)
+- `158.png` normal: Settings › Water › Until, 8:00 pm (over the page)
   - Until, 8:00 pm: opened a dialog
-- `089.png` normal: Settings › Water › Not while asleep (switched)
+- `159.png` normal: Settings › Water › Not while asleep (switched)
   - Not while asleep: switched (no change shown), then back
-- `090.png` normal: Settings › Water › Stop once I reach my goal (switched)
+- `160.png` normal: Settings › Water › Stop once I reach my goal (switched)
   - Stop once I reach my goal: switched on, then back
-- `091.png` normal: Settings › Move and workouts
+- `161.png` normal: Settings › Move and workouts
   - Move and workouts: opened Move and workouts
-- `092.png` normal: Settings › Move and workouts › Count steps on this phone (switched)
+- `162.png` normal: Settings › Move and workouts › Count steps on this phone (switched)
   - Count steps on this phone: switched on, then back
-- `093.png` normal: Settings › Move and workouts › Move minutes count (over the page)
+- `163.png` normal: Settings › Move and workouts › Move minutes count (over the page)
   - Move minutes count: changed the page
-- `094.png` normal: Settings › Move and workouts › Goal reached notification (switched)
+- `164.png` normal: Settings › Move and workouts › Goal reached notification (switched)
   - Goal reached notification: switched on, then back
-- `095.png` normal: Settings › Sleep
+- `165.png` normal: Settings › Sleep
   - Sleep: opened Sleep
-- `096.png` normal: Settings › Sleep › Sleep, 8 h (over the page)
-  - Sleep, 8 h: changed the page
-  - (came back to Sleep, not Settings)
-  - (Back brought the walk to Settings again: carrying on)
-- `097.png` normal: Settings › Cycle
+- `166.png` normal: Settings › Sleep › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep goal
+- `167.png` normal: Settings › Sleep › Naps count towards sleep (switched)
+  - Naps count towards sleep: switched on, then back
+- `168.png` normal: Settings › Sleep › Show sleep stages (switched)
+  - Show sleep stages: switched on, then back
+- `169.png` normal: Settings › Sleep › Bedtime reminder (switched)
+  - Bedtime reminder: switched on, then back
+- `170.png` normal: Settings › Sleep › Time, 10:15 pm (over the page)
+  - Time, 10:15 pm: opened a dialog
+- `171.png` normal: Settings › Sleep › Remind me on, Every night (over the page)
+  - Remind me on, Every night: opened a dialog
+  - Where sleep comes from, Watch apps, then this phone, then you: did nothing on screen
+- `172.png` normal: Settings › Cycle
   - Cycle: opened Cycle
-- `098.png` normal: Settings › Cycle › Track my cycle (switched)
+- `173.png` normal: Settings › Cycle › Track my cycle (switched)
   - Track my cycle: switched on, then back
-- `099.png` normal: Settings › Cycle › Cancel (over the page)
+- `174.png` normal: Settings › Cycle › Cancel (over the page)
   - Cancel: changed the page
-- `100.png` normal: Settings › Cycle › What it's for, Know when my period's due (over the page)
+- `175.png` normal: Settings › Cycle › What it's for, Know when my period's due (over the page)
   - What it's for, Know when my period's due: opened a dialog
-- `101.png` normal: Settings › Cycle › Show fertile days (switched)
+- `176.png` normal: Settings › Cycle › Show fertile days (switched)
   - Show fertile days: switched on, then back
-- `102.png` normal: Settings › Cycle › Usual period length, 5 days (over the page)
+- `177.png` normal: Settings › Cycle › Usual period length, 5 days (over the page)
   - Usual period length, 5 days: opened a dialog
-- `103.png` normal: Settings › Cycle › Usual cycle length, 28 days (over the page)
+- `178.png` normal: Settings › Cycle › Usual cycle length, 28 days (over the page)
   - Usual cycle length, 28 days: opened a dialog
-- `104.png` normal: Settings › Cycle › Pause estimates, Off (over the page)
+- `179.png` normal: Settings › Cycle › Pause estimates, Off (over the page)
   - Pause estimates, Off: opened a dialog
-- `105.png` normal: Settings › Cycle › Log sex (switched)
+- `180.png` normal: Settings › Cycle › Log sex (switched)
   - Log sex: switched on, then back
-- `106.png` normal: Settings › Cycle › Period's due, 2 days before (over the page)
+- `181.png` normal: Settings › Cycle › Period's due, 2 days before (over the page)
   - Period's due, 2 days before: opened a dialog
-- `107.png` normal: Settings › Cycle › Pill reminder, Off (over the page)
+- `182.png` normal: Settings › Cycle › Pill reminder, Off (over the page)
   - Pill reminder, Off: opened a dialog
-- `108.png` normal: Settings › Cycle › Log your cycle, Off (over the page)
+- `183.png` normal: Settings › Cycle › Log your cycle, Off (over the page)
   - Log your cycle, Off: opened a dialog
-- `109.png` normal: Settings › Cycle › Keep cycle data on this phone only (switched)
+- `184.png` normal: Settings › Cycle › Keep cycle data on this phone only (switched)
   - Keep cycle data on this phone only: switched on, then back
-- `110.png` normal: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
+- `185.png` normal: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
   - Lock Cycle with fingerprint or PIN: switched on, then back
-- `111.png` normal: Settings › Cycle › Show on Today (switched)
+- `186.png` normal: Settings › Cycle › Show on Today (switched)
   - Show on Today: switched on, then back
-- `112.png` normal: Settings › Cycle › Read and write Health Connect (switched)
+- `187.png` normal: Settings › Cycle › Read and write Health Connect (switched)
   - Read and write Health Connect: switched on, then back
-- `113.png` normal: Settings › Cycle › Make a cycle report
+- `188.png` normal: Settings › Cycle › Make a cycle report
   - Make a cycle report: opened Make a cycle report
-- `114.png` normal: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
+- `189.png` normal: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
   - The last 3 cycles: switched on, then back
-- `115.png` normal: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
+- `190.png` normal: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
   - The last 6 cycles: switched (no change shown), then back
-- `116.png` normal: Settings › Cycle › Make a cycle report › Include notes (switched)
+- `191.png` normal: Settings › Cycle › Make a cycle report › Include notes (switched)
   - Include notes: switched on, then back
-- `117.png` normal: Settings › Cycle › Make a cycle report › Make PDF (over the page)
+- `192.png` normal: Settings › Cycle › Make a cycle report › Make PDF (over the page)
   - Make PDF: changed the page
   - (asked whether to save the changes: left without saving)
-- `118.png` normal: Settings › Watches and Health Connect
+- `193.png` normal: Settings › Watches and Health Connect
   - Watches and Health Connect: opened Watches and Health Connect
-- `119.png` normal: Settings › Watches and Health Connect › Read now (over the page)
+- `194.png` normal: Settings › Watches and Health Connect › Read now (over the page)
   - Read now: changed the page
   - Open Health Connect: did nothing on screen
-- `120.png` normal: Settings › Watches and Health Connect › Steps, distance and floors (switched)
+- `195.png` normal: Settings › Watches and Health Connect › Steps, distance and floors (switched)
   - Steps, distance and floors: switched on, then back
-- `121.png` normal: Settings › Watches and Health Connect › Workouts (switched)
+- `196.png` normal: Settings › Watches and Health Connect › Workouts (switched)
   - Workouts: switched on, then back
-- `122.png` normal: Settings › Watches and Health Connect › Sleep (switched)
+- `197.png` normal: Settings › Watches and Health Connect › Sleep (switched)
   - Sleep: switched on, then back
-- `123.png` normal: Settings › Watches and Health Connect › Weight and body fat (switched)
+- `198.png` normal: Settings › Watches and Health Connect › Weight and body fat (switched)
   - Weight and body fat: switched on, then back
-- `124.png` normal: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
+- `199.png` normal: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
   - Blood oxygen and blood pressure: switched on, then back
-- `125.png` normal: Settings › Watches and Health Connect › Water and food from other apps (switched)
+- `200.png` normal: Settings › Watches and Health Connect › Water and food from other apps (switched)
   - Water and food from other apps: switched on, then back
-- `126.png` normal: Settings › Watches and Health Connect › Food and water (switched)
-  - Food and water: switched on, then back
-- `127.png` normal: Settings › Watches and Health Connect › Weight (switched)
+- `201.png` normal: Settings › Watches and Health Connect › Food and water (switched)
+  - Food and water: switched (no change shown), then back
+- `202.png` normal: Settings › Watches and Health Connect › Weight (switched)
   - Weight: switched on, then back
-- `128.png` normal: Settings › Watches and Health Connect › Workouts you log (switched)
+- `203.png` normal: Settings › Watches and Health Connect › Workouts you log (switched)
   - Workouts you log: switched on, then back
   - Steps, Watch apps, then this phone, then you: did nothing on screen
   - Sleep, Watch apps, then this phone, then you: did nothing on screen
   - Weight, Watch apps, then this phone, then you: did nothing on screen
-- `129.png` normal: Settings › Watches and Health Connect › Read in the background (switched)
-  - Read in the background: switched on, then back
+- `204.png` normal: Settings › Watches and Health Connect › Read in the background (switched)
+  - Read in the background: switched (no change shown), then back
   - Read further back than 30 days, Not allowed: did nothing on screen
-- `130.png` normal: Settings › Notifications
+- `205.png` normal: Settings › Notifications
   - Notifications: opened Notifications
-- `131.png` normal: Settings › Notifications › Water reminders (switched)
+- `206.png` normal: Settings › Notifications › Water reminders (switched)
   - Water reminders: switched on, then back
-- `132.png` normal: Settings › Notifications › Bedtime reminder (switched)
+- `207.png` normal: Settings › Notifications › Bedtime reminder (switched)
   - Bedtime reminder: switched on, then back
-- `133.png` normal: Settings › Notifications › Fasting done (switched)
+- `208.png` normal: Settings › Notifications › Fasting done (switched)
   - Fasting done: switched on, then back
-- `134.png` normal: Settings › Notifications › Goal reached (switched)
+- `209.png` normal: Settings › Notifications › Goal reached (switched)
   - Goal reached: switched on, then back
-- `135.png` normal: Settings › Notifications › Watch data problem (switched)
+- `210.png` normal: Settings › Notifications › Watch data problem (switched)
   - Watch data problem: switched on, then back
   - On the lock screen, Just “Health reminder”: did nothing on screen
-- `136.png` normal: Settings › Notifications › Cycle reminders
+- `211.png` normal: Settings › Notifications › Cycle reminders
   - Cycle reminders: opened Cycle
   - Notification settings: opened another app or Android's own screen
-- `137.png` normal: Settings › Permissions
+- `212.png` normal: Settings › Permissions
   - Permissions: opened Permissions
   - Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log: did nothing on screen
   - Read further back than 30 days, Not allowed. Shows your watch's older days in Trends: did nothing on screen
@@ -320,107 +471,91 @@ Made-up content: tools/screens-before.sh (done).
   - Notifications, Allowed. Reminders and a fast's end, when you turn them on: opened another app or Android's own screen
   - Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time: opened another app or Android's own screen
   - App permissions: opened another app or Android's own screen
-- `138.png` normal: Settings › Make it yours
+- `213.png` normal: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Add the Today widget: opened another app or Android's own screen
   - Add the Water widget: opened another app or Android's own screen
   - Add the Steps widget: opened another app or Android's own screen
-- `139.png` normal: Settings › Make it yours › Add the Quick Settings tile
+- `214.png` normal: Settings › Make it yours › Add the Quick Settings tile
   - Add the Quick Settings tile: opened 
-- `140.png` normal: Settings › Make it yours › Widget style, Match the app (over the page)
+- `215.png` normal: Settings › Make it yours › Widget style, Match the app (over the page)
   - Widget style, Match the app: opened a dialog
-- `141.png` normal: Settings › Make it yours › Theme, True black (over the page)
+- `216.png` normal: Settings › Make it yours › Theme, True black (over the page)
   - Theme, True black: opened a dialog
-- `142.png` normal: Settings › Make it yours › App colour (a list of 10)
+- `217.png` normal: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `143.png` normal: Settings › Make it yours › Accent (a list of 10)
+- `218.png` normal: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `144.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
+- `219.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched (no change shown), then back
-- `145.png` normal: Settings › Make it yours › Style, Plenty (over the page)
+- `220.png` normal: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `146.png` normal: Settings › Make it yours › Corners, Round (over the page)
+- `221.png` normal: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `147.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
+- `222.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
-- `148.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `223.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
-- `149.png` normal: Settings › Accessibility
+- `224.png` normal: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `150.png` normal: Settings › Accessibility › Text size, Normal (over the page)
+- `225.png` normal: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `151.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `226.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `152.png` normal: Settings › Accessibility › Bold text (switched)
+- `227.png` normal: Settings › Accessibility › Bold text (switched)
   - Bold text: switched on, then back
-- `153.png` normal: Settings › Accessibility › High contrast (switched)
+- `228.png` normal: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `154.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `229.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `155.png` normal: Settings › Accessibility › Easier reading spacing (switched)
+- `230.png` normal: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `156.png` normal: Settings › Accessibility › Show ticks on switches (switched)
+- `231.png` normal: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `157.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `232.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `158.png` normal: Settings › Accessibility › Bigger buttons (switched)
+- `233.png` normal: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `159.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `234.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `160.png` normal: Settings › Accessibility › No swiping (switched)
+- `235.png` normal: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `161.png` normal: Settings › Accessibility › Less motion (switched)
+- `236.png` normal: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `162.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `237.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `163.png` normal: Settings › Accessibility › Messages stay longer (switched)
+- `238.png` normal: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `164.png` normal: Settings › Language and region
+- `239.png` normal: Settings › Language and region
   - Language and region: opened Language and region
-- `165.png` normal: Settings › Language and region › Language, English (over the page)
+- `240.png` normal: Settings › Language and region › Language, English (over the page)
   - Language, English: opened a dialog
-- `166.png` normal: Settings › Language and region › Region, As the phone: Australia (over the page)
+- `241.png` normal: Settings › Language and region › Region, As the phone: Australia (over the page)
   - Region, As the phone: Australia: opened a dialog
-- `167.png` normal: Settings › Language and region › Format
+- `242.png` normal: Settings › Language and region › Format
   - Format: opened Format
-- `168.png` normal: Settings › Language and region › Format › Units, Region default: Metric (over the page)
-  - Units, Region default: Metric: opened a dialog
-- `169.png` normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
-  - Temperature, Region default: Celsius (°C): opened a dialog
-- `170.png` normal: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
-  - Currency, Region default: AUD: opened a dialog
-- `171.png` normal: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
-  - Thousands marks, $1,234.00: opened a dialog
-- `172.png` normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
-  - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `173.png` normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (over the page)
-  - Date format, Region default: 19/12/2026: opened a dialog
-- `174.png` normal: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
-  - Time format, Region default: 12-hour: opened a dialog
-- `175.png` normal: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
-  - First day of the week, Region default: Monday: opened a dialog
-- `176.png` normal: Settings › Format
+- `243.png` normal: Settings › Format
   - Format: opened Format
-- `177.png` normal: Settings › Privacy and security
+- `244.png` normal: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `178.png` normal: Settings › Privacy and security › App lock, Off (a list of 16)
+- `245.png` normal: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `179.png` normal: Settings › Privacy and security › Hide from screenshots (switched)
+- `246.png` normal: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `180.png` normal: Settings › Privacy and security › Open Food Facts (switched)
+- `247.png` normal: Settings › Privacy and security › Open Food Facts (switched)
   - Open Food Facts: switched on, then back
-- `181.png` normal: Settings › Privacy and security › Offline mode (switched)
+- `248.png` normal: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-- `182.png` normal: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `249.png` normal: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `183.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
+- `250.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `184.png` normal: Settings › Privacy and security › Share privately (switched)
+- `251.png` normal: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
-- `185.png` normal: Settings › Privacy and security › Plain file names (switched)
+- `252.png` normal: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
-- `186.png` normal: Settings › Help
+- `253.png` normal: Settings › Help
   - Help: opened Help
   - How do I get my watch's steps and sleep in?: did nothing on screen
   - How do I log a food?: did nothing on screen
@@ -431,7 +566,7 @@ Made-up content: tools/screens-before.sh (done).
   - How do I keep my things safe?: did nothing on screen
   - How do I get updates?: did nothing on screen
   - More help on the web: opened another app or Android's own screen
-- `187.png` normal: Settings › About
+- `254.png` normal: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
@@ -446,55 +581,110 @@ Made-up content: tools/screens-before.sh (done).
 
 ## Problems
 
-- normal: the join link didn't show a Join button (picture 001.png)
+- normal: Plenty Connect: a button with no words at (12, 603, 308, 640) (a screen reader can't name it) (picture 014.png)
+- normal: Plenty Connect: a button with no words at (240, 611, 296, 640) (a screen reader can't name it) (picture 015.png)
+- normal: Plenty Connect: a button with no words at (12, 355, 308, 419) (a screen reader can't name it) (picture 016.png)
+- normal: Plenty Connect: a button with no words at (240, 363, 296, 411) (a screen reader can't name it) (picture 017.png)
+- normal: Plenty Connect: a button with no words at (12, 419, 308, 483) (a screen reader can't name it) (picture 018.png)
+- normal: Plenty Connect: a button with no words at (240, 427, 296, 475) (a screen reader can't name it) (picture 019.png)
+- normal: Plenty Connect: a button with no words at (12, 483, 308, 547) (a screen reader can't name it) (picture 020.png)
+- normal: Plenty Connect: a button with no words at (240, 491, 296, 539) (a screen reader can't name it) (picture 021.png)
+- normal: Plenty Connect: a button with no words at (12, 547, 308, 611) (a screen reader can't name it) (picture 022.png)
+- normal: Plenty Connect: a button with no words at (240, 555, 296, 603) (a screen reader can't name it) (picture 023.png)
+- normal: Plenty Connect: a button with no words at (12, 109, 308, 173) (a screen reader can't name it) (picture 024.png)
+- normal: Plenty Connect: a button with no words at (240, 117, 296, 165) (a screen reader can't name it) (picture 025.png)
+- normal: Plenty Connect: a button with no words at (12, 173, 308, 237) (a screen reader can't name it) (picture 026.png)
+- normal: Plenty Connect: a button with no words at (240, 181, 296, 229) (a screen reader can't name it) (picture 027.png)
+- normal: Plenty Connect: a button with no words at (12, 237, 308, 301) (a screen reader can't name it) (picture 028.png)
+- normal: Plenty Connect: a button with no words at (240, 245, 296, 293) (a screen reader can't name it) (picture 029.png)
+- normal: Plenty Connect: a button with no words at (12, 301, 308, 365) (a screen reader can't name it) (picture 030.png)
+- normal: Plenty Connect: a button with no words at (240, 309, 296, 357) (a screen reader can't name it) (picture 031.png)
+- normal: Plenty Connect: a button with no words at (12, 613, 308, 640) (a screen reader can't name it) (picture 032.png)
+- normal: Plenty Connect: a button with no words at (12, 358, 308, 422) (a screen reader can't name it) (picture 033.png)
+- normal: Plenty Connect: a button with no words at (240, 366, 296, 414) (a screen reader can't name it) (picture 034.png)
+- normal: Plenty Connect: a button with no words at (12, 422, 308, 486) (a screen reader can't name it) (picture 035.png)
+- normal: Plenty Connect: a button with no words at (240, 430, 296, 478) (a screen reader can't name it) (picture 036.png)
+- normal: Plenty Connect: a button with no words at (12, 486, 308, 550) (a screen reader can't name it) (picture 037.png)
+- normal: Plenty Connect: a button with no words at (240, 494, 296, 542) (a screen reader can't name it) (picture 038.png)
+- normal: Plenty Connect: a button with no words at (12, 550, 308, 614) (a screen reader can't name it) (picture 039.png)
+- normal: Plenty Connect: a button with no words at (240, 558, 296, 606) (a screen reader can't name it) (picture 040.png)
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
 
 ## normal
 
-  - PROBLEM: normal: the join link didn't show a Join button (picture 001.png)
+- `001.png` normal: joining
 - `002.png` normal: first open 1
 - `003.png` normal: first open 2
 - `004.png` normal: first open 3
-- `005.png` normal: first open 4
-- `006.png` normal: main screen
-- `007.png` normal: the Food tab
+- `005.png` normal: main screen
+- `006.png` normal: the Food tab
   - Food tab: pictured
-- `008.png` normal: the Move tab
+- `007.png` normal: the Move tab
   - Move tab: pictured
-- `009.png` normal: the Sleep tab
+- `008.png` normal: the Sleep tab
   - Sleep tab: pictured
-- `010.png` normal: the Trends tab
+- `009.png` normal: the Trends tab
   - Trends tab: pictured
-- `011.png` normal: Settings
-- `012.png` normal: Settings › Plenty Connect
+- `010.png` normal: Settings
+- `011.png` normal: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `013.png` normal: Settings › Plenty Connect › Join Plenty Connect
-  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
-- `014.png` normal: Settings › Other ways to sync
+- `012.png` normal: Settings › Plenty Connect › Sync now (over the page)
+  - Sync now: changed the page
+- `013.png` normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes (over the page)
+  - Sync in the background, Every 15 minutes: opened a dialog
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 603, 308, 640) (a screen reader can't name it) (picture 014.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 611, 296, 640) (a screen reader can't name it) (picture 015.png)
+  - Encrypted link, On: did nothing on screen
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 355, 308, 419) (a screen reader can't name it) (picture 016.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 363, 296, 411) (a screen reader can't name it) (picture 017.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 419, 308, 483) (a screen reader can't name it) (picture 018.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 427, 296, 475) (a screen reader can't name it) (picture 019.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 483, 308, 547) (a screen reader can't name it) (picture 020.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 491, 296, 539) (a screen reader can't name it) (picture 021.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 547, 308, 611) (a screen reader can't name it) (picture 022.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 555, 296, 603) (a screen reader can't name it) (picture 023.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 109, 308, 173) (a screen reader can't name it) (picture 024.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 117, 296, 165) (a screen reader can't name it) (picture 025.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 173, 308, 237) (a screen reader can't name it) (picture 026.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 181, 296, 229) (a screen reader can't name it) (picture 027.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 237, 308, 301) (a screen reader can't name it) (picture 028.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 245, 296, 293) (a screen reader can't name it) (picture 029.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 301, 308, 365) (a screen reader can't name it) (picture 030.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 309, 296, 357) (a screen reader can't name it) (picture 031.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 613, 308, 640) (a screen reader can't name it) (picture 032.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 358, 308, 422) (a screen reader can't name it) (picture 033.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 366, 296, 414) (a screen reader can't name it) (picture 034.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 422, 308, 486) (a screen reader can't name it) (picture 035.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 430, 296, 478) (a screen reader can't name it) (picture 036.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 486, 308, 550) (a screen reader can't name it) (picture 037.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 494, 296, 542) (a screen reader can't name it) (picture 038.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (12, 550, 308, 614) (a screen reader can't name it) (picture 039.png)
+  - PROBLEM: normal: Plenty Connect: a button with no words at (240, 558, 296, 606) (a screen reader can't name it) (picture 040.png)
+- `041.png` normal: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `015.png` normal: Settings › Other ways to sync › Sync with another device, Off
+- `042.png` normal: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `016.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `043.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `017.png` normal: Settings › Your data
+- `044.png` normal: Settings › Your data
   - Your data: opened Your data
-- `018.png` normal: Settings › Your data › Choose what to export
+- `045.png` normal: Settings › Your data › Choose what to export
   - Choose what to export: opened Choose what to export
-- `019.png` normal: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
+- `046.png` normal: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
   - Your food, water, weight, sleep and workouts: switched on, then back
-- `020.png` normal: Settings › Your data › Choose what to export › Cycle data (switched)
+- `047.png` normal: Settings › Your data › Choose what to export › Cycle data (switched)
   - Cycle data: switched on, then back
-- `021.png` normal: Settings › Your data › Choose what to export › Your settings (switched)
+- `048.png` normal: Settings › Your data › Choose what to export › Your settings (switched)
   - Your settings: switched on, then back
   - Export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `022.png` normal: Settings › Your data › Transfer between devices
+- `049.png` normal: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `023.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `050.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
   - Bring in an Apple Health export: opened another app or Android's own screen
@@ -502,317 +692,265 @@ Made-up content: tools/screens-before.sh (done).
   - Bring in from openScale (CSV): opened another app or Android's own screen
   - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
-- `024.png` normal: Settings › Your data › What's stored (over the page)
+- `051.png` normal: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `025.png` normal: Settings › Backups
+- `052.png` normal: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
   - Back up now, 11 minutes ago: opened another app or Android's own screen
-- `026.png` normal: Settings › Recycle bin
+- `053.png` normal: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `027.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
+- `054.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `028.png` normal: Settings › You
+- `055.png` normal: Settings › You
   - You: opened You
-- `029.png` normal: Settings › You › Your name, –
-  - Your name, –: opened About you
-- `030.png` normal: Settings › You › Your name, – › Female (switched)
+- `056.png` normal: Settings › You › Your name, Alex
+  - Your name, Alex: opened About you
+- `057.png` normal: Settings › You › Your name, Alex › Female (switched)
   - Female: switched on, then back
-- `031.png` normal: Settings › You › Your name, – › Male (switched)
+- `058.png` normal: Settings › You › Your name, Alex › Male (switched)
   - Male: switched on, then back
-- `032.png` normal: Settings › You › Your name, – › Intersex (switched)
+- `059.png` normal: Settings › You › Your name, Alex › Intersex (switched)
   - Intersex: switched on, then back
-- `033.png` normal: Settings › You › Your name, – › Write your own (switched)
+- `060.png` normal: Settings › You › Your name, Alex › Write your own (switched)
   - Write your own: switched on, then back
-- `034.png` normal: Settings › You › Your name, – › Woman (switched)
+- `061.png` normal: Settings › You › Your name, Alex › Woman (switched)
   - Woman: switched on, then back
-- `035.png` normal: Settings › You › Your name, – › Man (switched)
+- `062.png` normal: Settings › You › Your name, Alex › Man (switched)
   - Man: switched on, then back
-- `036.png` normal: Settings › You › Your name, – › Non-binary (switched)
+- `063.png` normal: Settings › You › Your name, Alex › Non-binary (switched)
   - Non-binary: switched on, then back
-- `037.png` normal: Settings › You › Your name, – › Save (back to You)
+- `064.png` normal: Settings › You › Your name, Alex › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `038.png` normal: Settings › You › Birthday, –
+- `065.png` normal: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `039.png` normal: Settings › You › Sex, Female
+- `066.png` normal: Settings › You › Sex, Female
   - Sex, Female: opened About you
-- `040.png` normal: Settings › You › Gender, Woman
+- `067.png` normal: Settings › You › Gender, Woman
   - Gender, Woman: opened About you
-- `041.png` normal: Settings › You › Height, –
+- `068.png` normal: Settings › You › Height, –
   - Height, –: opened About you
-- `042.png` normal: Settings › You › Step length, –
+- `069.png` normal: Settings › You › Step length, –
   - Step length, –: opened About you
-- `043.png` normal: Settings › Goals
+- `070.png` normal: Settings › Goals
   - Goals: opened Goals
-- `044.png` normal: Settings › Goals › Day starts at, 12:00 am (over the page)
+- `071.png` normal: Settings › Goals › Day starts at, 12:00 am (over the page)
   - Day starts at, 12:00 am: opened a dialog
-- `045.png` normal: Settings › Goals › Steps, 8000
-  - Steps, 8000: opened Steps
-- `046.png` normal: Settings › Goals › Steps, 8000 › Save (back to Goals)
-  - Save: closed Steps, back to Goals
-  - (opened Steps again to carry on)
-- `047.png` normal: Settings › Goals › Move minutes, 30 min
-  - Move minutes, 30 min: opened Move minutes
-- `048.png` normal: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
-  - Save: closed Move minutes, back to Goals
-  - (opened Move minutes again to carry on)
-- `049.png` normal: Settings › Goals › Water, 2.5 L
-  - Water, 2.5 L: opened Water
-- `050.png` normal: Settings › Goals › Water, 2.5 L › Save (back to Goals)
-  - Save: closed Water, back to Goals
-  - (opened Water again to carry on)
-- `051.png` normal: Settings › Goals › Sleep, 8 h
-  - Sleep, 8 h: opened Sleep
-- `052.png` normal: Settings › Goals › Sleep, 8 h › Save (back to Goals)
-  - Save: closed Sleep, back to Goals
-  - (opened Sleep again to carry on)
-- `053.png` normal: Settings › Goals › Energy, 8700 kJ
-  - Energy, 8700 kJ: opened Energy
-- `054.png` normal: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
-  - Save: closed Energy, back to Goals
-  - (opened Energy again to carry on)
-- `055.png` normal: Settings › Goals › Protein, 110 g
-  - Protein, 110 g: opened Protein
-- `056.png` normal: Settings › Goals › Protein, 110 g › Save (back to Goals)
-  - Save: closed Protein, back to Goals
-  - (opened Protein again to carry on)
-- `057.png` normal: Settings › Goals › Carbs, 230 g
-  - Carbs, 230 g: opened Carbs
-- `058.png` normal: Settings › Goals › Carbs, 230 g › Save (back to Goals)
-  - Save: closed Carbs, back to Goals
-  - (opened Carbs again to carry on)
-- `059.png` normal: Settings › Goals › Fat, 70 g
-  - Fat, 70 g: opened Fat
-- `060.png` normal: Settings › Goals › Fat, 70 g › Save (back to Goals)
-  - Save: closed Fat, back to Goals
-  - (opened Fat again to carry on)
-- `061.png` normal: Settings › Goals › Dietary fibre, 30 g
-  - Dietary fibre, 30 g: opened Dietary fibre
-- `062.png` normal: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
-  - Save: closed Dietary fibre, back to Goals
-  - (opened Dietary fibre again to carry on)
-- `063.png` normal: Settings › Goals › Different goals on weekends (switched)
+- `072.png` normal: Settings › Goals › Steps, 8000
+  - Steps, 8000: opened Steps goal
+- `073.png` normal: Settings › Goals › Steps, 8000 › Save (back to Goals)
+  - Save: closed Steps goal, back to Goals
+  - (opened Steps goal again to carry on)
+- `074.png` normal: Settings › Goals › Move minutes, 30 min
+  - Move minutes, 30 min: opened Move minutes goal
+- `075.png` normal: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+  - Save: closed Move minutes goal, back to Goals
+  - (opened Move minutes goal again to carry on)
+- `076.png` normal: Settings › Goals › Water, 2.5 L
+  - Water, 2.5 L: opened Water goal
+- `077.png` normal: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+  - Save: closed Water goal, back to Goals
+  - (opened Water goal again to carry on)
+- `078.png` normal: Settings › Goals › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep goal
+- `079.png` normal: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+  - Save: closed Sleep goal, back to Goals
+  - (opened Sleep goal again to carry on)
+- `080.png` normal: Settings › Goals › Energy, 8700 kJ
+  - Energy, 8700 kJ: opened Energy goal
+- `081.png` normal: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
+  - Save: closed Energy goal, back to Goals
+  - (opened Energy goal again to carry on)
+- `082.png` normal: Settings › Goals › Protein, 110 g
+  - Protein, 110 g: opened Protein goal
+- `083.png` normal: Settings › Goals › Protein, 110 g › Save (back to Goals)
+  - Save: closed Protein goal, back to Goals
+  - (opened Protein goal again to carry on)
+- `084.png` normal: Settings › Goals › Carbs, 230 g
+  - Carbs, 230 g: opened Carbs goal
+- `085.png` normal: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+  - Save: closed Carbs goal, back to Goals
+  - (opened Carbs goal again to carry on)
+- `086.png` normal: Settings › Goals › Fat, 70 g
+  - Fat, 70 g: opened Fat goal
+- `087.png` normal: Settings › Goals › Fat, 70 g › Save (back to Goals)
+  - Save: closed Fat goal, back to Goals
+  - (opened Fat goal again to carry on)
+  - Dietary fibre, 30 g: did nothing on screen
+- `088.png` normal: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched on, then back
-- `064.png` normal: Settings › Goals › Weight you're aiming for, –
+- `089.png` normal: Settings › Goals › Weight you're aiming for, –
   - Weight you're aiming for, –: opened Weight you're aiming for
-- `065.png` normal: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+- `090.png` normal: Settings › Goals › Weight you're aiming for, – › Save (over the page)
   - Save: changed the page
   - Australia's movement guidelines: opened another app or Android's own screen
   - Australia's eating guidelines: opened another app or Android's own screen
-- `066.png` normal: Settings › Today
+- `091.png` normal: Settings › Today
   - Today: opened Today
-- `067.png` normal: Settings › Today › Edit Today
+- `092.png` normal: Settings › Today › Edit Today
   - Edit Today: opened Edit Today
-- `068.png` normal: Settings › Today › Edit Today › Steps (switched)
+- `093.png` normal: Settings › Today › Edit Today › Steps (switched)
   - Steps: switched on, then back
-- `069.png` normal: Settings › Today › Edit Today › Move minutes (switched)
+- `094.png` normal: Settings › Today › Edit Today › Move minutes (switched)
   - Move minutes: switched on, then back
-- `070.png` normal: Settings › Today › Edit Today › Water (switched)
+- `095.png` normal: Settings › Today › Edit Today › Water (switched)
   - Water: switched on, then back
-- `071.png` normal: Settings › Today › Edit Today › Energy (switched)
+- `096.png` normal: Settings › Today › Edit Today › Energy (switched)
   - Energy: switched (no change shown), then back
-- `072.png` normal: Settings › Today › Edit Today › Large (over the page)
+- `097.png` normal: Settings › Today › Edit Today › Large (over the page)
   - Large: changed the page
-- `073.png` normal: Settings › Today › Edit Today › Small (over the page)
+- `098.png` normal: Settings › Today › Edit Today › Small (over the page)
   - Small: changed the page
   - Move earlier: did nothing on screen
-- `074.png` normal: Settings › Today › Edit Today › Move later (over the page)
+- `099.png` normal: Settings › Today › Edit Today › Move later (over the page)
   - Move later: changed the page
-- `075.png` normal: Settings › Today › Edit Today › Food (switched)
+- `100.png` normal: Settings › Today › Edit Today › Food (switched)
   - Food: switched on, then back
-- `076.png` normal: Settings › Today › Edit Today › Sleep (switched)
+- `101.png` normal: Settings › Today › Edit Today › Sleep (switched)
   - Sleep: switched on, then back
-- `077.png` normal: Settings › Today › Edit Today › Save (back to Today)
+- `102.png` normal: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-- `078.png` normal: Settings › Food
-  - Food: opened Food
-- `079.png` normal: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
-  - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
-- `080.png` normal: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
-  - Save: closed Meals, back to Food
-  - (opened Meals again to carry on)
-- `081.png` normal: Settings › Food › Split energy across meals, Evenly (over the page)
-  - Split energy across meals, Evenly: opened a dialog
-- `082.png` normal: Settings › Food › Show amounts in grams first (switched)
-  - Show amounts in grams first: switched on, then back
-- `083.png` normal: Settings › Food › Energy, kJ · from Format
-  - Energy, kJ · from Format: opened Format
-- `084.png` normal: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
-  - Units, Region default: Metric: opened a dialog
-- `085.png` normal: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
-  - Temperature, Region default: Celsius (°C): opened a dialog
-- `086.png` normal: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (over the page)
-  - Currency, Region default: AUD: opened a dialog
-- `087.png` normal: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
-  - Thousands marks, $1,234.00: opened a dialog
-- `088.png` normal: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
-  - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `089.png` normal: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (over the page)
-  - Date format, Region default: 19/12/2026: opened a dialog
-- `090.png` normal: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
-  - Time format, Region default: 12-hour: opened a dialog
-- `091.png` normal: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
-  - First day of the week, Region default: Monday: opened a dialog
-- `092.png` normal: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
-  - Protein, fat, carbohydrate, sugars, fibre, sodium: switched (no change shown), then back
-- `093.png` normal: Settings › Food › Saturated fat (switched)
-  - Saturated fat: switched on, then back
-- `094.png` normal: Settings › Food › Calcium (switched)
-  - Calcium: switched on, then back
-- `095.png` normal: Settings › Food › Iron (switched)
-  - Iron: switched on, then back
-- `096.png` normal: Settings › Food › Potassium (switched)
-  - Potassium: switched on, then back
-- `097.png` normal: Settings › Food › Magnesium (switched)
-  - Magnesium: switched on, then back
-- `098.png` normal: Settings › Food › Vitamin D (switched)
-  - Vitamin D: switched on, then back
-- `099.png` normal: Settings › Food › Vitamin B12 (switched)
-  - Vitamin B12: switched on, then back
-- `100.png` normal: Settings › Food › Caffeine (switched)
-  - Caffeine: switched on, then back
-- `101.png` normal: Settings › Food › Fasting (switched)
-  - Fasting: switched on, then back
-  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
-- `102.png` normal: Settings › Food › Not for me (over the page)
-  - Not for me: changed the page
-- `103.png` normal: Settings › Food › Plan, 16:8 (over the page)
-  - Plan, 16:8: opened a dialog
-- `104.png` normal: Settings › Food › Australian food list, Built in (over the page)
-  - Australian food list, Built in: changed the page
-- `105.png` normal: Settings › Food › Open Food Facts (switched)
-  - Open Food Facts: switched on, then back
-- `106.png` normal: Settings › Water
+  - Food: did nothing on screen
+- `103.png` normal: Settings › Water
   - Water: opened Water
-- `107.png` normal: Settings › Water › Your drinks
+- `104.png` normal: Settings › Water › Your drinks
   - Your drinks: opened Edit drinks
-- `108.png` normal: Settings › Water › Your drinks › Glass, 250 mL
+- `105.png` normal: Settings › Water › Your drinks › Glass, 250 mL
   - Glass, 250 mL: opened Drink
-- `109.png` normal: Settings › Water › Your drinks › Bottle, 600 mL
+- `106.png` normal: Settings › Water › Your drinks › Bottle, 600 mL
   - Bottle, 600 mL: opened Drink
-- `110.png` normal: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
+- `107.png` normal: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
   - Coffee, 200 mL. 80 mg: opened Drink
-- `111.png` normal: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
+- `108.png` normal: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
   - Tea, 350 mL. 45 mg: opened Drink
-- `112.png` normal: Settings › Water › Your drinks › Add
+- `109.png` normal: Settings › Water › Your drinks › Add
   - Add: opened Drink
-- `113.png` normal: Settings › Water › Reminders (switched)
+- `110.png` normal: Settings › Water › Reminders (switched)
   - Reminders: switched on, then back
-- `114.png` normal: Settings › Water › Every, 2 h (over the page)
+- `111.png` normal: Settings › Water › Every, 2 h (over the page)
   - Every, 2 h: opened a dialog
-- `115.png` normal: Settings › Water › From, 8:00 am (over the page)
+- `112.png` normal: Settings › Water › From, 8:00 am (over the page)
   - From, 8:00 am: opened a dialog
-- `116.png` normal: Settings › Water › Until, 8:00 pm (over the page)
+- `113.png` normal: Settings › Water › Until, 8:00 pm (over the page)
   - Until, 8:00 pm: opened a dialog
-- `117.png` normal: Settings › Water › Not while asleep (switched)
+- `114.png` normal: Settings › Water › Not while asleep (switched)
   - Not while asleep: switched (no change shown), then back
-- `118.png` normal: Settings › Water › Stop once I reach my goal (switched)
+- `115.png` normal: Settings › Water › Stop once I reach my goal (switched)
   - Stop once I reach my goal: switched on, then back
-- `119.png` normal: Settings › Move and workouts
+- `116.png` normal: Settings › Move and workouts
   - Move and workouts: opened Move and workouts
-- `120.png` normal: Settings › Move and workouts › Count steps on this phone (switched)
+- `117.png` normal: Settings › Move and workouts › Count steps on this phone (switched)
   - Count steps on this phone: switched on, then back
-- `121.png` normal: Settings › Move and workouts › Move minutes count (over the page)
+- `118.png` normal: Settings › Move and workouts › Move minutes count (over the page)
   - Move minutes count: changed the page
-- `122.png` normal: Settings › Move and workouts › Goal reached notification (switched)
+- `119.png` normal: Settings › Move and workouts › Goal reached notification (switched)
   - Goal reached notification: switched on, then back
-- `123.png` normal: Settings › Sleep
+- `120.png` normal: Settings › Sleep
   - Sleep: opened Sleep
-- `124.png` normal: Settings › Sleep › Sleep, 8 h (over the page)
-  - Sleep, 8 h: changed the page
-  - (came back to Sleep, not Settings)
-  - (Back brought the walk to Settings again: carrying on)
-- `125.png` normal: Settings › Cycle
+- `121.png` normal: Settings › Sleep › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep goal
+- `122.png` normal: Settings › Sleep › Naps count towards sleep (switched)
+  - Naps count towards sleep: switched on, then back
+- `123.png` normal: Settings › Sleep › Show sleep stages (switched)
+  - Show sleep stages: switched on, then back
+- `124.png` normal: Settings › Sleep › Bedtime reminder (switched)
+  - Bedtime reminder: switched on, then back
+- `125.png` normal: Settings › Sleep › Time, 10:15 pm (over the page)
+  - Time, 10:15 pm: opened a dialog
+- `126.png` normal: Settings › Sleep › Remind me on, Every night (over the page)
+  - Remind me on, Every night: opened a dialog
+  - Where sleep comes from, Watch apps, then this phone, then you: did nothing on screen
+- `127.png` normal: Settings › Cycle
   - Cycle: opened Cycle
-- `126.png` normal: Settings › Cycle › Track my cycle (switched)
+- `128.png` normal: Settings › Cycle › Track my cycle (switched)
   - Track my cycle: switched on, then back
-- `127.png` normal: Settings › Cycle › Cancel (over the page)
+- `129.png` normal: Settings › Cycle › Cancel (over the page)
   - Cancel: changed the page
-- `128.png` normal: Settings › Cycle › What it's for, Know when my period's due (over the page)
+- `130.png` normal: Settings › Cycle › What it's for, Know when my period's due (over the page)
   - What it's for, Know when my period's due: opened a dialog
-- `129.png` normal: Settings › Cycle › Show fertile days (switched)
+- `131.png` normal: Settings › Cycle › Show fertile days (switched)
   - Show fertile days: switched on, then back
-- `130.png` normal: Settings › Cycle › Usual period length, 5 days (over the page)
+- `132.png` normal: Settings › Cycle › Usual period length, 5 days (over the page)
   - Usual period length, 5 days: opened a dialog
-- `131.png` normal: Settings › Cycle › Usual cycle length, 28 days (over the page)
+- `133.png` normal: Settings › Cycle › Usual cycle length, 28 days (over the page)
   - Usual cycle length, 28 days: opened a dialog
-- `132.png` normal: Settings › Cycle › Pause estimates, Off (over the page)
+- `134.png` normal: Settings › Cycle › Pause estimates, Off (over the page)
   - Pause estimates, Off: opened a dialog
-- `133.png` normal: Settings › Cycle › Log sex (switched)
+- `135.png` normal: Settings › Cycle › Log sex (switched)
   - Log sex: switched on, then back
-- `134.png` normal: Settings › Cycle › Period's due, 2 days before (over the page)
+- `136.png` normal: Settings › Cycle › Period's due, 2 days before (over the page)
   - Period's due, 2 days before: opened a dialog
-- `135.png` normal: Settings › Cycle › Pill reminder, Off (over the page)
+- `137.png` normal: Settings › Cycle › Pill reminder, Off (over the page)
   - Pill reminder, Off: opened a dialog
-- `136.png` normal: Settings › Cycle › Log your cycle, Off (over the page)
+- `138.png` normal: Settings › Cycle › Log your cycle, Off (over the page)
   - Log your cycle, Off: opened a dialog
-- `137.png` normal: Settings › Cycle › Keep cycle data on this phone only (switched)
+- `139.png` normal: Settings › Cycle › Keep cycle data on this phone only (switched)
   - Keep cycle data on this phone only: switched on, then back
-- `138.png` normal: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
+- `140.png` normal: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
   - Lock Cycle with fingerprint or PIN: switched on, then back
-- `139.png` normal: Settings › Cycle › Show on Today (switched)
+- `141.png` normal: Settings › Cycle › Show on Today (switched)
   - Show on Today: switched on, then back
-- `140.png` normal: Settings › Cycle › Read and write Health Connect (switched)
+- `142.png` normal: Settings › Cycle › Read and write Health Connect (switched)
   - Read and write Health Connect: switched on, then back
-- `141.png` normal: Settings › Cycle › Make a cycle report
+- `143.png` normal: Settings › Cycle › Make a cycle report
   - Make a cycle report: opened Make a cycle report
-- `142.png` normal: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
+- `144.png` normal: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
   - The last 3 cycles: switched on, then back
-- `143.png` normal: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
+- `145.png` normal: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
   - The last 6 cycles: switched (no change shown), then back
-- `144.png` normal: Settings › Cycle › Make a cycle report › Include notes (switched)
+- `146.png` normal: Settings › Cycle › Make a cycle report › Include notes (switched)
   - Include notes: switched on, then back
-- `145.png` normal: Settings › Cycle › Make a cycle report › Make PDF (over the page)
+- `147.png` normal: Settings › Cycle › Make a cycle report › Make PDF (over the page)
   - Make PDF: changed the page
   - (asked whether to save the changes: left without saving)
-- `146.png` normal: Settings › Watches and Health Connect
+- `148.png` normal: Settings › Watches and Health Connect
   - Watches and Health Connect: opened Watches and Health Connect
-- `147.png` normal: Settings › Watches and Health Connect › Read now (over the page)
+- `149.png` normal: Settings › Watches and Health Connect › Read now (over the page)
   - Read now: changed the page
   - Open Health Connect: did nothing on screen
-- `148.png` normal: Settings › Watches and Health Connect › Steps, distance and floors (switched)
+- `150.png` normal: Settings › Watches and Health Connect › Steps, distance and floors (switched)
   - Steps, distance and floors: switched on, then back
-- `149.png` normal: Settings › Watches and Health Connect › Workouts (switched)
+- `151.png` normal: Settings › Watches and Health Connect › Workouts (switched)
   - Workouts: switched on, then back
-- `150.png` normal: Settings › Watches and Health Connect › Sleep (switched)
+- `152.png` normal: Settings › Watches and Health Connect › Sleep (switched)
   - Sleep: switched on, then back
-- `151.png` normal: Settings › Watches and Health Connect › Weight and body fat (switched)
+- `153.png` normal: Settings › Watches and Health Connect › Weight and body fat (switched)
   - Weight and body fat: switched on, then back
-- `152.png` normal: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
+- `154.png` normal: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
   - Blood oxygen and blood pressure: switched on, then back
-- `153.png` normal: Settings › Watches and Health Connect › Water and food from other apps (switched)
+- `155.png` normal: Settings › Watches and Health Connect › Water and food from other apps (switched)
   - Water and food from other apps: switched on, then back
-- `154.png` normal: Settings › Watches and Health Connect › Food and water (switched)
-  - Food and water: switched (no change shown), then back
-- `155.png` normal: Settings › Watches and Health Connect › Weight (switched)
+- `156.png` normal: Settings › Watches and Health Connect › Food and water (switched)
+  - Food and water: switched on, then back
+- `157.png` normal: Settings › Watches and Health Connect › Weight (switched)
   - Weight: switched on, then back
-- `156.png` normal: Settings › Watches and Health Connect › Workouts you log (switched)
+- `158.png` normal: Settings › Watches and Health Connect › Workouts you log (switched)
   - Workouts you log: switched on, then back
   - Steps, Watch apps, then this phone, then you: did nothing on screen
   - Sleep, Watch apps, then this phone, then you: did nothing on screen
   - Weight, Watch apps, then this phone, then you: did nothing on screen
-- `157.png` normal: Settings › Watches and Health Connect › Read in the background (switched)
+- `159.png` normal: Settings › Watches and Health Connect › Read in the background (switched)
   - Read in the background: switched (no change shown), then back
   - Read further back than 30 days, Not allowed: did nothing on screen
-- `158.png` normal: Settings › Notifications
+- `160.png` normal: Settings › Notifications
   - Notifications: opened Notifications
-- `159.png` normal: Settings › Notifications › Water reminders (switched)
+- `161.png` normal: Settings › Notifications › Water reminders (switched)
   - Water reminders: switched on, then back
-- `160.png` normal: Settings › Notifications › Bedtime reminder (switched)
+- `162.png` normal: Settings › Notifications › Bedtime reminder (switched)
   - Bedtime reminder: switched on, then back
-- `161.png` normal: Settings › Notifications › Fasting done (switched)
+- `163.png` normal: Settings › Notifications › Fasting done (switched)
   - Fasting done: switched on, then back
-- `162.png` normal: Settings › Notifications › Goal reached (switched)
+- `164.png` normal: Settings › Notifications › Goal reached (switched)
   - Goal reached: switched on, then back
-- `163.png` normal: Settings › Notifications › Watch data problem (switched)
+- `165.png` normal: Settings › Notifications › Watch data problem (switched)
   - Watch data problem: switched on, then back
   - On the lock screen, Just “Health reminder”: did nothing on screen
-- `164.png` normal: Settings › Notifications › Cycle reminders
+- `166.png` normal: Settings › Notifications › Cycle reminders
   - Cycle reminders: opened Cycle
   - Notification settings: opened another app or Android's own screen
-- `165.png` normal: Settings › Permissions
+- `167.png` normal: Settings › Permissions
   - Permissions: opened Permissions
   - Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log: did nothing on screen
   - Read further back than 30 days, Not allowed. Shows your watch's older days in Trends: did nothing on screen
@@ -821,91 +959,107 @@ Made-up content: tools/screens-before.sh (done).
   - Notifications, Allowed. Reminders and a fast's end, when you turn them on: opened another app or Android's own screen
   - Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time: opened another app or Android's own screen
   - App permissions: opened another app or Android's own screen
-- `166.png` normal: Settings › Make it yours
+- `168.png` normal: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Add the Today widget: opened another app or Android's own screen
   - Add the Water widget: opened another app or Android's own screen
   - Add the Steps widget: opened another app or Android's own screen
-- `167.png` normal: Settings › Make it yours › Add the Quick Settings tile
+- `169.png` normal: Settings › Make it yours › Add the Quick Settings tile
   - Add the Quick Settings tile: opened 
-- `168.png` normal: Settings › Make it yours › Widget style, Match the app (over the page)
+- `170.png` normal: Settings › Make it yours › Widget style, Match the app (over the page)
   - Widget style, Match the app: opened a dialog
-- `169.png` normal: Settings › Make it yours › Theme, True black (over the page)
+- `171.png` normal: Settings › Make it yours › Theme, True black (over the page)
   - Theme, True black: opened a dialog
-- `170.png` normal: Settings › Make it yours › App colour (a list of 10)
+- `172.png` normal: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `171.png` normal: Settings › Make it yours › Accent (a list of 10)
+- `173.png` normal: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `172.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
+- `174.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched (no change shown), then back
-- `173.png` normal: Settings › Make it yours › Style, Plenty (over the page)
+- `175.png` normal: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `174.png` normal: Settings › Make it yours › Corners, Round (over the page)
+- `176.png` normal: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `175.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
+- `177.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
-- `176.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `178.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
-- `177.png` normal: Settings › Accessibility
+- `179.png` normal: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `178.png` normal: Settings › Accessibility › Text size, Normal (over the page)
+- `180.png` normal: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `179.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `181.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `180.png` normal: Settings › Accessibility › Bold text (switched)
+- `182.png` normal: Settings › Accessibility › Bold text (switched)
   - Bold text: switched on, then back
-- `181.png` normal: Settings › Accessibility › High contrast (switched)
+- `183.png` normal: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `182.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `184.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `183.png` normal: Settings › Accessibility › Easier reading spacing (switched)
+- `185.png` normal: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `184.png` normal: Settings › Accessibility › Show ticks on switches (switched)
+- `186.png` normal: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `185.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `187.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `186.png` normal: Settings › Accessibility › Bigger buttons (switched)
+- `188.png` normal: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `187.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `189.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `188.png` normal: Settings › Accessibility › No swiping (switched)
+- `190.png` normal: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `189.png` normal: Settings › Accessibility › Less motion (switched)
+- `191.png` normal: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `190.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `192.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `191.png` normal: Settings › Accessibility › Messages stay longer (switched)
+- `193.png` normal: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `192.png` normal: Settings › Language and region
+- `194.png` normal: Settings › Language and region
   - Language and region: opened Language and region
-- `193.png` normal: Settings › Language and region › Language, English (over the page)
+- `195.png` normal: Settings › Language and region › Language, English (over the page)
   - Language, English: opened a dialog
-- `194.png` normal: Settings › Language and region › Region, As the phone: Australia (over the page)
+- `196.png` normal: Settings › Language and region › Region, As the phone: Australia (over the page)
   - Region, As the phone: Australia: opened a dialog
-- `195.png` normal: Settings › Language and region › Format
+- `197.png` normal: Settings › Language and region › Format
   - Format: opened Format
-- `196.png` normal: Settings › Format
+- `198.png` normal: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `199.png` normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `200.png` normal: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `201.png` normal: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `202.png` normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `203.png` normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
+- `204.png` normal: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `205.png` normal: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `206.png` normal: Settings › Format
   - Format: opened Format
-- `197.png` normal: Settings › Privacy and security
+- `207.png` normal: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `198.png` normal: Settings › Privacy and security › App lock, Off (a list of 16)
+- `208.png` normal: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `199.png` normal: Settings › Privacy and security › Hide from screenshots (switched)
+- `209.png` normal: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `200.png` normal: Settings › Privacy and security › Open Food Facts (switched)
+- `210.png` normal: Settings › Privacy and security › Open Food Facts (switched)
   - Open Food Facts: switched on, then back
-- `201.png` normal: Settings › Privacy and security › Offline mode (switched)
+- `211.png` normal: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-- `202.png` normal: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `212.png` normal: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `203.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
+- `213.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `204.png` normal: Settings › Privacy and security › Share privately (switched)
+- `214.png` normal: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
-- `205.png` normal: Settings › Privacy and security › Plain file names (switched)
+- `215.png` normal: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
-- `206.png` normal: Settings › Help
+- `216.png` normal: Settings › Help
   - Help: opened Help
   - How do I get my watch's steps and sleep in?: did nothing on screen
   - How do I log a food?: did nothing on screen
@@ -916,7 +1070,7 @@ Made-up content: tools/screens-before.sh (done).
   - How do I keep my things safe?: did nothing on screen
   - How do I get updates?: did nothing on screen
   - More help on the web: opened another app or Android's own screen
-- `207.png` normal: Settings › About
+- `217.png` normal: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
