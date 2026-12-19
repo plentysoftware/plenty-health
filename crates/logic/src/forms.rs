@@ -473,12 +473,6 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
                 f.fields.push(note(&w("hl_goals_info")));
             }
         }
-        // a time of day kept in a setting (Settings › Sleep's bedtime reminder), on Plenty Core's time picker: its
-        // half-hour list was 49 choices long, past the screen sideways
-        "clock" => {
-            f.title = w("hl_bedtime_reminder");
-            f.fields = vec![time("t", &w("hl_time"))];
-        }
         "meals" => {
             f.title = w("hl_meals");
             f.fields = (0..6)
@@ -858,15 +852,6 @@ pub fn start(id: &str, k: &Kept, phone: &dyn Phone, energy: Energy) -> Answers {
                 "v",
                 v.map(|v| goal_shown(rest, v, energy)).unwrap_or_default(),
             );
-        }
-        "clock" => {
-            let m = k
-                .settings
-                .get(rest)
-                .as_i64()
-                .or_else(|| health::settings::default(rest).and_then(|v| v.as_i64()))
-                .unwrap_or(22 * 60);
-            set(&mut a, "t", m.to_string());
         }
         "meals" => {
             for (i, m) in k.settings.meals().into_iter().enumerate() {
@@ -1432,11 +1417,6 @@ pub fn save(
                 }
             }
             act::save_goals(k, phone);
-            Ok(None)
-        }
-        "clock" => {
-            let m: i64 = get("t").parse().map_err(|_| w("hl_need_number"))?;
-            act::set(k, phone, rest, json!(m.clamp(0, 24 * 60 - 1)));
             Ok(None)
         }
         "num" => {
