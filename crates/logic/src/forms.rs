@@ -461,7 +461,13 @@ pub fn form(id: &str, ans: &Answers, a: &Ask<'_>) -> Form {
         }
         "num" => {
             let key = id.strip_prefix("num:").unwrap_or("");
-            f.title = goal_word(key);
+            // "Sleep goal", not "Sleep": Settings › Sleep's own goal row opened a form with the page's own name, so
+            // the screens walk took it for the page (Screens 50407484009, large text)
+            f.title = if key.starts_with("goal.") && key != "goal.weight_g" {
+                crate::fill("hl_goal_title", &[&goal_word(key)])
+            } else {
+                goal_word(key)
+            };
             f.fields = vec![number("v", &goal_word(key), &goal_unit(key, a))];
             if key.starts_with("goal.") {
                 f.fields.push(note(&w("hl_goals_info")));

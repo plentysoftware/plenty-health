@@ -61,6 +61,17 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- Plenty Connect: the server's QR code holds a plentyconnect://join link, which the phone's camera opens
+             here; plenty-shell's PlentyOpen opens Health afresh with the link, and Health asks before joining -->
+        <activity android:name="org.plentysoftware.health.ConnectJoinActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" android:excludeFromRecents="true" android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="plentyconnect" android:host="join" />
+            </intent-filter>
+        </activity>
         <!-- why Health asks for health data (Health Connect requires this screen): plenty-shell opens Permissions -->
         <activity android:name="org.plentysoftware.shell.PlentyHealthRationale" android:exported="true"
             android:theme="@android:style/Theme.Translucent.NoTitleBar">
