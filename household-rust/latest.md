@@ -1,23 +1,15 @@
 # household-rust: failure
 
-- commit: 88f0588b19a402375184f11b069b54983fbf3a25
+- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897413
-- time: 2026-12-19T09:18:16Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117575
+- time: 2026-12-19T12:40:05Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: normal: Settings › Cycle
-walk: normal: Settings › Cycle › Track my cycle
-walk: normal: Settings › Cycle › Cancel
-walk: normal: Settings › Cycle › What it's for, Know when my period's due
-walk: normal: Settings › Cycle › Show fertile days
-walk: normal: Settings › Cycle › Usual period length, 5 days
-walk: normal: Settings › Cycle › Usual cycle length, 28 days
-walk: normal: Settings › Cycle › Pause estimates, Off
 walk: normal: Settings › Cycle › Log sex
 walk: normal: Settings › Cycle › Period's due, 2 days before
 walk: normal: Settings › Cycle › Pill reminder, Off
@@ -99,6 +91,14 @@ walk: normal: Settings › Language and region
 walk: normal: Settings › Language and region › Language, English
 walk: normal: Settings › Language and region › Region, As the phone: Australia
 walk: normal: Settings › Language and region › Format
+walk: normal: Settings › Language and region › Format › Units, Region default: Metric
+walk: normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
+walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Format
 walk: normal: Settings › Privacy and security
 walk: normal: Settings › Privacy and security › App lock, Off
@@ -127,7 +127,7 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-220 screenshots, 1 problems: out-reinstall/report.md
+203 screenshots, 1 problems: out-reinstall/report.md
 Every problem found (1, each printed as PROBLEM when found):
-  1. normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
+  1. normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 112.png)
 ```
