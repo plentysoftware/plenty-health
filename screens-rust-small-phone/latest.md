@@ -1,17 +1,15 @@
-# screens-rust-small-phone: success
+# screens-rust-small-phone: failure
 
-- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
+- commit: 88f0588b19a402375184f11b069b54983fbf3a25
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
-- time: 2026-12-19T04:11:39Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
+- time: 2026-12-19T07:51:55Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: small-phone: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
-walk: small-phone: Settings › Cycle
 walk: small-phone: Settings › Cycle › Track my cycle
 walk: small-phone: Settings › Cycle › Cancel
 walk: small-phone: Settings › Cycle › What it's for, Know when my period's due
@@ -129,5 +127,7 @@ walk: small-phone: Settings › About › What's new
 walk: small-phone: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: small-phone: Settings › About › Privacy
 walk: small-phone: Settings › Plenty Software
-214 screenshots, 0 problems: out/report.md
+222 screenshots, 1 problems: out/report.md
+Every problem found (1, each printed as PROBLEM when found):
+  1. small-phone: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
 ```
