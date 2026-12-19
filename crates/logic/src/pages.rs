@@ -134,6 +134,26 @@ fn half_hours() -> Vec<(Value, String)> {
         .collect()
 }
 
+/// The bedtime reminder's times: every half hour, with the one kept in its place among them (10:15 pm to start),
+/// not added at the end.
+fn bed_times(kept: i64) -> Vec<(Value, String)> {
+    let mut v = half_hours();
+    if !v.iter().any(|(x, _)| *x == Value::Int(kept)) {
+        let at = v
+            .iter()
+            .position(|(x, _)| matches!(x, Value::Int(m) if *m > kept))
+            .unwrap_or(v.len());
+        v.insert(
+            at,
+            (
+                Value::Int(kept),
+                clock_of(i32::try_from(kept).unwrap_or(1335)),
+            ),
+        );
+    }
+    v
+}
+
 fn int(s: &Settings, key: &str, none: i64) -> Value {
     Value::Int(s.int(key).unwrap_or(none))
 }
@@ -466,16 +486,12 @@ pub fn own_page(id: &str, s: &Settings, x: &Extra) -> Option<Page> {
                     Some(&w("hl_bedtime_reminder")),
                     vec![
                         t(s, "hl_bedtime_reminder", "sleep.bed_remind", None),
-                        // the time picker (a 49-choice list ran past the screen sideways, Screens 50432355336)
-                        action(
+                        choice(
                             &w("hl_time"),
                             None,
-                            "form:clock:sleep.bed_time",
-                            Some(&clock_of(
-                                s.int("sleep.bed_time")
-                                    .map_or(1335, |m| i32::try_from(m).unwrap_or(1335)),
-                            )),
-                            false,
+                            "sleep.bed_time",
+                            bed_times(s.int("sleep.bed_time").unwrap_or(1335)),
+                            int(s, "sleep.bed_time", 1335),
                         ),
                         choice(
                             &w("hl_remind_on"),
