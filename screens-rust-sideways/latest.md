@@ -1,15 +1,24 @@
 # screens-rust-sideways: success
 
-- commit: 88f0588b19a402375184f11b069b54983fbf3a25
+- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
-- time: 2026-12-19T07:45:41Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
+- time: 2026-12-19T10:37:30Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: sideways: Settings › Sleep › Bedtime reminder
+walk: sideways: Settings › Sleep › Time, 10:15 pm
+walk: sideways: Settings › Sleep › Time, 10:15 pm › Cancel
+walk: sideways: Settings › Sleep › Time, 10:15 pm › OK
+walk: sideways: Settings › Sleep › Time, 10:15 pm › Save
+walk: sideways: Settings › Sleep › Remind me on, Every night
+walk: sideways: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
+walk: sideways: Settings › Cycle
+walk: sideways: Settings › Cycle › Track my cycle
 walk: sideways: Settings › Cycle › Cancel
 walk: sideways: Settings › Cycle › What it's for, Know when my period's due
 walk: sideways: Settings › Cycle › Show fertile days
@@ -112,15 +121,6 @@ walk: sideways: Settings › Privacy and security › What this app sent. Nothin
 walk: sideways: Settings › Privacy and security › Share privately
 walk: sideways: Settings › Privacy and security › Plain file names
 walk: sideways: Settings › Help
-walk: sideways: Settings › Help › How do I get my watch's steps and sleep in?
-walk: sideways: Settings › Help › How do I log a food?
-walk: sideways: Settings › Help › Who can see my health records?
-walk: sideways: Settings › Help › Where's cycle tracking?
-walk: sideways: Settings › Help › Is it really free? What's the catch?
-walk: sideways: Settings › Help › Do I need a server or an account?
-walk: sideways: Settings › Help › How do I keep my things safe?
-walk: sideways: Settings › Help › How do I get updates?
-walk: sideways: Settings › Help › More help on the web
 walk: sideways: Settings › About
 walk: sideways: Settings › About › App version, 0.22.0
 walk: sideways: Settings › About › Core version, 0.33.0
@@ -129,5 +129,5 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-174 screenshots, 0 problems: out/report.md
+156 screenshots, 0 problems: out/report.md
 ```
