@@ -1,21 +1,18 @@
 # screens-rust: failure
 
-- commit: 88f0588b19a402375184f11b069b54983fbf3a25
+- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
-- time: 2026-12-19T07:48:35Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
+- time: 2026-12-19T10:57:50Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: normal: Settings › Sleep › Time, 10:15 pm › −5 min: Hour
-walk: normal: Settings › Sleep › Time, 10:15 pm › −5 min: Minute
-walk: normal: Settings › Sleep › Time, 10:15 pm › Cancel
 walk: normal: Settings › Sleep › Time, 10:15 pm › OK
 walk: normal: Settings › Sleep › Time, 10:15 pm › Save
-PROBLEM: normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 136.png)
+PROBLEM: normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
 RECOVERED: normal: back on Settings › Sleep, Time, 10:15 pm skipped, carrying on
 walk: normal: Settings › Sleep › Remind me on, Every night
 walk: normal: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
@@ -119,15 +116,18 @@ walk: normal: Settings › Privacy and security › What this app sent. Nothing 
 walk: normal: Settings › Privacy and security › Share privately
 walk: normal: Settings › Privacy and security › Plain file names
 walk: normal: Settings › Help
+walk: normal: Settings › Help › How do I get my watch's steps and sleep in?
+walk: normal: Settings › Help › How do I log a food?
+walk: normal: Settings › Help › Who can see my health records?
+walk: normal: Settings › Help › Where's cycle tracking?
+walk: normal: Settings › Help › Is it really free? What's the catch?
+walk: normal: Settings › Help › Do I need a server or an account?
+walk: normal: Settings › Help › How do I keep my things safe?
+walk: normal: Settings › Help › How do I get updates?
+walk: normal: Settings › Help › More help on the web
 walk: normal: Settings › About
-walk: normal: Settings › About › App version, 0.22.0
-walk: normal: Settings › About › Core version, 0.33.0
-walk: normal: Settings › About › Made by, Plenty Software
-walk: normal: Settings › About › What's new
-walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
-walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-219 screenshots, 1 problems: out/report.md
+221 screenshots, 1 problems: out/report.md
 Every problem found (1, each printed as PROBLEM when found):
-  1. normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 136.png)
+  1. normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
 ```
