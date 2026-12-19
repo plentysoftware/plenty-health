@@ -1,22 +1,15 @@
 # screens-rust-tablet: success
 
-- commit: 88f0588b19a402375184f11b069b54983fbf3a25
+- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
-- time: 2026-12-19T07:40:03Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
+- time: 2026-12-19T10:51:16Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: tablet: Settings › Sleep › Time, 10:15 pm › −5 min: Hour
-walk: tablet: Settings › Sleep › Time, 10:15 pm › −5 min: Minute
-walk: tablet: Settings › Sleep › Time, 10:15 pm › Cancel
-walk: tablet: Settings › Sleep › Time, 10:15 pm › OK
-walk: tablet: Settings › Sleep › Time, 10:15 pm › Save
-walk: tablet: Settings › Sleep › Remind me on, Every night
-walk: tablet: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: tablet: Settings › Cycle
 walk: tablet: Settings › Cycle › Track my cycle
 walk: tablet: Settings › Cycle › What it's for, Know when my period's due
@@ -66,6 +59,13 @@ walk: tablet: Settings › Notifications › On the lock screen, Just “Health 
 walk: tablet: Settings › Notifications › Cycle reminders
 walk: tablet: Settings › Notifications › Notification settings
 walk: tablet: Settings › Permissions
+walk: tablet: Settings › Permissions › Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log
+walk: tablet: Settings › Permissions › Read further back than 30 days, Not allowed. Shows your watch's older days in Trends
+walk: tablet: Settings › Permissions › Physical activity, Not allowed. Counts steps on this phone when no watch does
+walk: tablet: Settings › Permissions › Camera, Not allowed. Scans barcodes on food
+walk: tablet: Settings › Permissions › Notifications, Allowed. Reminders and a fast's end, when you turn them on
+walk: tablet: Settings › Permissions › Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time
+walk: tablet: Settings › Permissions › App permissions
 walk: tablet: Settings › Make it yours
 walk: tablet: Settings › Make it yours › Add the Today widget
 walk: tablet: Settings › Make it yours › Add the Water widget
@@ -129,5 +129,5 @@ walk: tablet: Settings › About › What's new
 walk: tablet: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: tablet: Settings › About › Privacy
 walk: tablet: Settings › Plenty Software
-221 screenshots, 0 problems: out/report.md
+223 screenshots, 0 problems: out/report.md
 ```
