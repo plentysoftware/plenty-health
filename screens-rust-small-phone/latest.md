@@ -1,16 +1,16 @@
 # screens-rust-small-phone: success
 
-- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
+- commit: 6febaeb6d127efeb0f45b9bcdfa4798d7852c3be
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484009
-- time: 2026-12-19T01:05:07Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50432355336
+- time: 2026-12-19T04:11:39Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: small-phone: Settings › Sleep › Sleep, 8 h
+walk: small-phone: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: small-phone: Settings › Cycle
 walk: small-phone: Settings › Cycle › Track my cycle
 walk: small-phone: Settings › Cycle › Cancel
@@ -129,5 +129,5 @@ walk: small-phone: Settings › About › What's new
 walk: small-phone: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: small-phone: Settings › About › Privacy
 walk: small-phone: Settings › Plenty Software
-206 screenshots, 0 problems: out/report.md
+214 screenshots, 0 problems: out/report.md
 ```
