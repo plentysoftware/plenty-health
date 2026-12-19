@@ -116,9 +116,10 @@ None open. Declan answered both on 17 Dec ("all yes"; see Decisions).
 
 ## Runs
 
-0.22.0 on `rust` at 58f24f7 (18 Dec):
-- Build 50268439070: green.
-- Screens 50268439172: red on Plenty Core's screens walker, not on Health. Sideways is green. Normal, dark, tablet, small-phone and large-text end the same way: a link that opens another app (Settings › Food's "Need to talk to someone? Butterfly Foundation · 1800 33 4673", or Settings › Goals' "Australia's movement guidelines" and "Australia's eating guidelines") opens the dialer or browser, and the walker doesn't get back into Health ("came back to , not Settings"). That's the walker's return-to-app fault, fixed on Core branch `core-0320` (d47e84f) and coming with v0.32.0. It isn't worked around in the app; the submodule stays at 43bf3ad until v0.32.0 is out, then moves and Screens runs again.
-- Fixed on the way (58f24f7): a drink's form is called Drink, not Edit drinks (it shared the list's name, so the walk took the form for the list and stopped; dark and sideways in Screens 50250129776).
-- Earlier: Build 50250129870 green and Screens 50250129776 red (same walker fault, plus the drink form) at 6e43658.
-- Household: none yet; waits for Core 0.33.0's Join flow (PR #15).
+0.22.0 on Plenty Core v0.33.0, `rust` at 49048c9 (20 Dec):
+- Build 50488619677: green.
+- Household 50488619871: green, both walks (joined from the link; then reinstalled, joined with a new code and walked again).
+- Screens 50488619689: green on normal, dark, tablet and small phone; red on two, both where the walk leaves Health and doesn't get back:
+  - large text: Settings › Goals' "Australia's movement guidelines" and "Australia's eating guidelines" open the browser, and the walk comes back to the home screen with Health gone (six runs out of six on large text, never on the other five screens). Health opens links through Plenty Core's `files::open_link`; for Plenty Core's screens walker (return from the browser).
+  - sideways: Settings › Sleep › Time (the bedtime reminder's half-hour list): after the list the walk finds Android's Phone app in front (left from Settings › Food's Butterfly Foundation number), with Health gone; passed sideways once, failed three times; never on the other screens. No crash in the log.
+- Rounds on the way: 8f1432f (Build 50407484133, Screens 50407484009, Household 50407484154: the join link had no Join button, a goal form named as its page); 6febaeb (50432355377, 50432355336, 50432355280: What this app sends blank once joined, the bedtime list); 88f0588 and 0bbf06b (a time-picker form for the bedtime time, taken out).
