@@ -2,7 +2,7 @@
 
 ## Problems
 
-- small-phone: the walk didn't come back to Settings (it ended on another app)
+None.
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
@@ -13,143 +13,141 @@ Made-up content: tools/screens-before.sh (done).
 - `002.png` small-phone: first open 2
 - `003.png` small-phone: first open 3
 - `004.png` small-phone: first open 4
-- `005.png` small-phone: main screen
-- `006.png` small-phone: the Food tab
+- `005.png` small-phone: Join Plenty Connect
+- `006.png` small-phone: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `007.png` small-phone: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `008.png` small-phone: main screen
+- `009.png` small-phone: the Food tab
   - Food tab: pictured
-- `007.png` small-phone: the Move tab
+- `010.png` small-phone: the Move tab
   - Move tab: pictured
-- `008.png` small-phone: the Sleep tab
+- `011.png` small-phone: the Sleep tab
   - Sleep tab: pictured
-- `009.png` small-phone: the Trends tab
+- `012.png` small-phone: the Trends tab
   - Trends tab: pictured
-- `010.png` small-phone: Settings
-- `011.png` small-phone: Settings › Plenty Connect
+- `013.png` small-phone: Settings
+- `014.png` small-phone: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `012.png` small-phone: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `013.png` small-phone: Settings › Other ways to sync
+- `015.png` small-phone: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `016.png` small-phone: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `014.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
+- `017.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `015.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `018.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `016.png` small-phone: Settings › Your data
+- `019.png` small-phone: Settings › Your data
   - Your data: opened Your data
-- `017.png` small-phone: Settings › Your data › Choose what to export
+- `020.png` small-phone: Settings › Your data › Choose what to export
   - Choose what to export: opened Choose what to export
-- `018.png` small-phone: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
+- `021.png` small-phone: Settings › Your data › Choose what to export › Your food, water, weight, sleep and workouts (switched)
   - Your food, water, weight, sleep and workouts: switched on, then back
-- `019.png` small-phone: Settings › Your data › Choose what to export › Cycle data (switched)
+- `022.png` small-phone: Settings › Your data › Choose what to export › Cycle data (switched)
   - Cycle data: switched on, then back
-- `020.png` small-phone: Settings › Your data › Choose what to export › Your settings (switched)
+- `023.png` small-phone: Settings › Your data › Choose what to export › Your settings (switched)
   - Your settings: switched on, then back
   - Export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `021.png` small-phone: Settings › Your data › Transfer between devices
+- `024.png` small-phone: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `022.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `025.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: opened another app or Android's own screen
-- `023.png` small-phone: Settings › Your data › Transfer between devices › OK (over the page)
-  - OK: changed the page
   - Bring in an Apple Health export: opened another app or Android's own screen
   - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
   - Bring in from openScale (CSV): opened another app or Android's own screen
   - Bring in weights (CSV): opened another app or Android's own screen
   - Export food diary as CSV: opened another app or Android's own screen
-- `024.png` small-phone: Settings › Your data › What's stored (over the page)
+- `026.png` small-phone: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `025.png` small-phone: Settings › Backups
+- `027.png` small-phone: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 10 minutes ago: opened another app or Android's own screen
-- `026.png` small-phone: Settings › Recycle bin
+  - Back up now, 11 minutes ago: opened another app or Android's own screen
+- `028.png` small-phone: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `027.png` small-phone: Settings › Recycle bin › Use the recycle bin (switched)
+- `029.png` small-phone: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `028.png` small-phone: Settings › You
+- `030.png` small-phone: Settings › You
   - You: opened You
-- `029.png` small-phone: Settings › You › Your name, –
+- `031.png` small-phone: Settings › You › Your name, –
   - Your name, –: opened About you
-- `030.png` small-phone: Settings › You › Your name, – › Female (switched)
+- `032.png` small-phone: Settings › You › Your name, – › Female (switched)
   - Female: switched on, then back
-- `031.png` small-phone: Settings › You › Your name, – › Male (switched)
+- `033.png` small-phone: Settings › You › Your name, – › Male (switched)
   - Male: switched on, then back
-- `032.png` small-phone: Settings › You › Your name, – › Intersex (switched)
+- `034.png` small-phone: Settings › You › Your name, – › Intersex (switched)
   - Intersex: switched on, then back
-- `033.png` small-phone: Settings › You › Your name, – › Write your own (switched)
+- `035.png` small-phone: Settings › You › Your name, – › Write your own (switched)
   - Write your own: switched on, then back
-- `034.png` small-phone: Settings › You › Your name, – › Woman (switched)
+- `036.png` small-phone: Settings › You › Your name, – › Woman (switched)
   - Woman: switched on, then back
-- `035.png` small-phone: Settings › You › Your name, – › Man (switched)
+- `037.png` small-phone: Settings › You › Your name, – › Man (switched)
   - Man: switched on, then back
-- `036.png` small-phone: Settings › You › Your name, – › Non-binary (switched)
+- `038.png` small-phone: Settings › You › Your name, – › Non-binary (switched)
   - Non-binary: switched on, then back
-- `037.png` small-phone: Settings › You › Your name, – › Save (back to You)
+- `039.png` small-phone: Settings › You › Your name, – › Save (back to You)
   - Save: closed About you, back to You
   - (opened About you again to carry on)
-- `038.png` small-phone: Settings › You › Birthday, –
+- `040.png` small-phone: Settings › You › Birthday, –
   - Birthday, –: opened About you
-- `039.png` small-phone: Settings › You › Sex, Female
+- `041.png` small-phone: Settings › You › Sex, Female
   - Sex, Female: opened About you
-- `040.png` small-phone: Settings › You › Gender, Woman
+- `042.png` small-phone: Settings › You › Gender, Woman
   - Gender, Woman: opened About you
-- `041.png` small-phone: Settings › You › Height, –
+- `043.png` small-phone: Settings › You › Height, –
   - Height, –: opened About you
-- `042.png` small-phone: Settings › You › Step length, –
+- `044.png` small-phone: Settings › You › Step length, –
   - Step length, –: opened About you
-- `043.png` small-phone: Settings › Goals
+- `045.png` small-phone: Settings › Goals
   - Goals: opened Goals
-- `044.png` small-phone: Settings › Goals › Day starts at, 12:00 am (a list of 9)
-  - Day starts at, 12:00 am: opened a list of 9 choices
-- `045.png` small-phone: Settings › Goals › Steps, 8000
+- `046.png` small-phone: Settings › Goals › Day starts at, 12:00 am (over the page)
+  - Day starts at, 12:00 am: opened a dialog
+- `047.png` small-phone: Settings › Goals › Steps, 8000
   - Steps, 8000: opened Steps
-- `046.png` small-phone: Settings › Goals › Steps, 8000 › Save (back to Goals)
+- `048.png` small-phone: Settings › Goals › Steps, 8000 › Save (back to Goals)
   - Save: closed Steps, back to Goals
   - (opened Steps again to carry on)
-- `047.png` small-phone: Settings › Goals › Move minutes, 30 min
+- `049.png` small-phone: Settings › Goals › Move minutes, 30 min
   - Move minutes, 30 min: opened Move minutes
-- `048.png` small-phone: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+- `050.png` small-phone: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
   - Save: closed Move minutes, back to Goals
   - (opened Move minutes again to carry on)
-- `049.png` small-phone: Settings › Goals › Water, 2.5 L
+- `051.png` small-phone: Settings › Goals › Water, 2.5 L
   - Water, 2.5 L: opened Water
-- `050.png` small-phone: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+- `052.png` small-phone: Settings › Goals › Water, 2.5 L › Save (back to Goals)
   - Save: closed Water, back to Goals
   - (opened Water again to carry on)
-- `051.png` small-phone: Settings › Goals › Sleep, 8 h
+- `053.png` small-phone: Settings › Goals › Sleep, 8 h
   - Sleep, 8 h: opened Sleep
-- `052.png` small-phone: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+- `054.png` small-phone: Settings › Goals › Sleep, 8 h › Save (back to Goals)
   - Save: closed Sleep, back to Goals
   - (opened Sleep again to carry on)
-- `053.png` small-phone: Settings › Goals › Energy, 8700 kJ
+- `055.png` small-phone: Settings › Goals › Energy, 8700 kJ
   - Energy, 8700 kJ: opened Energy
-- `054.png` small-phone: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
+- `056.png` small-phone: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
   - Save: closed Energy, back to Goals
   - (opened Energy again to carry on)
-- `055.png` small-phone: Settings › Goals › Protein, 110 g
+- `057.png` small-phone: Settings › Goals › Protein, 110 g
   - Protein, 110 g: opened Protein
-- `056.png` small-phone: Settings › Goals › Protein, 110 g › Save (back to Goals)
+- `058.png` small-phone: Settings › Goals › Protein, 110 g › Save (back to Goals)
   - Save: closed Protein, back to Goals
   - (opened Protein again to carry on)
-- `057.png` small-phone: Settings › Goals › Carbs, 230 g
+- `059.png` small-phone: Settings › Goals › Carbs, 230 g
   - Carbs, 230 g: opened Carbs
-- `058.png` small-phone: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+- `060.png` small-phone: Settings › Goals › Carbs, 230 g › Save (back to Goals)
   - Save: closed Carbs, back to Goals
   - (opened Carbs again to carry on)
-- `059.png` small-phone: Settings › Goals › Fat, 70 g
+- `061.png` small-phone: Settings › Goals › Fat, 70 g
   - Fat, 70 g: opened Fat
-- `060.png` small-phone: Settings › Goals › Fat, 70 g › Save (back to Goals)
+- `062.png` small-phone: Settings › Goals › Fat, 70 g › Save (back to Goals)
   - Save: closed Fat, back to Goals
   - (opened Fat again to carry on)
-- `061.png` small-phone: Settings › Goals › Dietary fibre, 30 g
-  - Dietary fibre, 30 g: opened Dietary fibre
-- `062.png` small-phone: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
-  - Save: closed Dietary fibre, back to Goals
-  - (opened Dietary fibre again to carry on)
+  - Dietary fibre, 30 g: did nothing on screen
 - `063.png` small-phone: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched on, then back
 - `064.png` small-phone: Settings › Goals › Weight you're aiming for, –
@@ -201,14 +199,14 @@ Made-up content: tools/screens-before.sh (done).
   - Units, Region default: Metric: opened a dialog
 - `085.png` small-phone: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `086.png` small-phone: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (a list of 9)
-  - Currency, Region default: AUD: opened a list of 9 choices
+- `086.png` small-phone: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
 - `087.png` small-phone: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
 - `088.png` small-phone: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `089.png` small-phone: Settings › Food › Energy, kJ · from Format › Date format, Region default: 18/12/2026 (a list of 9)
-  - Date format, Region default: 18/12/2026: opened a list of 9 choices
+- `089.png` small-phone: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
 - `090.png` small-phone: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
 - `091.png` small-phone: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
@@ -234,4 +232,252 @@ Made-up content: tools/screens-before.sh (done).
 - `101.png` small-phone: Settings › Food › Fasting (switched)
   - Fasting: switched on, then back
   - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
-  - (came back to , not Settings)
+- `102.png` small-phone: Settings › Food › Not for me (over the page)
+  - Not for me: changed the page
+- `103.png` small-phone: Settings › Food › Plan, 16:8 (over the page)
+  - Plan, 16:8: opened a dialog
+- `104.png` small-phone: Settings › Food › Australian food list, Built in (over the page)
+  - Australian food list, Built in: changed the page
+- `105.png` small-phone: Settings › Food › Open Food Facts (switched)
+  - Open Food Facts: switched on, then back
+- `106.png` small-phone: Settings › Water
+  - Water: opened Water
+- `107.png` small-phone: Settings › Water › Your drinks
+  - Your drinks: opened Edit drinks
+- `108.png` small-phone: Settings › Water › Your drinks › Glass, 250 mL
+  - Glass, 250 mL: opened Drink
+- `109.png` small-phone: Settings › Water › Your drinks › Bottle, 600 mL
+  - Bottle, 600 mL: opened Drink
+- `110.png` small-phone: Settings › Water › Your drinks › Coffee, 200 mL. 80 mg
+  - Coffee, 200 mL. 80 mg: opened Drink
+- `111.png` small-phone: Settings › Water › Your drinks › Tea, 350 mL. 45 mg
+  - Tea, 350 mL. 45 mg: opened Drink
+- `112.png` small-phone: Settings › Water › Your drinks › Add
+  - Add: opened Drink
+- `113.png` small-phone: Settings › Water › Reminders (switched)
+  - Reminders: switched on, then back
+- `114.png` small-phone: Settings › Water › Every, 2 h (over the page)
+  - Every, 2 h: opened a dialog
+- `115.png` small-phone: Settings › Water › From, 8:00 am (over the page)
+  - From, 8:00 am: opened a dialog
+- `116.png` small-phone: Settings › Water › Until, 8:00 pm (over the page)
+  - Until, 8:00 pm: opened a dialog
+- `117.png` small-phone: Settings › Water › Not while asleep (switched)
+  - Not while asleep: switched (no change shown), then back
+- `118.png` small-phone: Settings › Water › Stop once I reach my goal (switched)
+  - Stop once I reach my goal: switched on, then back
+- `119.png` small-phone: Settings › Move and workouts
+  - Move and workouts: opened Move and workouts
+- `120.png` small-phone: Settings › Move and workouts › Count steps on this phone (switched)
+  - Count steps on this phone: switched on, then back
+- `121.png` small-phone: Settings › Move and workouts › Move minutes count (over the page)
+  - Move minutes count: changed the page
+- `122.png` small-phone: Settings › Move and workouts › Goal reached notification (switched)
+  - Goal reached notification: switched on, then back
+- `123.png` small-phone: Settings › Sleep
+  - Sleep: opened Sleep
+- `124.png` small-phone: Settings › Sleep › Sleep, 8 h (over the page)
+  - Sleep, 8 h: changed the page
+  - (came back to Sleep, not Settings)
+  - (Back brought the walk to Settings again: carrying on)
+- `125.png` small-phone: Settings › Cycle
+  - Cycle: opened Cycle
+- `126.png` small-phone: Settings › Cycle › Track my cycle (switched)
+  - Track my cycle: switched on, then back
+- `127.png` small-phone: Settings › Cycle › Cancel (over the page)
+  - Cancel: changed the page
+- `128.png` small-phone: Settings › Cycle › What it's for, Know when my period's due (over the page)
+  - What it's for, Know when my period's due: opened a dialog
+- `129.png` small-phone: Settings › Cycle › Show fertile days (switched)
+  - Show fertile days: switched on, then back
+- `130.png` small-phone: Settings › Cycle › Usual period length, 5 days (over the page)
+  - Usual period length, 5 days: opened a dialog
+- `131.png` small-phone: Settings › Cycle › Usual cycle length, 28 days (over the page)
+  - Usual cycle length, 28 days: opened a dialog
+- `132.png` small-phone: Settings › Cycle › Pause estimates, Off (over the page)
+  - Pause estimates, Off: opened a dialog
+- `133.png` small-phone: Settings › Cycle › Log sex (switched)
+  - Log sex: switched on, then back
+- `134.png` small-phone: Settings › Cycle › Period's due, 2 days before (over the page)
+  - Period's due, 2 days before: opened a dialog
+- `135.png` small-phone: Settings › Cycle › Pill reminder, Off (over the page)
+  - Pill reminder, Off: opened a dialog
+- `136.png` small-phone: Settings › Cycle › Log your cycle, Off (over the page)
+  - Log your cycle, Off: opened a dialog
+- `137.png` small-phone: Settings › Cycle › Keep cycle data on this phone only (switched)
+  - Keep cycle data on this phone only: switched on, then back
+- `138.png` small-phone: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
+  - Lock Cycle with fingerprint or PIN: switched on, then back
+- `139.png` small-phone: Settings › Cycle › Show on Today (switched)
+  - Show on Today: switched on, then back
+- `140.png` small-phone: Settings › Cycle › Read and write Health Connect (switched)
+  - Read and write Health Connect: switched on, then back
+- `141.png` small-phone: Settings › Cycle › Make a cycle report
+  - Make a cycle report: opened Make a cycle report
+- `142.png` small-phone: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
+  - The last 3 cycles: switched on, then back
+- `143.png` small-phone: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
+  - The last 6 cycles: switched (no change shown), then back
+- `144.png` small-phone: Settings › Cycle › Make a cycle report › The last 12 cycles (switched)
+  - The last 12 cycles: switched on, then back
+- `145.png` small-phone: Settings › Cycle › Make a cycle report › Include notes (switched)
+  - Include notes: switched on, then back
+- `146.png` small-phone: Settings › Cycle › Make a cycle report › Make PDF (over the page)
+  - Make PDF: changed the page
+  - (asked whether to save the changes: left without saving)
+- `147.png` small-phone: Settings › Watches and Health Connect
+  - Watches and Health Connect: opened Watches and Health Connect
+- `148.png` small-phone: Settings › Watches and Health Connect › Read now (over the page)
+  - Read now: changed the page
+  - Open Health Connect: did nothing on screen
+- `149.png` small-phone: Settings › Watches and Health Connect › Steps, distance and floors (switched)
+  - Steps, distance and floors: switched (no change shown), then back
+- `150.png` small-phone: Settings › Watches and Health Connect › Workouts (switched)
+  - Workouts: switched on, then back
+- `151.png` small-phone: Settings › Watches and Health Connect › Sleep (switched)
+  - Sleep: switched on, then back
+- `152.png` small-phone: Settings › Watches and Health Connect › Weight and body fat (switched)
+  - Weight and body fat: switched (no change shown), then back
+- `153.png` small-phone: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
+  - Blood oxygen and blood pressure: switched on, then back
+- `154.png` small-phone: Settings › Watches and Health Connect › Water and food from other apps (switched)
+  - Water and food from other apps: switched on, then back
+- `155.png` small-phone: Settings › Watches and Health Connect › Food and water (switched)
+  - Food and water: switched on, then back
+- `156.png` small-phone: Settings › Watches and Health Connect › Weight (switched)
+  - Weight: switched on, then back
+- `157.png` small-phone: Settings › Watches and Health Connect › Workouts you log (switched)
+  - Workouts you log: switched on, then back
+  - Steps, Watch apps, then this phone, then you: did nothing on screen
+  - Sleep, Watch apps, then this phone, then you: did nothing on screen
+  - Weight, Watch apps, then this phone, then you: did nothing on screen
+- `158.png` small-phone: Settings › Watches and Health Connect › Read in the background (switched)
+  - Read in the background: switched on, then back
+  - Read further back than 30 days, Not allowed: did nothing on screen
+- `159.png` small-phone: Settings › Notifications
+  - Notifications: opened Notifications
+- `160.png` small-phone: Settings › Notifications › Water reminders (switched)
+  - Water reminders: switched on, then back
+- `161.png` small-phone: Settings › Notifications › Bedtime reminder (switched)
+  - Bedtime reminder: switched on, then back
+- `162.png` small-phone: Settings › Notifications › Fasting done (switched)
+  - Fasting done: switched on, then back
+- `163.png` small-phone: Settings › Notifications › Goal reached (switched)
+  - Goal reached: switched on, then back
+- `164.png` small-phone: Settings › Notifications › Watch data problem (switched)
+  - Watch data problem: switched on, then back
+  - On the lock screen, Just “Health reminder”: did nothing on screen
+- `165.png` small-phone: Settings › Notifications › Cycle reminders
+  - Cycle reminders: opened Cycle
+  - Notification settings: opened another app or Android's own screen
+- `166.png` small-phone: Settings › Permissions
+  - Permissions: opened Permissions
+  - Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log: did nothing on screen
+  - Read further back than 30 days, Not allowed. Shows your watch's older days in Trends: did nothing on screen
+  - Physical activity, Not allowed. Counts steps on this phone when no watch does: opened another app or Android's own screen
+  - Camera, Not allowed. Scans barcodes on food: did nothing on screen
+  - Notifications, Allowed. Reminders and a fast's end, when you turn them on: opened another app or Android's own screen
+  - Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time: opened another app or Android's own screen
+  - App permissions: opened another app or Android's own screen
+- `167.png` small-phone: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Today widget: opened another app or Android's own screen
+  - Add the Water widget: did nothing on screen
+  - Add the Steps widget: opened another app or Android's own screen
+- `168.png` small-phone: Settings › Make it yours › Add the Quick Settings tile
+  - Add the Quick Settings tile: opened 
+  - Widget style, Match the app: did nothing on screen
+- `169.png` small-phone: Settings › Make it yours › Theme, True black (over the page)
+  - Theme, True black: opened a dialog
+- `170.png` small-phone: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `171.png` small-phone: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `172.png` small-phone: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `173.png` small-phone: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `174.png` small-phone: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `175.png` small-phone: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+  - Names under the tabs, Always: did nothing on screen
+- `176.png` small-phone: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `177.png` small-phone: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `178.png` small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `179.png` small-phone: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `180.png` small-phone: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `181.png` small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `182.png` small-phone: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `183.png` small-phone: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `184.png` small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `185.png` small-phone: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `186.png` small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `187.png` small-phone: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `188.png` small-phone: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `189.png` small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `190.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+- `191.png` small-phone: Settings › Language and region
+  - Language and region: opened Language and region
+- `192.png` small-phone: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `193.png` small-phone: Settings › Language and region › Region, As the phone: Australia (over the page)
+  - Region, As the phone: Australia: opened a dialog
+- `194.png` small-phone: Settings › Language and region › Format
+  - Format: opened Format
+- `195.png` small-phone: Settings › Format
+  - Format: opened Format
+- `196.png` small-phone: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `197.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `198.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `199.png` small-phone: Settings › Privacy and security › Open Food Facts (switched)
+  - Open Food Facts: switched on, then back
+- `200.png` small-phone: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `201.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `202.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `203.png` small-phone: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `204.png` small-phone: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `205.png` small-phone: Settings › Help
+  - Help: opened Help
+  - How do I get my watch's steps and sleep in?: did nothing on screen
+  - How do I log a food?: did nothing on screen
+  - Who can see my health records?: did nothing on screen
+  - Where's cycle tracking?: did nothing on screen
+  - Is it really free? What's the catch?: did nothing on screen
+  - Do I need a server or an account?: did nothing on screen
+  - How do I keep my things safe?: did nothing on screen
+  - How do I get updates?: did nothing on screen
+  - More help on the web: opened another app or Android's own screen
+- `206.png` small-phone: Settings › About
+  - About: opened About
+  - App version, 0.22.0: did nothing on screen
+  - Core version, 0.33.0: did nothing on screen
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
