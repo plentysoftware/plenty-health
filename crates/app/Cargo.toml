@@ -25,10 +25,10 @@ plenty-nutrition = { path = "../../plenty-core/crates/plenty-nutrition" }
 plenty-codes = { path = "../../plenty-core/crates/plenty-codes" }
 rusqlite = { version = "0.37", features = ["bundled"] }
 serde_json = { version = "1", features = ["preserve_order"] }
-slint = { path = "/home/dev/plenty/trial-deps/slint-a11y-a7e339888/api/rs/slint", default-features = false, features = ["std", "compat-1-2", "backend-android-activity-06", "accessibility", "renderer-femtovg"] }
+slint = { path = "../../../trial-deps/slint-a11y-a7e339888/api/rs/slint", default-features = false, features = ["std", "compat-1-2", "backend-android-activity-06", "accessibility", "renderer-femtovg"] }
 
 [build-dependencies]
-slint-build = { path = "/home/dev/plenty/trial-deps/slint-a11y-a7e339888/api/rs/build" }
+slint-build = { path = "../../../trial-deps/slint-a11y-a7e339888/api/rs/build" }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
 
 [lints.rust]

@@ -52,7 +52,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/slint" && tar -xzf slint.tgz -C "$RUNNER_TEMP/slint" --strip-components=1
           # the privacy round's private keyboard (Plenty Core 0.30.0)
           bash plenty-core/tools/slint-private-keyboard.sh "$RUNNER_TEMP/slint"
-          sed -i "s#/home/dev/plenty/trial-deps/slint-a11y-a7e339888#$RUNNER_TEMP/slint#g" crates/app/Cargo.toml
+          sed -i "s#[^\"]*trial-deps/slint-a11y-a7e339888#$RUNNER_TEMP/slint#g" crates/app/Cargo.toml
       - name: Android's platform 36, Rust for Android
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" > /dev/null
