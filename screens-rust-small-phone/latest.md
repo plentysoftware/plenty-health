@@ -1,15 +1,24 @@
 # screens-rust-small-phone: failure
 
-- commit: 88f0588b19a402375184f11b069b54983fbf3a25
+- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50452897351
-- time: 2026-12-19T07:51:55Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
+- time: 2026-12-19T10:57:41Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: small-phone: Settings › Sleep › Time, 10:15 pm › −5 min: Minute
+walk: small-phone: Settings › Sleep › Time, 10:15 pm › Cancel
+walk: small-phone: Settings › Sleep › Time, 10:15 pm › OK
+walk: small-phone: Settings › Sleep › Time, 10:15 pm › Save
+PROBLEM: small-phone: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
+RECOVERED: small-phone: back on Settings › Sleep, Time, 10:15 pm skipped, carrying on
+walk: small-phone: Settings › Sleep › Remind me on, Every night
+walk: small-phone: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
+walk: small-phone: Settings › Cycle
 walk: small-phone: Settings › Cycle › Track my cycle
 walk: small-phone: Settings › Cycle › Cancel
 walk: small-phone: Settings › Cycle › What it's for, Know when my period's due
@@ -110,15 +119,6 @@ walk: small-phone: Settings › Privacy and security › What this app sent. Not
 walk: small-phone: Settings › Privacy and security › Share privately
 walk: small-phone: Settings › Privacy and security › Plain file names
 walk: small-phone: Settings › Help
-walk: small-phone: Settings › Help › How do I get my watch's steps and sleep in?
-walk: small-phone: Settings › Help › How do I log a food?
-walk: small-phone: Settings › Help › Who can see my health records?
-walk: small-phone: Settings › Help › Where's cycle tracking?
-walk: small-phone: Settings › Help › Is it really free? What's the catch?
-walk: small-phone: Settings › Help › Do I need a server or an account?
-walk: small-phone: Settings › Help › How do I keep my things safe?
-walk: small-phone: Settings › Help › How do I get updates?
-walk: small-phone: Settings › Help › More help on the web
 walk: small-phone: Settings › About
 walk: small-phone: Settings › About › App version, 0.22.0
 walk: small-phone: Settings › About › Core version, 0.33.0
@@ -127,7 +127,7 @@ walk: small-phone: Settings › About › What's new
 walk: small-phone: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: small-phone: Settings › About › Privacy
 walk: small-phone: Settings › Plenty Software
-222 screenshots, 1 problems: out/report.md
+220 screenshots, 1 problems: out/report.md
 Every problem found (1, each printed as PROBLEM when found):
   1. small-phone: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
 ```

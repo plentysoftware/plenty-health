@@ -434,79 +434,68 @@ Made-up content: tools/screens-before.sh (done).
   - Corners, Round: opened a dialog
 - `190.png` small-phone: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
-- `191.png` small-phone: Settings › Make it yours › Names under the tabs, Always (over the page)
-  - Names under the tabs, Always: opened a dialog
-- `192.png` small-phone: Settings › Accessibility
+  - Names under the tabs, Always: did nothing on screen
+- `191.png` small-phone: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `193.png` small-phone: Settings › Accessibility › Text size, Normal (over the page)
+- `192.png` small-phone: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `194.png` small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `193.png` small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `195.png` small-phone: Settings › Accessibility › Bold text (switched)
+- `194.png` small-phone: Settings › Accessibility › Bold text (switched)
   - Bold text: switched on, then back
-- `196.png` small-phone: Settings › Accessibility › High contrast (switched)
+- `195.png` small-phone: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `197.png` small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `196.png` small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `198.png` small-phone: Settings › Accessibility › Easier reading spacing (switched)
+- `197.png` small-phone: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `199.png` small-phone: Settings › Accessibility › Show ticks on switches (switched)
+- `198.png` small-phone: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `200.png` small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `199.png` small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `201.png` small-phone: Settings › Accessibility › Bigger buttons (switched)
+- `200.png` small-phone: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `202.png` small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `201.png` small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `203.png` small-phone: Settings › Accessibility › No swiping (switched)
+- `202.png` small-phone: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `204.png` small-phone: Settings › Accessibility › Less motion (switched)
+- `203.png` small-phone: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `205.png` small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `204.png` small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `206.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
+- `205.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `207.png` small-phone: Settings › Language and region
+- `206.png` small-phone: Settings › Language and region
   - Language and region: opened Language and region
-- `208.png` small-phone: Settings › Language and region › Language, English (over the page)
+- `207.png` small-phone: Settings › Language and region › Language, English (over the page)
   - Language, English: opened a dialog
-- `209.png` small-phone: Settings › Language and region › Region, As the phone: Australia (over the page)
+- `208.png` small-phone: Settings › Language and region › Region, As the phone: Australia (over the page)
   - Region, As the phone: Australia: opened a dialog
-- `210.png` small-phone: Settings › Language and region › Format
+- `209.png` small-phone: Settings › Language and region › Format
   - Format: opened Format
-- `211.png` small-phone: Settings › Format
+- `210.png` small-phone: Settings › Format
   - Format: opened Format
-- `212.png` small-phone: Settings › Privacy and security
+- `211.png` small-phone: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `213.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
+- `212.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `214.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
+- `213.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `215.png` small-phone: Settings › Privacy and security › Open Food Facts (switched)
+- `214.png` small-phone: Settings › Privacy and security › Open Food Facts (switched)
   - Open Food Facts: switched on, then back
-- `216.png` small-phone: Settings › Privacy and security › Offline mode (switched)
+- `215.png` small-phone: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-- `217.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `216.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `218.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+- `217.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `219.png` small-phone: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched (no change shown), then back
-- `220.png` small-phone: Settings › Privacy and security › Plain file names (switched)
+- `218.png` small-phone: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `219.png` small-phone: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
-- `221.png` small-phone: Settings › Help
-  - Help: opened Help
-  - How do I get my watch's steps and sleep in?: did nothing on screen
-  - How do I log a food?: did nothing on screen
-  - Who can see my health records?: did nothing on screen
-  - Where's cycle tracking?: did nothing on screen
-  - Is it really free? What's the catch?: did nothing on screen
-  - Do I need a server or an account?: did nothing on screen
-  - How do I keep my things safe?: did nothing on screen
-  - How do I get updates?: did nothing on screen
-  - More help on the web: opened another app or Android's own screen
-- `222.png` small-phone: Settings › About
+  - Help: did nothing on screen
+- `220.png` small-phone: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
