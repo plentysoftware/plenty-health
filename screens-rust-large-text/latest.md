@@ -1,133 +1,133 @@
 # screens-rust-large-text: failure
 
-- commit: 58f24f7d6ee98ff7ae54b490b82dec37ae12cad1
+- commit: 8f1432f0d72c3a4c824f261294b78ca02fdb2258
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50268439172
-- time: 2026-12-18T10:20:49Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50407484009
+- time: 2026-12-19T01:58:19Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-   Compiling plenty-backup v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-backup)
-   Compiling plenty-shell v0.31.2 (/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell)
-    Finished `release` profile [optimized] target(s) in 1m 50s
-     Copying libraries to /home/runner/work/plenty-health/plenty-health/crates/app/jniLibs
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-> Task :app:preBuild UP-TO-DATE
-> Task :app:preDebugBuild UP-TO-DATE
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:generateDebugResources
-> Task :app:packageDebugResources
-> Task :shell:preBuild UP-TO-DATE
-> Task :shell:preDebugBuild UP-TO-DATE
-> Task :shell:processDebugNavigationResources
-> Task :app:processDebugNavigationResources
-> Task :shell:generateDebugResources
-> Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
-> Task :app:javaPreCompileDebug
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :shell:generateDebugAssets UP-TO-DATE
-> Task :shell:mergeDebugAssets
-> Task :app:mergeDebugAssets
-> Task :shell:parseDebugLocalResources
-> Task :app:compressDebugAssets
-> Task :app:parseDebugLocalResources
-> Task :shell:generateDebugRFile
-> Task :app:generateDebugGlobalSynthetics
-> Task :app:generateDebugRFile
-> Task :shell:compileDebugKotlin NO-SOURCE
-
-> Task :shell:compileDebugJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :shell:compressDebugJavaRes NO-SOURCE
-> Task :shell:bundleLibCompileToJarDebug
-> Task :app:compileDebugKotlin NO-SOURCE
-> Task :app:checkDebugDuplicateClasses
-> Task :app:compileDebugJavaWithJavac
-> Task :app:compressDebugJavaRes NO-SOURCE
-> Task :app:desugarDebugFileDependencies
-> Task :app:mergeDebugJavaResource
-> Task :shell:writeDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
-> Task :shell:bundleLibRuntimeToDirDebug
-> Task :app:checkDebugAarMetadata
-> Task :app:compileDebugNavigationResources
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug
-> Task :shell:extractDeepLinksDebug
-> Task :app:mergeDebugResources
-> Task :shell:mapDebugSourceSetPaths
-
-> Task :shell:processDebugManifest
-/home/runner/work/plenty-health/plenty-health/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
-
-> Task :shell:compileDebugLibraryResources
-
-> Task :app:processDebugMainManifest
-/home/runner/work/plenty-health/plenty-health/android/app/src/main/AndroidManifest.xml:51:37-70 Warning:
-	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
-The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
-/home/runner/work/plenty-health/plenty-health/android/app/src/debug/AndroidManifest.xml Warning:
-	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-
-> Task :app:processDebugManifest
-> Task :app:mergeDebugJniLibFolders
-> Task :shell:mergeDebugJniLibFolders
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
-> Task :app:processDebugManifestForPackage
-> Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:mergeDebugNativeLibs
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libplenty_health.so. Run with --info option to learn more.
-
-> Task :app:processDebugResources
-> Task :app:validateSigningDebug
-> Task :app:dexBuilderDebug
-> Task :app:mergeLibDexDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:mergeExtDexDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :shell:checkDebugAarMetadata
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
-> Task :shell:prepareLintJarForPublish
-> Task :shell:mergeDebugJavaResource
-> Task :shell:syncDebugLibJars
-> Task :shell:bundleDebugAar
-> Task :shell:assembleDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
-There are no .so files available to package in the APK for armeabi-v7a.
-
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_5-1797587030818.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-health/plenty-health/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 22s
-63 actionable tasks: 63 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-62 screenshots, 1 problems: out/report.md
+walk: large-text: Settings › Move and workouts › Count steps on this phone
+walk: large-text: Settings › Move and workouts › Move minutes count
+walk: large-text: Settings › Move and workouts › Goal reached notification
+walk: large-text: Settings › Sleep
+walk: large-text: Settings › Sleep › Sleep, 8 h
+PROBLEM: large-text: Settings › Sleep: the walk lost its place: it was on another app, not Settings (picture 125.png)
+RECOVERED: large-text: back on Settings, Sleep skipped, carrying on
+walk: large-text: Settings › Cycle
+walk: large-text: Settings › Cycle › Track my cycle
+walk: large-text: Settings › Cycle › Cancel
+walk: large-text: Settings › Cycle › What it's for, Know when my period's due
+walk: large-text: Settings › Cycle › Show fertile days
+walk: large-text: Settings › Cycle › Usual period length, 5 days
+walk: large-text: Settings › Cycle › Usual cycle length, 28 days
+walk: large-text: Settings › Cycle › Pause estimates, Off
+walk: large-text: Settings › Cycle › Log sex
+walk: large-text: Settings › Cycle › Period's due, 2 days before
+walk: large-text: Settings › Cycle › Pill reminder, Off
+walk: large-text: Settings › Cycle › Log your cycle, Off
+walk: large-text: Settings › Cycle › Keep cycle data on this phone only
+walk: large-text: Settings › Cycle › Lock Cycle with fingerprint or PIN
+walk: large-text: Settings › Cycle › Show on Today
+walk: large-text: Settings › Cycle › Read and write Health Connect
+walk: large-text: Settings › Cycle › Make a cycle report
+walk: large-text: Settings › Cycle › Make a cycle report › The last 3 cycles
+walk: large-text: Settings › Cycle › Make a cycle report › The last 6 cycles
+walk: large-text: Settings › Cycle › Make a cycle report › Include notes
+walk: large-text: Settings › Cycle › Make a cycle report › Make PDF
+walk: large-text: Settings › Watches and Health Connect
+walk: large-text: Settings › Watches and Health Connect › Read now
+walk: large-text: Settings › Watches and Health Connect › Open Health Connect
+walk: large-text: Settings › Watches and Health Connect › Steps, distance and floors
+walk: large-text: Settings › Watches and Health Connect › Workouts
+walk: large-text: Settings › Watches and Health Connect › Sleep
+walk: large-text: Settings › Watches and Health Connect › Weight and body fat
+walk: large-text: Settings › Watches and Health Connect › Blood oxygen and blood pressure
+walk: large-text: Settings › Watches and Health Connect › Water and food from other apps
+walk: large-text: Settings › Watches and Health Connect › Food and water
+walk: large-text: Settings › Watches and Health Connect › Weight
+walk: large-text: Settings › Watches and Health Connect › Workouts you log
+walk: large-text: Settings › Watches and Health Connect › Steps, Watch apps, then this phone, then you
+walk: large-text: Settings › Watches and Health Connect › Sleep, Watch apps, then this phone, then you
+walk: large-text: Settings › Watches and Health Connect › Weight, Watch apps, then this phone, then you
+walk: large-text: Settings › Watches and Health Connect › Read in the background
+walk: large-text: Settings › Watches and Health Connect › Read further back than 30 days, Not allowed
+walk: large-text: Settings › Notifications
+walk: large-text: Settings › Notifications › Water reminders
+walk: large-text: Settings › Notifications › Bedtime reminder
+walk: large-text: Settings › Notifications › Fasting done
+walk: large-text: Settings › Notifications › Goal reached
+walk: large-text: Settings › Notifications › Watch data problem
+walk: large-text: Settings › Notifications › On the lock screen, Just “Health reminder”
+walk: large-text: Settings › Notifications › Cycle reminders
+walk: large-text: Settings › Notifications › Notification settings
+walk: large-text: Settings › Permissions
+walk: large-text: Settings › Permissions › Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log
+walk: large-text: Settings › Permissions › Read further back than 30 days, Not allowed. Shows your watch's older days in Trends
+walk: large-text: Settings › Permissions › Physical activity, Not allowed. Counts steps on this phone when no watch does
+walk: large-text: Settings › Permissions › Camera, Not allowed. Scans barcodes on food
+walk: large-text: Settings › Permissions › Notifications, Allowed. Reminders and a fast's end, when you turn them on
+walk: large-text: Settings › Permissions › Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time
+walk: large-text: Settings › Permissions › App permissions
+walk: large-text: Settings › Make it yours
+walk: large-text: Settings › Make it yours › Add the Today widget
+walk: large-text: Settings › Make it yours › Add the Water widget
+walk: large-text: Settings › Make it yours › Add the Steps widget
+walk: large-text: Settings › Make it yours › Add the Quick Settings tile
+walk: large-text: Settings › Make it yours › Widget style, Match the app
+walk: large-text: Settings › Make it yours › Theme, True black
+walk: large-text: Settings › Make it yours › App colour
+walk: large-text: Settings › Make it yours › Accent
+walk: large-text: Settings › Make it yours › Same colours in every Plenty app
+walk: large-text: Settings › Make it yours › Style, Plenty
+walk: large-text: Settings › Make it yours › Corners, Round
+walk: large-text: Settings › Make it yours › Spacing, Normal
+walk: large-text: Settings › Make it yours › Names under the tabs, Always
+walk: large-text: Settings › Accessibility
+walk: large-text: Settings › Accessibility › Text size, Normal
+walk: large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: large-text: Settings › Accessibility › Bold text
+walk: large-text: Settings › Accessibility › High contrast
+walk: large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: large-text: Settings › Accessibility › Easier reading spacing
+walk: large-text: Settings › Accessibility › Show ticks on switches
+walk: large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: large-text: Settings › Accessibility › Bigger buttons
+walk: large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: large-text: Settings › Accessibility › No swiping
+walk: large-text: Settings › Accessibility › Less motion
+walk: large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: large-text: Settings › Accessibility › Messages stay longer
+walk: large-text: Settings › Accessibility › Phone's accessibility settings
+walk: large-text: Settings › Language and region
+walk: large-text: Settings › Language and region › Language, English
+walk: large-text: Settings › Language and region › Region, As the phone: Australia
+walk: large-text: Settings › Language and region › Format
+walk: large-text: Settings › Format
+walk: large-text: Settings › Privacy and security
+walk: large-text: Settings › Help
+walk: large-text: Settings › Help › How do I get my watch's steps and sleep in?
+walk: large-text: Settings › Help › How do I log a food?
+walk: large-text: Settings › Help › Who can see my health records?
+walk: large-text: Settings › Help › Where's cycle tracking?
+walk: large-text: Settings › Help › Is it really free? What's the catch?
+walk: large-text: Settings › Help › Do I need a server or an account?
+walk: large-text: Settings › Help › How do I keep my things safe?
+walk: large-text: Settings › Help › How do I get updates?
+walk: large-text: Settings › Help › More help on the web
+walk: large-text: Settings › About
+walk: large-text: Settings › About › App version, 0.22.0
+walk: large-text: Settings › About › Core version, 0.33.0
+walk: large-text: Settings › About › Made by, Plenty Software
+walk: large-text: Settings › About › What's new
+walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: large-text: Settings › About › Privacy
+walk: large-text: Settings › Plenty Software
+195 screenshots, 2 problems: out/report.md
+Every problem found (2, each printed as PROBLEM when found):
+  1. large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 067.png)
+  2. large-text: Settings › Sleep: the walk lost its place: it was on another app, not Settings (picture 125.png)
 ```
