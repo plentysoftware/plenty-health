@@ -2,7 +2,8 @@
 
 ## Problems
 
-- large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 067.png)
+- large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 063.png)
+- large-text: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 116.png)
 
 The app's language: en-AU.
 Made-up content: tools/screens-before.sh (done).
@@ -53,7 +54,7 @@ Made-up content: tools/screens-before.sh (done).
 - `024.png` large-text: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
-  - Share: opened another app or Android's own screen
+  - Share: did nothing on screen
 - `025.png` large-text: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
@@ -130,228 +131,235 @@ Made-up content: tools/screens-before.sh (done).
 - `055.png` large-text: Settings › Goals › Energy, 8700 kJ › Save (back to Goals)
   - Save: closed Energy goal, back to Goals
   - (opened Energy goal again to carry on)
-- `056.png` large-text: Settings › Goals › Protein, 110 g
-  - Protein, 110 g: opened Protein goal
-- `057.png` large-text: Settings › Goals › Protein, 110 g › Save (back to Goals)
-  - Save: closed Protein goal, back to Goals
-  - (opened Protein goal again to carry on)
-- `058.png` large-text: Settings › Goals › Carbs, 230 g
+  - Protein, 110 g: did nothing on screen
+- `056.png` large-text: Settings › Goals › Carbs, 230 g
   - Carbs, 230 g: opened Carbs goal
-- `059.png` large-text: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+- `057.png` large-text: Settings › Goals › Carbs, 230 g › Save (back to Goals)
   - Save: closed Carbs goal, back to Goals
   - (opened Carbs goal again to carry on)
-- `060.png` large-text: Settings › Goals › Fat, 70 g
+- `058.png` large-text: Settings › Goals › Fat, 70 g
   - Fat, 70 g: opened Fat goal
-- `061.png` large-text: Settings › Goals › Fat, 70 g › Save (back to Goals)
+- `059.png` large-text: Settings › Goals › Fat, 70 g › Save (back to Goals)
   - Save: closed Fat goal, back to Goals
   - (opened Fat goal again to carry on)
-- `062.png` large-text: Settings › Goals › Dietary fibre, 30 g
-  - Dietary fibre, 30 g: opened Dietary fibre goal
-- `063.png` large-text: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
-  - Save: closed Dietary fibre goal, back to Goals
-  - (opened Dietary fibre goal again to carry on)
-- `064.png` large-text: Settings › Goals › Different goals on weekends (switched)
+  - Dietary fibre, 30 g: did nothing on screen
+- `060.png` large-text: Settings › Goals › Different goals on weekends (switched)
   - Different goals on weekends: switched on, then back
-- `065.png` large-text: Settings › Goals › Weight you're aiming for, –
+- `061.png` large-text: Settings › Goals › Weight you're aiming for, –
   - Weight you're aiming for, –: opened Weight you're aiming for
-- `066.png` large-text: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+- `062.png` large-text: Settings › Goals › Weight you're aiming for, – › Save (over the page)
   - Save: changed the page
   - Australia's movement guidelines: opened another app or Android's own screen
   - Australia's eating guidelines: opened another app or Android's own screen
   - (came back to another app, not Settings)
-  - PROBLEM: large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 067.png)
+  - PROBLEM: large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 063.png)
   - (brought the app back to Settings, Goals skipped: carrying on)
-- `068.png` large-text: Settings › Today
+- `064.png` large-text: Settings › Today
   - Today: opened Today
-- `069.png` large-text: Settings › Today › Edit Today
+- `065.png` large-text: Settings › Today › Edit Today
   - Edit Today: opened Edit Today
-- `070.png` large-text: Settings › Today › Edit Today › Steps (switched)
+- `066.png` large-text: Settings › Today › Edit Today › Steps (switched)
   - Steps: switched on, then back
-- `071.png` large-text: Settings › Today › Edit Today › Move minutes (switched)
+- `067.png` large-text: Settings › Today › Edit Today › Move minutes (switched)
   - Move minutes: switched on, then back
-- `072.png` large-text: Settings › Today › Edit Today › Water (switched)
+- `068.png` large-text: Settings › Today › Edit Today › Water (switched)
   - Water: switched (no change shown), then back
-- `073.png` large-text: Settings › Today › Edit Today › Large (over the page)
+- `069.png` large-text: Settings › Today › Edit Today › Large (over the page)
   - Large: changed the page
-- `074.png` large-text: Settings › Today › Edit Today › Small (over the page)
+- `070.png` large-text: Settings › Today › Edit Today › Small (over the page)
   - Small: changed the page
   - Move earlier: did nothing on screen
-- `075.png` large-text: Settings › Today › Edit Today › Move later (over the page)
+- `071.png` large-text: Settings › Today › Edit Today › Move later (over the page)
   - Move later: changed the page
-- `076.png` large-text: Settings › Today › Edit Today › Food (switched)
+- `072.png` large-text: Settings › Today › Edit Today › Food (switched)
   - Food: switched on, then back
-- `077.png` large-text: Settings › Today › Edit Today › Sleep (switched)
+- `073.png` large-text: Settings › Today › Edit Today › Sleep (switched)
   - Sleep: switched on, then back
-- `078.png` large-text: Settings › Today › Edit Today › Save (back to Today)
+- `074.png` large-text: Settings › Today › Edit Today › Save (back to Today)
   - Save: closed Edit Today, back to Today
   - (opened Edit Today again to carry on)
-- `079.png` large-text: Settings › Food
+- `075.png` large-text: Settings › Food
   - Food: opened Food
-- `080.png` large-text: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
+- `076.png` large-text: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks
   - Meals, Breakfast, Lunch, Dinner, Snacks: opened Meals
-- `081.png` large-text: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
+- `077.png` large-text: Settings › Food › Meals, Breakfast, Lunch, Dinner, Snacks › Save (back to Food)
   - Save: closed Meals, back to Food
   - (opened Meals again to carry on)
-- `082.png` large-text: Settings › Food › Split energy across meals, Evenly (over the page)
+- `078.png` large-text: Settings › Food › Split energy across meals, Evenly (over the page)
   - Split energy across meals, Evenly: opened a dialog
-- `083.png` large-text: Settings › Food › Show amounts in grams first (switched)
+- `079.png` large-text: Settings › Food › Show amounts in grams first (switched)
   - Show amounts in grams first: switched (no change shown), then back
-- `084.png` large-text: Settings › Food › Energy, kJ · from Format
+- `080.png` large-text: Settings › Food › Energy, kJ · from Format
   - Energy, kJ · from Format: opened Format
-- `085.png` large-text: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
+- `081.png` large-text: Settings › Food › Energy, kJ · from Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
-- `086.png` large-text: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
+- `082.png` large-text: Settings › Food › Energy, kJ · from Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `087.png` large-text: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (over the page)
+- `083.png` large-text: Settings › Food › Energy, kJ · from Format › Currency, Region default: AUD (over the page)
   - Currency, Region default: AUD: opened a dialog
-- `088.png` large-text: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
+- `084.png` large-text: Settings › Food › Energy, kJ · from Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `089.png` large-text: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `085.png` large-text: Settings › Food › Energy, kJ · from Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `090.png` large-text: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (over the page)
+- `086.png` large-text: Settings › Food › Energy, kJ · from Format › Date format, Region default: 19/12/2026 (over the page)
   - Date format, Region default: 19/12/2026: opened a dialog
-- `091.png` large-text: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
+- `087.png` large-text: Settings › Food › Energy, kJ · from Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `092.png` large-text: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
+- `088.png` large-text: Settings › Food › Energy, kJ · from Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `093.png` large-text: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
+- `089.png` large-text: Settings › Food › Protein, fat, carbohydrate, sugars, fibre, sodium (switched)
   - Protein, fat, carbohydrate, sugars, fibre, sodium: switched on, then back
-- `094.png` large-text: Settings › Food › Saturated fat (switched)
+- `090.png` large-text: Settings › Food › Saturated fat (switched)
   - Saturated fat: switched on, then back
-- `095.png` large-text: Settings › Food › Calcium (switched)
+- `091.png` large-text: Settings › Food › Calcium (switched)
   - Calcium: switched on, then back
-- `096.png` large-text: Settings › Food › Iron (switched)
+- `092.png` large-text: Settings › Food › Iron (switched)
   - Iron: switched on, then back
-- `097.png` large-text: Settings › Food › Potassium (switched)
+- `093.png` large-text: Settings › Food › Potassium (switched)
   - Potassium: switched on, then back
-- `098.png` large-text: Settings › Food › Magnesium (switched)
+- `094.png` large-text: Settings › Food › Magnesium (switched)
   - Magnesium: switched on, then back
-- `099.png` large-text: Settings › Food › Vitamin D (switched)
+- `095.png` large-text: Settings › Food › Vitamin D (switched)
   - Vitamin D: switched on, then back
-- `100.png` large-text: Settings › Food › Vitamin B12 (switched)
+- `096.png` large-text: Settings › Food › Vitamin B12 (switched)
   - Vitamin B12: switched on, then back
-- `101.png` large-text: Settings › Food › Caffeine (switched)
+- `097.png` large-text: Settings › Food › Caffeine (switched)
   - Caffeine: switched on, then back
-- `102.png` large-text: Settings › Food › Fasting (switched)
-  - Fasting: switched (no change shown), then back
-- `103.png` large-text: Settings › Food › Plan, 16:8 (over the page)
+- `098.png` large-text: Settings › Food › Fasting (switched)
+  - Fasting: switched on, then back
+  - Need to talk to someone? Butterfly Foundation · 1800 33 4673: opened another app or Android's own screen
+- `099.png` large-text: Settings › Food › Not for me (over the page)
+  - Not for me: changed the page
+- `100.png` large-text: Settings › Food › Plan, 16:8 (over the page)
   - Plan, 16:8: opened a dialog
-- `104.png` large-text: Settings › Food › Australian food list, Built in (over the page)
+- `101.png` large-text: Settings › Food › Australian food list, Built in (over the page)
   - Australian food list, Built in: changed the page
-- `105.png` large-text: Settings › Food › Open Food Facts (switched)
-  - Open Food Facts: switched (no change shown), then back
+- `102.png` large-text: Settings › Food › Open Food Facts (switched)
+  - Open Food Facts: switched on, then back
   - Water: did nothing on screen
-- `106.png` large-text: Settings › Move and workouts
+- `103.png` large-text: Settings › Move and workouts
   - Move and workouts: opened Move and workouts
-- `107.png` large-text: Settings › Move and workouts › Count steps on this phone (switched)
+- `104.png` large-text: Settings › Move and workouts › Count steps on this phone (switched)
   - Count steps on this phone: switched on, then back
-- `108.png` large-text: Settings › Move and workouts › Move minutes count (over the page)
+- `105.png` large-text: Settings › Move and workouts › Move minutes count (over the page)
   - Move minutes count: changed the page
-- `109.png` large-text: Settings › Move and workouts › Goal reached notification (switched)
+- `106.png` large-text: Settings › Move and workouts › Goal reached notification (switched)
   - Goal reached notification: switched on, then back
-- `110.png` large-text: Settings › Sleep
+- `107.png` large-text: Settings › Sleep
   - Sleep: opened Sleep
-- `111.png` large-text: Settings › Sleep › Sleep, 8 h
+- `108.png` large-text: Settings › Sleep › Sleep, 8 h
   - Sleep, 8 h: opened Sleep goal
-- `112.png` large-text: Settings › Sleep › Naps count towards sleep (switched)
+- `109.png` large-text: Settings › Sleep › Naps count towards sleep (switched)
   - Naps count towards sleep: switched on, then back
-- `113.png` large-text: Settings › Sleep › Show sleep stages (switched)
+- `110.png` large-text: Settings › Sleep › Show sleep stages (switched)
   - Show sleep stages: switched on, then back
-- `114.png` large-text: Settings › Sleep › Bedtime reminder (switched)
+- `111.png` large-text: Settings › Sleep › Bedtime reminder (switched)
   - Bedtime reminder: switched (no change shown), then back
-- `115.png` large-text: Settings › Sleep › Time, 10:15 pm (over the page)
-  - Time, 10:15 pm: opened a dialog
-- `116.png` large-text: Settings › Sleep › Remind me on, Every night (over the page)
+- `112.png` large-text: Settings › Sleep › Time, 10:15 pm
+  - Time, 10:15 pm: opened Bedtime reminder
+- `113.png` large-text: Settings › Sleep › Time, 10:15 pm › +5 min: Hour (over the page)
+  - +5 min: Hour: changed the page
+- `114.png` large-text: Settings › Sleep › Time, 10:15 pm › +5 min: Minute (over the page)
+  - +5 min: Minute: changed the page
+  - Cancel: did nothing on screen
+  - OK: did nothing on screen
+- `115.png` large-text: Settings › Sleep › Time, 10:15 pm › Save (back to Sleep)
+  - Save: closed Bedtime reminder, back to Sleep
+  - (opened Bedtime reminder again to carry on)
+  - (came back to another app, not Sleep)
+  - PROBLEM: large-text: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 116.png)
+  - (brought the app back to Sleep, Time, 10:15 pm skipped: carrying on)
+- `117.png` large-text: Settings › Sleep › Remind me on, Every night (over the page)
   - Remind me on, Every night: opened a dialog
   - Where sleep comes from, Watch apps, then this phone, then you: did nothing on screen
-- `117.png` large-text: Settings › Cycle
+- `118.png` large-text: Settings › Cycle
   - Cycle: opened Cycle
-- `118.png` large-text: Settings › Cycle › Track my cycle (switched)
+- `119.png` large-text: Settings › Cycle › Track my cycle (switched)
   - Track my cycle: switched on, then back
-- `119.png` large-text: Settings › Cycle › Cancel (over the page)
+- `120.png` large-text: Settings › Cycle › Cancel (over the page)
   - Cancel: changed the page
-- `120.png` large-text: Settings › Cycle › What it's for, Know when my period's due (over the page)
+- `121.png` large-text: Settings › Cycle › What it's for, Know when my period's due (over the page)
   - What it's for, Know when my period's due: opened a dialog
-- `121.png` large-text: Settings › Cycle › Show fertile days (switched)
+- `122.png` large-text: Settings › Cycle › Show fertile days (switched)
   - Show fertile days: switched on, then back
-- `122.png` large-text: Settings › Cycle › Usual period length, 5 days (over the page)
+- `123.png` large-text: Settings › Cycle › Usual period length, 5 days (over the page)
   - Usual period length, 5 days: opened a dialog
-- `123.png` large-text: Settings › Cycle › Usual cycle length, 28 days (over the page)
+- `124.png` large-text: Settings › Cycle › Usual cycle length, 28 days (over the page)
   - Usual cycle length, 28 days: opened a dialog
   - Pause estimates, Off: did nothing on screen
-- `124.png` large-text: Settings › Cycle › Log sex (switched)
+- `125.png` large-text: Settings › Cycle › Log sex (switched)
   - Log sex: switched on, then back
-- `125.png` large-text: Settings › Cycle › Period's due, 2 days before (over the page)
+- `126.png` large-text: Settings › Cycle › Period's due, 2 days before (over the page)
   - Period's due, 2 days before: opened a dialog
-- `126.png` large-text: Settings › Cycle › Pill reminder, Off (over the page)
+- `127.png` large-text: Settings › Cycle › Pill reminder, Off (over the page)
   - Pill reminder, Off: opened a dialog
-- `127.png` large-text: Settings › Cycle › Log your cycle, Off (over the page)
+- `128.png` large-text: Settings › Cycle › Log your cycle, Off (over the page)
   - Log your cycle, Off: opened a dialog
-- `128.png` large-text: Settings › Cycle › Keep cycle data on this phone only (switched)
+- `129.png` large-text: Settings › Cycle › Keep cycle data on this phone only (switched)
   - Keep cycle data on this phone only: switched on, then back
-- `129.png` large-text: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
-  - Lock Cycle with fingerprint or PIN: switched (no change shown), then back
-- `130.png` large-text: Settings › Cycle › Show on Today (switched)
+- `130.png` large-text: Settings › Cycle › Lock Cycle with fingerprint or PIN (switched)
+  - Lock Cycle with fingerprint or PIN: switched on, then back
+- `131.png` large-text: Settings › Cycle › Show on Today (switched)
   - Show on Today: switched on, then back
-- `131.png` large-text: Settings › Cycle › Read and write Health Connect (switched)
+- `132.png` large-text: Settings › Cycle › Read and write Health Connect (switched)
   - Read and write Health Connect: switched on, then back
-- `132.png` large-text: Settings › Cycle › Make a cycle report
+- `133.png` large-text: Settings › Cycle › Make a cycle report
   - Make a cycle report: opened Make a cycle report
-- `133.png` large-text: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
+- `134.png` large-text: Settings › Cycle › Make a cycle report › The last 3 cycles (switched)
   - The last 3 cycles: switched on, then back
-- `134.png` large-text: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
+- `135.png` large-text: Settings › Cycle › Make a cycle report › The last 6 cycles (switched)
   - The last 6 cycles: switched (no change shown), then back
-- `135.png` large-text: Settings › Cycle › Make a cycle report › Include notes (switched)
+- `136.png` large-text: Settings › Cycle › Make a cycle report › Include notes (switched)
   - Include notes: switched on, then back
-- `136.png` large-text: Settings › Cycle › Make a cycle report › Make PDF (over the page)
+- `137.png` large-text: Settings › Cycle › Make a cycle report › Make PDF (over the page)
   - Make PDF: changed the page
   - (asked whether to save the changes: left without saving)
-- `137.png` large-text: Settings › Watches and Health Connect
+- `138.png` large-text: Settings › Watches and Health Connect
   - Watches and Health Connect: opened Watches and Health Connect
-- `138.png` large-text: Settings › Watches and Health Connect › Read now (over the page)
+- `139.png` large-text: Settings › Watches and Health Connect › Read now (over the page)
   - Read now: changed the page
   - Open Health Connect: did nothing on screen
-- `139.png` large-text: Settings › Watches and Health Connect › Steps, distance and floors (switched)
+- `140.png` large-text: Settings › Watches and Health Connect › Steps, distance and floors (switched)
   - Steps, distance and floors: switched on, then back
-- `140.png` large-text: Settings › Watches and Health Connect › Workouts (switched)
+- `141.png` large-text: Settings › Watches and Health Connect › Workouts (switched)
   - Workouts: switched on, then back
-- `141.png` large-text: Settings › Watches and Health Connect › Sleep (switched)
+- `142.png` large-text: Settings › Watches and Health Connect › Sleep (switched)
   - Sleep: switched on, then back
-- `142.png` large-text: Settings › Watches and Health Connect › Weight and body fat (switched)
-  - Weight and body fat: switched (no change shown), then back
-- `143.png` large-text: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
+- `143.png` large-text: Settings › Watches and Health Connect › Weight and body fat (switched)
+  - Weight and body fat: switched on, then back
+- `144.png` large-text: Settings › Watches and Health Connect › Blood oxygen and blood pressure (switched)
   - Blood oxygen and blood pressure: switched on, then back
-- `144.png` large-text: Settings › Watches and Health Connect › Water and food from other apps (switched)
+- `145.png` large-text: Settings › Watches and Health Connect › Water and food from other apps (switched)
   - Water and food from other apps: switched on, then back
-- `145.png` large-text: Settings › Watches and Health Connect › Food and water (switched)
+- `146.png` large-text: Settings › Watches and Health Connect › Food and water (switched)
   - Food and water: switched on, then back
-- `146.png` large-text: Settings › Watches and Health Connect › Weight (switched)
+- `147.png` large-text: Settings › Watches and Health Connect › Weight (switched)
   - Weight: switched on, then back
-- `147.png` large-text: Settings › Watches and Health Connect › Workouts you log (switched)
+- `148.png` large-text: Settings › Watches and Health Connect › Workouts you log (switched)
   - Workouts you log: switched on, then back
   - Steps, Watch apps, then this phone, then you: did nothing on screen
   - Sleep, Watch apps, then this phone, then you: did nothing on screen
   - Weight, Watch apps, then this phone, then you: did nothing on screen
-- `148.png` large-text: Settings › Watches and Health Connect › Read in the background (switched)
+- `149.png` large-text: Settings › Watches and Health Connect › Read in the background (switched)
   - Read in the background: switched on, then back
   - Read further back than 30 days, Not allowed: did nothing on screen
-- `149.png` large-text: Settings › Notifications
+- `150.png` large-text: Settings › Notifications
   - Notifications: opened Notifications
-- `150.png` large-text: Settings › Notifications › Water reminders (switched)
+- `151.png` large-text: Settings › Notifications › Water reminders (switched)
   - Water reminders: switched on, then back
-- `151.png` large-text: Settings › Notifications › Bedtime reminder (switched)
+- `152.png` large-text: Settings › Notifications › Bedtime reminder (switched)
   - Bedtime reminder: switched on, then back
-- `152.png` large-text: Settings › Notifications › Fasting done (switched)
+- `153.png` large-text: Settings › Notifications › Fasting done (switched)
   - Fasting done: switched on, then back
-- `153.png` large-text: Settings › Notifications › Goal reached (switched)
+- `154.png` large-text: Settings › Notifications › Goal reached (switched)
   - Goal reached: switched on, then back
-- `154.png` large-text: Settings › Notifications › Watch data problem (switched)
+- `155.png` large-text: Settings › Notifications › Watch data problem (switched)
   - Watch data problem: switched on, then back
-- `155.png` large-text: Settings › Notifications › On the lock screen, Just “Health reminder” (over the page)
+- `156.png` large-text: Settings › Notifications › On the lock screen, Just “Health reminder” (over the page)
   - On the lock screen, Just “Health reminder”: opened a dialog
   - Cycle reminders: did nothing on screen
   - Notification settings: opened another app or Android's own screen
-- `156.png` large-text: Settings › Permissions
+- `157.png` large-text: Settings › Permissions
   - Permissions: opened Permissions
   - Health Connect, Allowed. Reads what your watch and other apps record, and writes what you log: did nothing on screen
   - Read further back than 30 days, Not allowed. Shows your watch's older days in Trends: did nothing on screen
@@ -360,27 +368,26 @@ Made-up content: tools/screens-before.sh (done).
   - Notifications, Allowed. Reminders and a fast's end, when you turn them on: opened another app or Android's own screen
   - Alarms and reminders, Not allowed. Pill and bedtime reminders at the exact time: opened another app or Android's own screen
   - App permissions: opened another app or Android's own screen
-- `157.png` large-text: Settings › Make it yours
+- `158.png` large-text: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Add the Today widget: opened another app or Android's own screen
   - Add the Water widget: opened another app or Android's own screen
   - Add the Steps widget: opened another app or Android's own screen
   - Add the Quick Settings tile: did nothing on screen
-  - Widget style, Match the app: did nothing on screen
-- `158.png` large-text: Settings › Make it yours › Theme, True black (over the page)
-  - Theme, True black: opened a dialog
-- `159.png` large-text: Settings › Make it yours › App colour (a list of 10)
+- `159.png` large-text: Settings › Make it yours › Widget style, Match the app (over the page)
+  - Widget style, Match the app: opened a dialog
+  - Theme, True black: did nothing on screen
+- `160.png` large-text: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `160.png` large-text: Settings › Make it yours › Accent (a list of 10)
+- `161.png` large-text: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `161.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched on, then back
-- `162.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
+- `162.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched (no change shown), then back
+- `163.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `163.png` large-text: Settings › Make it yours › Corners, Round (over the page)
+- `164.png` large-text: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `164.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
-  - Spacing, Normal: opened a dialog
+  - Spacing, Normal: did nothing on screen
 - `165.png` large-text: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
 - `166.png` large-text: Settings › Accessibility
@@ -441,7 +448,7 @@ Made-up content: tools/screens-before.sh (done).
 - `193.png` large-text: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
 - `194.png` large-text: Settings › Privacy and security › Plain file names (switched)
-  - Plain file names: switched on, then back
+  - Plain file names: switched (no change shown), then back
 - `195.png` large-text: Settings › Help
   - Help: opened Help
   - How do I get my watch's steps and sleep in?: did nothing on screen
