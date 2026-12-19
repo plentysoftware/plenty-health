@@ -1,15 +1,16 @@
 # screens-rust-large-text: failure
 
-- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
+- commit: 49048c964899b0703589c7c24c8dfea248edd85a
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
-- time: 2026-12-19T11:12:25Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50488619689
+- time: 2026-12-19T14:30:30Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+walk: large-text: Settings › Cycle
 walk: large-text: Settings › Cycle › Track my cycle
 walk: large-text: Settings › Cycle › Cancel
 walk: large-text: Settings › Cycle › What it's for, Know when my period's due
@@ -126,8 +127,7 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-210 screenshots, 2 problems: out/report.md
-Every problem found (2, each printed as PROBLEM when found):
+207 screenshots, 1 problems: out/report.md
+Every problem found (1, each printed as PROBLEM when found):
   1. large-text: Settings › Goals: the walk lost its place: the app went away (closed, or another app came in front) (picture 065.png)
-  2. large-text: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 130.png)
 ```
