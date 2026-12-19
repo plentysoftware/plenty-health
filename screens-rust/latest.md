@@ -1,21 +1,15 @@
-# screens-rust: failure
+# screens-rust: success
 
-- commit: 0bbf06bfb542abeedf2434f5863bcd19e9562008
+- commit: 49048c964899b0703589c7c24c8dfea248edd85a
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-health/actions/runs/50470117636
-- time: 2026-12-19T10:57:50Z
+- run: https://github.com/plentysoftware/plenty-health/actions/runs/50488619689
+- time: 2026-12-19T14:11:13Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: normal: Settings › Sleep › Time, 10:15 pm › OK
-walk: normal: Settings › Sleep › Time, 10:15 pm › Save
-PROBLEM: normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
-RECOVERED: normal: back on Settings › Sleep, Time, 10:15 pm skipped, carrying on
-walk: normal: Settings › Sleep › Remind me on, Every night
-walk: normal: Settings › Sleep › Where sleep comes from, Watch apps, then this phone, then you
 walk: normal: Settings › Cycle
 walk: normal: Settings › Cycle › Track my cycle
 walk: normal: Settings › Cycle › Cancel
@@ -105,6 +99,14 @@ walk: normal: Settings › Language and region
 walk: normal: Settings › Language and region › Language, English
 walk: normal: Settings › Language and region › Region, As the phone: Australia
 walk: normal: Settings › Language and region › Format
+walk: normal: Settings › Language and region › Format › Units, Region default: Metric
+walk: normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
+walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Format
 walk: normal: Settings › Privacy and security
 walk: normal: Settings › Privacy and security › App lock, Off
@@ -127,7 +129,5 @@ walk: normal: Settings › Help › How do I get updates?
 walk: normal: Settings › Help › More help on the web
 walk: normal: Settings › About
 walk: normal: Settings › Plenty Software
-221 screenshots, 1 problems: out/report.md
-Every problem found (1, each printed as PROBLEM when found):
-  1. normal: Settings › Sleep › Time, 10:15 pm: the walk lost its place: the app went away (closed, or another app came in front) (picture 138.png)
+190 screenshots, 0 problems: out/report.md
 ```
