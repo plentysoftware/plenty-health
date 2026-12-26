@@ -16,15 +16,6 @@ android {
         versionName = props.getProperty("VERSION_NAME")
     }
     sourceSets["main"].jniLibs.directories.add("../../crates/app/jniLibs")
-    // releases are signed with the Plenty Apps key, in GitHub Actions only (its secrets)
-    signingConfigs {
-        create("release") {
-            System.getenv("SIGNING_STORE_FILE")?.let { storeFile = file(it) }
-            storePassword = System.getenv("SIGNING_STORE_PASSWORD")
-            keyAlias = System.getenv("SIGNING_KEY_ALIAS")
-            keyPassword = System.getenv("SIGNING_KEY_PASSWORD")
-        }
-    }
     packaging { jniLibs { useLegacyPackaging = false } }
     // one APK per phone processor
     splits {
@@ -43,7 +34,6 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            if (System.getenv("SIGNING_STORE_FILE") != null) signingConfig = signingConfigs.getByName("release")
         }
     }
 }
