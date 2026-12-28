@@ -1,0 +1,182 @@
+# Screens check: org.plentysoftware.health.debug
+
+## Problems
+
+- dark: Settings › Goals › Dietary fibre, 30 g › Save: closed Dietary fibre, and it couldn't be opened again from Goals to walk the rest of it
+
+## dark
+
+- `001.png` dark: first open 1
+- `002.png` dark: first open 2
+- `003.png` dark: first open 3
+- `004.png` dark: main screen
+- `005.png` dark: Settings
+- `006.png` dark: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+- `007.png` dark: Settings › Plenty Connect › Paste a join link (over the page)
+  - Paste a join link: opened a dialog
+- `008.png` dark: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+  - Sync with another device, Off: did nothing on screen
+- `009.png` dark: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: opened another app or Android's own screen
+  - Choose what to import: opened another app or Android's own screen
+- `010.png` dark: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: did nothing on screen
+  - Share: opened another app or Android's own screen
+  - Send to a device nearby: did nothing on screen
+  - From a file: opened another app or Android's own screen
+  - Scan another device's code: did nothing on screen
+  - Bring in an Apple Health export: opened another app or Android's own screen
+  - Bring in from OpenNutriTracker (its export .zip): opened another app or Android's own screen
+  - Bring in from openScale (CSV): opened another app or Android's own screen
+  - Bring in weights (CSV): opened another app or Android's own screen
+  - Export food diary as CSV: opened another app or Android's own screen
+  - What's stored: did nothing on screen
+- `011.png` dark: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
+- `012.png` dark: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `013.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `014.png` dark: Settings › You
+  - You: opened You
+- `015.png` dark: Settings › You › Your name, –
+  - Your name, –: opened About you
+- `016.png` dark: Settings › You › Your name, – › Female (switched)
+  - Female: switched on, then back
+- `017.png` dark: Settings › You › Your name, – › Male (switched)
+  - Male: switched on, then back
+- `018.png` dark: Settings › You › Your name, – › Intersex (switched)
+  - Intersex: switched on, then back
+- `019.png` dark: Settings › You › Your name, – › Write your own (switched)
+  - Write your own: switched on, then back
+- `020.png` dark: Settings › You › Your name, – › Woman (switched)
+  - Woman: switched on, then back
+- `021.png` dark: Settings › You › Your name, – › Man (switched)
+  - Man: switched on, then back
+- `022.png` dark: Settings › You › Your name, – › Non-binary (switched)
+  - Non-binary: switched on, then back
+- `023.png` dark: Settings › You › Your name, – › Save (back to You)
+  - Save: closed About you, back to You
+  - (opened About you again to carry on)
+- `024.png` dark: Settings › You › Birthday, –
+  - Birthday, –: opened About you
+- `025.png` dark: Settings › You › Sex, Female
+  - Sex, Female: opened About you
+- `026.png` dark: Settings › You › Gender, Woman
+  - Gender, Woman: opened About you
+- `027.png` dark: Settings › You › Height, –
+  - Height, –: opened About you
+- `028.png` dark: Settings › You › Step length, –
+  - Step length, –: opened About you
+- `029.png` dark: Settings › Goals
+  - Goals: opened Goals
+- `030.png` dark: Settings › Goals › Day starts at, 12:00 am (a list of 9)
+  - Day starts at, 12:00 am: opened a list of 9 choices
+- `031.png` dark: Settings › Goals › Steps, 8000
+  - Steps, 8000: opened Steps
+- `032.png` dark: Settings › Goals › Steps, 8000 › Save (back to Goals)
+  - Save: closed Steps, back to Goals
+  - (opened Steps again to carry on)
+- `033.png` dark: Settings › Goals › Move minutes, 30 min
+  - Move minutes, 30 min: opened Move minutes
+- `034.png` dark: Settings › Goals › Move minutes, 30 min › Save (back to Goals)
+  - Save: closed Move minutes, back to Goals
+  - (opened Move minutes again to carry on)
+- `035.png` dark: Settings › Goals › Water, 2.5 L
+  - Water, 2.5 L: opened Water
+- `036.png` dark: Settings › Goals › Water, 2.5 L › Save (back to Goals)
+  - Save: closed Water, back to Goals
+  - (opened Water again to carry on)
+- `037.png` dark: Settings › Goals › Sleep, 8 h
+  - Sleep, 8 h: opened Sleep
+- `038.png` dark: Settings › Goals › Sleep, 8 h › Save (back to Goals)
+  - Save: closed Sleep, back to Goals
+  - (opened Sleep again to carry on)
+- `039.png` dark: Settings › Goals › Energy, 2079 Cal
+  - Energy, 2079 Cal: opened Energy
+- `040.png` dark: Settings › Goals › Energy, 2079 Cal › Save (back to Goals)
+  - Save: closed Energy, back to Goals
+  - (opened Energy again to carry on)
+- `041.png` dark: Settings › Goals › Protein, 110 g
+  - Protein, 110 g: opened Protein
+- `042.png` dark: Settings › Goals › Protein, 110 g › Save (back to Goals)
+  - Save: closed Protein, back to Goals
+  - (opened Protein again to carry on)
+- `043.png` dark: Settings › Goals › Carbs, 230 g
+  - Carbs, 230 g: opened Carbs
+- `044.png` dark: Settings › Goals › Carbs, 230 g › Save (back to Goals)
+  - Save: closed Carbs, back to Goals
+  - (opened Carbs again to carry on)
+- `045.png` dark: Settings › Goals › Fat, 70 g
+  - Fat, 70 g: opened Fat
+- `046.png` dark: Settings › Goals › Fat, 70 g › Save (back to Goals)
+  - Save: closed Fat, back to Goals
+  - (opened Fat again to carry on)
+- `047.png` dark: Settings › Goals › Dietary fibre, 30 g
+  - Dietary fibre, 30 g: opened Dietary fibre
+- `048.png` dark: Settings › Goals › Dietary fibre, 30 g › Save (back to Goals)
+  - Save: closed Dietary fibre, back to Goals
+- `049.png` dark: Settings › Goals › Different goals on weekends (switched)
+  - Different goals on weekends: switched on, then back
+- `050.png` dark: Settings › Goals › Weight you're aiming for, –
+  - Weight you're aiming for, –: opened Weight you're aiming for
+- `051.png` dark: Settings › Goals › Weight you're aiming for, – › Save (over the page)
+  - Save: changed the page
+- `052.png` dark: Settings › Today
+  - Today: opened Today
+- `053.png` dark: Settings › Today › Edit Today
+  - Edit Today: opened Edit Today
+- `054.png` dark: Settings › Today › Edit Today › Steps (switched)
+  - Steps: switched on, then back
+- `055.png` dark: Settings › Today › Edit Today › Move minutes (switched)
+  - Move minutes: switched on, then back
+- `056.png` dark: Settings › Today › Edit Today › Water (switched)
+  - Water: switched on, then back
+- `057.png` dark: Settings › Today › Edit Today › Energy (switched)
+  - Energy: switched (no change shown), then back
+- `058.png` dark: Settings › Today › Edit Today › Large (over the page)
+  - Large: changed the page
+- `059.png` dark: Settings › Today › Edit Today › Small (over the page)
+  - Small: changed the page
+  - Move earlier: did nothing on screen
+- `060.png` dark: Settings › Today › Edit Today › Move later (over the page)
+  - Move later: changed the page
+- `061.png` dark: Settings › Today › Edit Today › Food (switched)
+  - Food: switched on, then back
+- `062.png` dark: Settings › Today › Edit Today › Sleep (switched)
+  - Sleep: switched on, then back
+- `063.png` dark: Settings › Today › Edit Today › Save (back to Today)
+  - Save: closed Edit Today, back to Today
+  - (opened Edit Today again to carry on)
+- `064.png` dark: Settings › Today › You
+  - You: opened You
+- `065.png` dark: Settings › Today › You › More options (over the page)
+  - More options: changed the page
+- `066.png` dark: Settings › Today › You › Change
+  - Change: opened About you
+- `067.png` dark: Settings › Today › You › Your name
+  - Your name: opened About you
+- `068.png` dark: Settings › Today › You › Weight, 71.5 kg. Down 0.4 kg this week
+  - Weight, 71.5 kg. Down 0.4 kg this week: opened Weight history
+- `069.png` dark: Settings › Today › Settings (back to Settings)
+  - Settings: closed Today, back to Settings
+  - (opened Today again to carry on)
+  - Food: did nothing on screen
+- `070.png` dark: Settings › Water
+  - Water: opened Water
+- `071.png` dark: Settings › Water › Your drinks
+  - Your drinks: opened Edit drinks
+- `072.png` dark: Settings › Water › Your drinks › Glass, 250 mL (over the page)
+  - Glass, 250 mL: changed the page
+- `073.png` dark: Settings › Water › Your drinks › Save (over the page)
+  - Save: changed the page
+- `074.png` dark: Settings › Water › Your drinks › Bottle, 600 mL (over the page)
+  - Bottle, 600 mL: changed the page
+  - (came back to Edit drinks, not Water)
+  - (came back to Today, not Settings)
